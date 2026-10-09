@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "hqblock:china_gongqiang_stairs_in_stonecutter"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "hqblock:china_gongqiang_full"
+      }
+    ],
+    "result": {
+      "item": "hqblock:china_gongqiang_stairs_in",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "hqblock:china_gongqiang_full"
+      }
+    ]
+  }
+}

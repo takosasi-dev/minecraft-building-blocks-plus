@@ -1,0 +1,31 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "hqblock:city_siding_gray_full_crafting"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "ingredients": [
+      {
+        "item": "minecraft:smooth_stone"
+      },
+      {
+        "item": "minecraft:sand"
+      },
+      {
+        "item": "minecraft:gray_dye"
+      }
+    ],
+    "result": {
+      "item": "hqblock:city_siding_gray_full",
+      "count": 4
+    },
+    "unlock": [
+      {
+        "item": "minecraft:smooth_stone"
+      }
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "format_version": "1.26.20",
+  "minecraft:block": {
+    "description": {
+      "identifier": "hqblock:wa_itabari_full",
+      "menu_category": {
+        "category": "construction",
+        "group": "hqblock:itemGroup.name.wa"
+      }
+    },
+    "components": {
+      "minecraft:display_name": "tile.hqblock:wa_itabari_full.name",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "hqblock_hqblock_wa_itabari",
+          "render_method": "opaque"
+        },
+        "up": {
+          "texture": "hqblock_hqblock_wa_itabari_top",
+          "render_method": "opaque"
+        },
+        "down": {
+          "texture": "hqblock_hqblock_wa_itabari_bottom",
+          "render_method": "opaque"
+        }
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 2
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 3
+      },
+      "minecraft:light_dampening": 15,
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:transformation": {
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "minecraft:tags": [
+        "minecraft:is_axe_item_destructible"
+      ],
+      "minecraft:flammable": {
+        "catch_chance_modifier": 5,
+        "destroy_chance_modifier": 20
+      }
+    }
+  }
+}

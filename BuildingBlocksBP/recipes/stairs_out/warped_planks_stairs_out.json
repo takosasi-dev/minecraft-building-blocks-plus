@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "hqblock:warped_planks_stairs_out_stonecutter"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "minecraft:warped_planks"
+      }
+    ],
+    "result": {
+      "item": "hqblock:warped_planks_stairs_out",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "minecraft:warped_planks"
+      }
+    ]
+  }
+}

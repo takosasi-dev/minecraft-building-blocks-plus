@@ -1,0 +1,39 @@
+{
+  "format_version": "1.26.20",
+  "minecraft:block": {
+    "description": {
+      "identifier": "hqblock:wa_tamajari_full",
+      "menu_category": {
+        "category": "construction",
+        "group": "hqblock:itemGroup.name.wa"
+      }
+    },
+    "components": {
+      "minecraft:display_name": "tile.hqblock:wa_tamajari_full.name",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "hqblock_hqblock_wa_tamajari",
+          "render_method": "opaque"
+        }
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 0.5
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 0.5
+      },
+      "minecraft:light_dampening": 15,
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:transformation": {
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "minecraft:tags": [
+        "minecraft:is_shovel_item_destructible"
+      ]
+    }
+  }
+}

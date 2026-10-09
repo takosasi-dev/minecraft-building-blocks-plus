@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "hqblock:rooted_dirt_stairs_stonecutter"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "minecraft:dirt_with_roots"
+      }
+    ],
+    "result": {
+      "item": "hqblock:rooted_dirt_stairs",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "minecraft:dirt_with_roots"
+      }
+    ]
+  }
+}

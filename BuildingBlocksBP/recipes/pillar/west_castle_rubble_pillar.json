@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "hqblock:west_castle_rubble_pillar_stonecutter"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "hqblock:west_castle_rubble_full"
+      }
+    ],
+    "result": {
+      "item": "hqblock:west_castle_rubble_pillar",
+      "count": 2
+    },
+    "unlock": [
+      {
+        "item": "hqblock:west_castle_rubble_full"
+      }
+    ]
+  }
+}

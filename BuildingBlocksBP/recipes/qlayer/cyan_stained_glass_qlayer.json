@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "hqblock:cyan_stained_glass_qlayer_stonecutter"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "minecraft:cyan_stained_glass"
+      }
+    ],
+    "result": {
+      "item": "hqblock:cyan_stained_glass_qlayer",
+      "count": 4
+    },
+    "unlock": [
+      {
+        "item": "minecraft:cyan_stained_glass"
+      }
+    ]
+  }
+}

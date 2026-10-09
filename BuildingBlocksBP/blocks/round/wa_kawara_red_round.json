@@ -1,0 +1,167 @@
+{
+  "format_version": "1.26.20",
+  "minecraft:block": {
+    "description": {
+      "identifier": "hqblock:wa_kawara_red_round",
+      "menu_category": {
+        "category": "construction",
+        "group": "hqblock:itemGroup.name.wa"
+      }
+    },
+    "components": {
+      "minecraft:display_name": "tile.hqblock:wa_kawara_red_round.name",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "hqblock_hqblock_wa_kawara_red",
+          "render_method": "opaque"
+        },
+        "up": {
+          "texture": "hqblock_hqblock_wa_kawara_red_top",
+          "render_method": "opaque"
+        },
+        "down": {
+          "texture": "hqblock_hqblock_wa_kawara_red_bottom",
+          "render_method": "opaque"
+        }
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 1.25
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 4.2
+      },
+      "minecraft:light_dampening": 0,
+      "minecraft:geometry": "geometry.hqblock.round",
+      "minecraft:collision_box": [
+        {
+          "origin": [
+            -8,
+            0,
+            -4
+          ],
+          "size": [
+            2,
+            16,
+            8
+          ]
+        },
+        {
+          "origin": [
+            -6,
+            0,
+            -6
+          ],
+          "size": [
+            2,
+            16,
+            12
+          ]
+        },
+        {
+          "origin": [
+            -4,
+            0,
+            -7
+          ],
+          "size": [
+            2,
+            16,
+            14
+          ]
+        },
+        {
+          "origin": [
+            -2,
+            0,
+            -8
+          ],
+          "size": [
+            2,
+            16,
+            16
+          ]
+        },
+        {
+          "origin": [
+            0,
+            0,
+            -8
+          ],
+          "size": [
+            2,
+            16,
+            16
+          ]
+        },
+        {
+          "origin": [
+            2,
+            0,
+            -7
+          ],
+          "size": [
+            2,
+            16,
+            14
+          ]
+        },
+        {
+          "origin": [
+            4,
+            0,
+            -6
+          ],
+          "size": [
+            2,
+            16,
+            12
+          ]
+        },
+        {
+          "origin": [
+            6,
+            0,
+            -4
+          ],
+          "size": [
+            2,
+            16,
+            8
+          ]
+        }
+      ],
+      "minecraft:selection_box": {
+        "origin": [
+          -8,
+          0,
+          -8
+        ],
+        "size": [
+          16,
+          16,
+          16
+        ]
+      },
+      "minecraft:transformation": {
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "minecraft:liquid_detection": {
+        "detection_rules": [
+          {
+            "liquid_type": "water",
+            "can_contain_liquid": true,
+            "on_liquid_touches": "blocking",
+            "use_liquid_clipping": true
+          }
+        ]
+      },
+      "minecraft:tags": [
+        "minecraft:is_pickaxe_item_destructible"
+      ]
+    }
+  }
+}

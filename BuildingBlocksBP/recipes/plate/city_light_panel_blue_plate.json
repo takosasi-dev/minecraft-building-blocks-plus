@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "hqblock:city_light_panel_blue_plate_stonecutter"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "hqblock:city_light_panel_blue_full"
+      }
+    ],
+    "result": {
+      "item": "hqblock:city_light_panel_blue_plate",
+      "count": 8
+    },
+    "unlock": [
+      {
+        "item": "hqblock:city_light_panel_blue_full"
+      }
+    ]
+  }
+}

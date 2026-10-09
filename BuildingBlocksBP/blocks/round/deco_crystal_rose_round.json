@@ -1,0 +1,181 @@
+{
+  "format_version": "1.26.20",
+  "minecraft:block": {
+    "description": {
+      "identifier": "hqblock:deco_crystal_rose_round",
+      "menu_category": {
+        "category": "construction",
+        "group": "hqblock:itemGroup.name.deco"
+      },
+      "states": {
+        "hqblock:lit": [
+          true,
+          false
+        ]
+      }
+    },
+    "components": {
+      "minecraft:display_name": "tile.hqblock:deco_crystal_rose_round.name",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "hqblock_hqblock_deco_crystal_rose",
+          "render_method": "opaque"
+        }
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 1.5
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 1.5
+      },
+      "minecraft:light_dampening": 0,
+      "minecraft:geometry": "geometry.hqblock.round",
+      "minecraft:collision_box": [
+        {
+          "origin": [
+            -8,
+            0,
+            -4
+          ],
+          "size": [
+            2,
+            16,
+            8
+          ]
+        },
+        {
+          "origin": [
+            -6,
+            0,
+            -6
+          ],
+          "size": [
+            2,
+            16,
+            12
+          ]
+        },
+        {
+          "origin": [
+            -4,
+            0,
+            -7
+          ],
+          "size": [
+            2,
+            16,
+            14
+          ]
+        },
+        {
+          "origin": [
+            -2,
+            0,
+            -8
+          ],
+          "size": [
+            2,
+            16,
+            16
+          ]
+        },
+        {
+          "origin": [
+            0,
+            0,
+            -8
+          ],
+          "size": [
+            2,
+            16,
+            16
+          ]
+        },
+        {
+          "origin": [
+            2,
+            0,
+            -7
+          ],
+          "size": [
+            2,
+            16,
+            14
+          ]
+        },
+        {
+          "origin": [
+            4,
+            0,
+            -6
+          ],
+          "size": [
+            2,
+            16,
+            12
+          ]
+        },
+        {
+          "origin": [
+            6,
+            0,
+            -4
+          ],
+          "size": [
+            2,
+            16,
+            8
+          ]
+        }
+      ],
+      "minecraft:selection_box": {
+        "origin": [
+          -8,
+          0,
+          -8
+        ],
+        "size": [
+          16,
+          16,
+          16
+        ]
+      },
+      "minecraft:transformation": {
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "minecraft:liquid_detection": {
+        "detection_rules": [
+          {
+            "liquid_type": "water",
+            "can_contain_liquid": true,
+            "on_liquid_touches": "blocking",
+            "use_liquid_clipping": true
+          }
+        ]
+      },
+      "minecraft:light_emission": 12,
+      "minecraft:tags": [
+        "minecraft:is_pickaxe_item_destructible"
+      ],
+      "hqblock:toggle": {}
+    },
+    "permutations": [
+      {
+        "condition": "!q.block_state('hqblock:lit')",
+        "components": {
+          "minecraft:light_emission": 0,
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "hqblock_hqblock_deco_crystal_rose_off",
+              "render_method": "opaque"
+            }
+          }
+        }
+      }
+    ]
+  }
+}

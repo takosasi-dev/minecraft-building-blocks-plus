@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "hqblock:amethyst_block_slab_stonecutter"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "minecraft:amethyst_block"
+      }
+    ],
+    "result": {
+      "item": "hqblock:amethyst_block_slab",
+      "count": 2
+    },
+    "unlock": [
+      {
+        "item": "minecraft:amethyst_block"
+      }
+    ]
+  }
+}

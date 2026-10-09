@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "hqblock:polished_tuff_slope_in_stonecutter"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "minecraft:polished_tuff"
+      }
+    ],
+    "result": {
+      "item": "hqblock:polished_tuff_slope_in",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "minecraft:polished_tuff"
+      }
+    ]
+  }
+}

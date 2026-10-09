@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "hqblock:dark_prismarine_dcorner_stonecutter"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "minecraft:dark_prismarine"
+      }
+    ],
+    "result": {
+      "item": "hqblock:dark_prismarine_dcorner",
+      "count": 4
+    },
+    "unlock": [
+      {
+        "item": "minecraft:dark_prismarine"
+      }
+    ]
+  }
+}

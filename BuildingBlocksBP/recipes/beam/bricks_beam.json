@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "hqblock:bricks_beam_stonecutter"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "minecraft:brick_block"
+      }
+    ],
+    "result": {
+      "item": "hqblock:bricks_beam",
+      "count": 4
+    },
+    "unlock": [
+      {
+        "item": "minecraft:brick_block"
+      }
+    ]
+  }
+}

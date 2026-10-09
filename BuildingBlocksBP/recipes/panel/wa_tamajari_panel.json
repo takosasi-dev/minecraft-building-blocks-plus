@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "hqblock:wa_tamajari_panel_stonecutter"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "hqblock:wa_tamajari_full"
+      }
+    ],
+    "result": {
+      "item": "hqblock:wa_tamajari_panel",
+      "count": 8
+    },
+    "unlock": [
+      {
+        "item": "hqblock:wa_tamajari_full"
+      }
+    ]
+  }
+}

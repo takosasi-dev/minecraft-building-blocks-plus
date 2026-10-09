@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "hqblock:nether_wart_block_slope_stonecutter"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "minecraft:nether_wart_block"
+      }
+    ],
+    "result": {
+      "item": "hqblock:nether_wart_block_slope",
+      "count": 2
+    },
+    "unlock": [
+      {
+        "item": "minecraft:nether_wart_block"
+      }
+    ]
+  }
+}

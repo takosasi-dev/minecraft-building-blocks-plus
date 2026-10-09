@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "hqblock:nat_magic_circle_violet_plate_stonecutter"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "hqblock:nat_magic_circle_violet_full"
+      }
+    ],
+    "result": {
+      "item": "hqblock:nat_magic_circle_violet_plate",
+      "count": 8
+    },
+    "unlock": [
+      {
+        "item": "hqblock:nat_magic_circle_violet_full"
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "hqblock:granite_qlayer_stonecutter"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "minecraft:granite"
+      }
+    ],
+    "result": {
+      "item": "hqblock:granite_qlayer",
+      "count": 4
+    },
+    "unlock": [
+      {
+        "item": "minecraft:granite"
+      }
+    ]
+  }
+}

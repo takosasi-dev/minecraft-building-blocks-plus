@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "hqblock:purple_terracotta_slab_stonecutter"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "minecraft:purple_terracotta"
+      }
+    ],
+    "result": {
+      "item": "hqblock:purple_terracotta_slab",
+      "count": 2
+    },
+    "unlock": [
+      {
+        "item": "minecraft:purple_terracotta"
+      }
+    ]
+  }
+}

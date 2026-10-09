@@ -1,0 +1,31 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "hqblock:sf_epoxy_floor_full_crafting"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "ingredients": [
+      {
+        "item": "minecraft:smooth_stone"
+      },
+      {
+        "item": "minecraft:slime_ball"
+      },
+      {
+        "item": "minecraft:green_dye"
+      }
+    ],
+    "result": {
+      "item": "hqblock:sf_epoxy_floor_full",
+      "count": 4
+    },
+    "unlock": [
+      {
+        "item": "minecraft:smooth_stone"
+      }
+    ]
+  }
+}

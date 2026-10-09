@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "hqblock:deco_parquet_birch_spruce_panel_stonecutter"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "hqblock:deco_parquet_birch_spruce_full"
+      }
+    ],
+    "result": {
+      "item": "hqblock:deco_parquet_birch_spruce_panel",
+      "count": 8
+    },
+    "unlock": [
+      {
+        "item": "hqblock:deco_parquet_birch_spruce_full"
+      }
+    ]
+  }
+}

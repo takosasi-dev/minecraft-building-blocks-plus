@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "hqblock:wa_kawara_brown_arch_big_top_in_stonecutter"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "hqblock:wa_kawara_brown_full"
+      }
+    ],
+    "result": {
+      "item": "hqblock:wa_kawara_brown_arch_big_top_in",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "hqblock:wa_kawara_brown_full"
+      }
+    ]
+  }
+}

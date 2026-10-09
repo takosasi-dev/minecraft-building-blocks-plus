@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "hqblock:spruce_planks_capital_stonecutter"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "minecraft:spruce_planks"
+      }
+    ],
+    "result": {
+      "item": "hqblock:spruce_planks_capital",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "minecraft:spruce_planks"
+      }
+    ]
+  }
+}

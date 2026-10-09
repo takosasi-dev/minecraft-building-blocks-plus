@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "hqblock:netherrack_slab_stonecutter"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "minecraft:netherrack"
+      }
+    ],
+    "result": {
+      "item": "hqblock:netherrack_slab",
+      "count": 2
+    },
+    "unlock": [
+      {
+        "item": "minecraft:netherrack"
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "format_version": "1.26.20",
+  "minecraft:block": {
+    "description": {
+      "identifier": "hqblock:city_light_panel_white_full",
+      "menu_category": {
+        "category": "construction",
+        "group": "hqblock:itemGroup.name.city"
+      },
+      "states": {
+        "hqblock:lit": [
+          true,
+          false
+        ]
+      }
+    },
+    "components": {
+      "minecraft:display_name": "tile.hqblock:city_light_panel_white_full.name",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "hqblock_hqblock_city_light_panel_white",
+          "render_method": "opaque"
+        },
+        "up": {
+          "texture": "hqblock_hqblock_city_light_panel_white_up",
+          "render_method": "opaque"
+        },
+        "down": {
+          "texture": "hqblock_hqblock_city_light_panel_white_down",
+          "render_method": "opaque"
+        }
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 0.3
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 0.3
+      },
+      "minecraft:light_dampening": 15,
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:transformation": {
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "minecraft:light_emission": 15,
+      "hqblock:toggle": {}
+    },
+    "permutations": [
+      {
+        "condition": "!q.block_state('hqblock:lit')",
+        "components": {
+          "minecraft:light_emission": 0,
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "hqblock_hqblock_city_light_panel_white_off",
+              "render_method": "opaque"
+            },
+            "up": {
+              "texture": "hqblock_hqblock_city_light_panel_white_up_off",
+              "render_method": "opaque"
+            },
+            "down": {
+              "texture": "hqblock_hqblock_city_light_panel_white_down_off",
+              "render_method": "opaque"
+            }
+          }
+        }
+      }
+    ]
+  }
+}

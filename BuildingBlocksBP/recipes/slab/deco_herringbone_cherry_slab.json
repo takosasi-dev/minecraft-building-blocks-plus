@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "hqblock:deco_herringbone_cherry_slab_stonecutter"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "hqblock:deco_herringbone_cherry_full"
+      }
+    ],
+    "result": {
+      "item": "hqblock:deco_herringbone_cherry_slab",
+      "count": 2
+    },
+    "unlock": [
+      {
+        "item": "hqblock:deco_herringbone_cherry_full"
+      }
+    ]
+  }
+}

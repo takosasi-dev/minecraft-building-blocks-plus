@@ -1,0 +1,78 @@
+{
+  "format_version": "1.26.20",
+  "minecraft:block": {
+    "description": {
+      "identifier": "hqblock:china_denglong_full",
+      "menu_category": {
+        "category": "construction",
+        "group": "hqblock:itemGroup.name.china"
+      },
+      "states": {
+        "hqblock:lit": [
+          true,
+          false
+        ]
+      }
+    },
+    "components": {
+      "minecraft:display_name": "tile.hqblock:china_denglong_full.name",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "hqblock_hqblock_china_denglong",
+          "render_method": "opaque"
+        },
+        "up": {
+          "texture": "hqblock_hqblock_china_denglong_top",
+          "render_method": "opaque"
+        },
+        "down": {
+          "texture": "hqblock_hqblock_china_denglong_bottom",
+          "render_method": "opaque"
+        }
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 0.8
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 0.8
+      },
+      "minecraft:light_dampening": 15,
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:transformation": {
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "minecraft:light_emission": 15,
+      "minecraft:flammable": {
+        "catch_chance_modifier": 30,
+        "destroy_chance_modifier": 60
+      },
+      "hqblock:toggle": {}
+    },
+    "permutations": [
+      {
+        "condition": "!q.block_state('hqblock:lit')",
+        "components": {
+          "minecraft:light_emission": 0,
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "hqblock_hqblock_china_denglong_off",
+              "render_method": "opaque"
+            },
+            "up": {
+              "texture": "hqblock_hqblock_china_denglong_top_off",
+              "render_method": "opaque"
+            },
+            "down": {
+              "texture": "hqblock_hqblock_china_denglong_bottom_off",
+              "render_method": "opaque"
+            }
+          }
+        }
+      }
+    ]
+  }
+}

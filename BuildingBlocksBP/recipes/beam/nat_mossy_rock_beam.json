@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "hqblock:nat_mossy_rock_beam_stonecutter"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "hqblock:nat_mossy_rock_full"
+      }
+    ],
+    "result": {
+      "item": "hqblock:nat_mossy_rock_beam",
+      "count": 4
+    },
+    "unlock": [
+      {
+        "item": "hqblock:nat_mossy_rock_full"
+      }
+    ]
+  }
+}

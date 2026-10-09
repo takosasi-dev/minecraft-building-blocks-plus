@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "hqblock:wa_mikageishi_cut_vhalf_l_stonecutter"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "hqblock:wa_mikageishi_cut_full"
+      }
+    ],
+    "result": {
+      "item": "hqblock:wa_mikageishi_cut_vhalf_l",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "hqblock:wa_mikageishi_cut_full"
+      }
+    ]
+  }
+}

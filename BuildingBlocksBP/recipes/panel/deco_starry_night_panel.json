@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "hqblock:deco_starry_night_panel_stonecutter"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "hqblock:deco_starry_night_full"
+      }
+    ],
+    "result": {
+      "item": "hqblock:deco_starry_night_panel",
+      "count": 8
+    },
+    "unlock": [
+      {
+        "item": "hqblock:deco_starry_night_full"
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "hqblock:polished_tuff_arch_big_low_stonecutter"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "minecraft:polished_tuff"
+      }
+    ],
+    "result": {
+      "item": "hqblock:polished_tuff_arch_big_low",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "minecraft:polished_tuff"
+      }
+    ]
+  }
+}

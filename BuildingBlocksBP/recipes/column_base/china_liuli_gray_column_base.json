@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "hqblock:china_liuli_gray_column_base_stonecutter"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "hqblock:china_liuli_gray_full"
+      }
+    ],
+    "result": {
+      "item": "hqblock:china_liuli_gray_column_base",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "hqblock:china_liuli_gray_full"
+      }
+    ]
+  }
+}

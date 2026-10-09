@@ -1,0 +1,107 @@
+{
+  "format_version": "1.26.20",
+  "minecraft:block": {
+    "description": {
+      "identifier": "hqblock:quartz_block_capital",
+      "menu_category": {
+        "category": "construction",
+        "group": "hqblock:itemGroup.name.mineral"
+      }
+    },
+    "components": {
+      "minecraft:display_name": "tile.hqblock:quartz_block_capital.name",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "hqblock_quartz_block_side",
+          "render_method": "opaque"
+        },
+        "up": {
+          "texture": "hqblock_quartz_block_top",
+          "render_method": "opaque"
+        },
+        "down": {
+          "texture": "hqblock_quartz_block_top",
+          "render_method": "opaque"
+        }
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 0.8
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 0.8
+      },
+      "minecraft:light_dampening": 0,
+      "minecraft:geometry": "geometry.hqblock.capital",
+      "minecraft:collision_box": [
+        {
+          "origin": [
+            -4,
+            0,
+            -4
+          ],
+          "size": [
+            8,
+            10,
+            8
+          ]
+        },
+        {
+          "origin": [
+            -6,
+            10,
+            -6
+          ],
+          "size": [
+            12,
+            2,
+            12
+          ]
+        },
+        {
+          "origin": [
+            -7,
+            12,
+            -7
+          ],
+          "size": [
+            14,
+            4,
+            14
+          ]
+        }
+      ],
+      "minecraft:selection_box": {
+        "origin": [
+          -7,
+          0,
+          -7
+        ],
+        "size": [
+          14,
+          16,
+          14
+        ]
+      },
+      "minecraft:transformation": {
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "minecraft:liquid_detection": {
+        "detection_rules": [
+          {
+            "liquid_type": "water",
+            "can_contain_liquid": true,
+            "on_liquid_touches": "blocking",
+            "use_liquid_clipping": true
+          }
+        ]
+      },
+      "minecraft:tags": [
+        "minecraft:is_pickaxe_item_destructible"
+      ]
+    }
+  }
+}

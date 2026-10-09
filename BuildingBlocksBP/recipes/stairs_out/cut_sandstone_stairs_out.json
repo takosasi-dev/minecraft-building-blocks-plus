@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "hqblock:cut_sandstone_stairs_out_stonecutter"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "minecraft:cut_sandstone"
+      }
+    ],
+    "result": {
+      "item": "hqblock:cut_sandstone_stairs_out",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "minecraft:cut_sandstone"
+      }
+    ]
+  }
+}

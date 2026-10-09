@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "hqblock:wa_kawara_green_arch_stonecutter"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "hqblock:wa_kawara_green_full"
+      }
+    ],
+    "result": {
+      "item": "hqblock:wa_kawara_green_arch",
+      "count": 2
+    },
+    "unlock": [
+      {
+        "item": "hqblock:wa_kawara_green_full"
+      }
+    ]
+  }
+}

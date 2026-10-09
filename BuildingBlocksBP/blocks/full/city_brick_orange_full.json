@@ -1,0 +1,47 @@
+{
+  "format_version": "1.26.20",
+  "minecraft:block": {
+    "description": {
+      "identifier": "hqblock:city_brick_orange_full",
+      "menu_category": {
+        "category": "construction",
+        "group": "hqblock:itemGroup.name.city"
+      }
+    },
+    "components": {
+      "minecraft:display_name": "tile.hqblock:city_brick_orange_full.name",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "hqblock_hqblock_city_brick_orange",
+          "render_method": "opaque"
+        },
+        "up": {
+          "texture": "hqblock_hqblock_city_brick_orange_up",
+          "render_method": "opaque"
+        },
+        "down": {
+          "texture": "hqblock_hqblock_city_brick_orange_up",
+          "render_method": "opaque"
+        }
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 1.5
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 6
+      },
+      "minecraft:light_dampening": 15,
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:transformation": {
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "minecraft:tags": [
+        "minecraft:is_pickaxe_item_destructible"
+      ]
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "hqblock:wa_ajiro_stairs_stonecutter"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "hqblock:wa_ajiro_full"
+      }
+    ],
+    "result": {
+      "item": "hqblock:wa_ajiro_stairs",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "hqblock:wa_ajiro_full"
+      }
+    ]
+  }
+}

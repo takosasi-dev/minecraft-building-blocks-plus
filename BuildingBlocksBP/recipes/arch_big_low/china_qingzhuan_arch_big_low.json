@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "hqblock:china_qingzhuan_arch_big_low_stonecutter"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "hqblock:china_qingzhuan_full"
+      }
+    ],
+    "result": {
+      "item": "hqblock:china_qingzhuan_arch_big_low",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "hqblock:china_qingzhuan_full"
+      }
+    ]
+  }
+}

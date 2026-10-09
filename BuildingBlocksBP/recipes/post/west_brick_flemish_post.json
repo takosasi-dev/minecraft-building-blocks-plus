@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "hqblock:west_brick_flemish_post_stonecutter"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "hqblock:west_brick_flemish_full"
+      }
+    ],
+    "result": {
+      "item": "hqblock:west_brick_flemish_post",
+      "count": 4
+    },
+    "unlock": [
+      {
+        "item": "hqblock:west_brick_flemish_full"
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "hqblock:mangrove_log_plate_stonecutter"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "minecraft:mangrove_log"
+      }
+    ],
+    "result": {
+      "item": "hqblock:mangrove_log_plate",
+      "count": 8
+    },
+    "unlock": [
+      {
+        "item": "minecraft:mangrove_log"
+      }
+    ]
+  }
+}

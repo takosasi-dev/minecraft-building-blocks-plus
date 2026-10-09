@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "hqblock:wa_kawara_ibushi_round_stonecutter"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "hqblock:wa_kawara_ibushi_full"
+      }
+    ],
+    "result": {
+      "item": "hqblock:wa_kawara_ibushi_round",
+      "count": 2
+    },
+    "unlock": [
+      {
+        "item": "hqblock:wa_kawara_ibushi_full"
+      }
+    ]
+  }
+}

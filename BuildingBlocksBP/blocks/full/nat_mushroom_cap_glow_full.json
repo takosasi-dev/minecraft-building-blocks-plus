@@ -1,0 +1,81 @@
+{
+  "format_version": "1.26.20",
+  "minecraft:block": {
+    "description": {
+      "identifier": "hqblock:nat_mushroom_cap_glow_full",
+      "menu_category": {
+        "category": "construction",
+        "group": "hqblock:itemGroup.name.nature"
+      },
+      "states": {
+        "hqblock:lit": [
+          true,
+          false
+        ]
+      }
+    },
+    "components": {
+      "minecraft:display_name": "tile.hqblock:nat_mushroom_cap_glow_full.name",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "hqblock_hqblock_nat_mushroom_cap_glow",
+          "render_method": "opaque"
+        },
+        "up": {
+          "texture": "hqblock_hqblock_nat_mushroom_cap_glow_top",
+          "render_method": "opaque"
+        },
+        "down": {
+          "texture": "hqblock_hqblock_nat_mushroom_cap_glow_bottom",
+          "render_method": "opaque"
+        }
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 0.8
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 1
+      },
+      "minecraft:light_dampening": 15,
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:transformation": {
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "minecraft:light_emission": 10,
+      "minecraft:tags": [
+        "minecraft:is_axe_item_destructible"
+      ],
+      "minecraft:flammable": {
+        "catch_chance_modifier": 60,
+        "destroy_chance_modifier": 20
+      },
+      "hqblock:toggle": {}
+    },
+    "permutations": [
+      {
+        "condition": "!q.block_state('hqblock:lit')",
+        "components": {
+          "minecraft:light_emission": 0,
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "hqblock_hqblock_nat_mushroom_cap_glow_off",
+              "render_method": "opaque"
+            },
+            "up": {
+              "texture": "hqblock_hqblock_nat_mushroom_cap_glow_top_off",
+              "render_method": "opaque"
+            },
+            "down": {
+              "texture": "hqblock_hqblock_nat_mushroom_cap_glow_bottom_off",
+              "render_method": "opaque"
+            }
+          }
+        }
+      }
+    ]
+  }
+}

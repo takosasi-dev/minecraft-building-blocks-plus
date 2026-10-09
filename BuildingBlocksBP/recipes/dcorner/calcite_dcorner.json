@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "hqblock:calcite_dcorner_stonecutter"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "minecraft:calcite"
+      }
+    ],
+    "result": {
+      "item": "hqblock:calcite_dcorner",
+      "count": 4
+    },
+    "unlock": [
+      {
+        "item": "minecraft:calcite"
+      }
+    ]
+  }
+}

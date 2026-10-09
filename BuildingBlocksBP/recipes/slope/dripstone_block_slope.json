@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "hqblock:dripstone_block_slope_stonecutter"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "minecraft:dripstone_block"
+      }
+    ],
+    "result": {
+      "item": "hqblock:dripstone_block_slope",
+      "count": 2
+    },
+    "unlock": [
+      {
+        "item": "minecraft:dripstone_block"
+      }
+    ]
+  }
+}

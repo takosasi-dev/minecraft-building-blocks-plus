@@ -1,0 +1,31 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "hqblock:deco_gold_trim_quartz_full_crafting"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "ingredients": [
+      {
+        "item": "minecraft:quartz_block"
+      },
+      {
+        "item": "minecraft:gold_nugget"
+      },
+      {
+        "item": "minecraft:gold_nugget"
+      }
+    ],
+    "result": {
+      "item": "hqblock:deco_gold_trim_quartz_full",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "minecraft:quartz_block"
+      }
+    ]
+  }
+}

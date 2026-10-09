@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "hqblock:sf_epoxy_floor_panel_stonecutter"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "hqblock:sf_epoxy_floor_full"
+      }
+    ],
+    "result": {
+      "item": "hqblock:sf_epoxy_floor_panel",
+      "count": 8
+    },
+    "unlock": [
+      {
+        "item": "hqblock:sf_epoxy_floor_full"
+      }
+    ]
+  }
+}

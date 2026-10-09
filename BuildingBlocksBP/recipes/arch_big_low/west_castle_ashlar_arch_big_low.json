@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "hqblock:west_castle_ashlar_arch_big_low_stonecutter"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "hqblock:west_castle_ashlar_full"
+      }
+    ],
+    "result": {
+      "item": "hqblock:west_castle_ashlar_arch_big_low",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "hqblock:west_castle_ashlar_full"
+      }
+    ]
+  }
+}

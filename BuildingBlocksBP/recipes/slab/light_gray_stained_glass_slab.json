@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "hqblock:light_gray_stained_glass_slab_stonecutter"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "minecraft:light_gray_stained_glass"
+      }
+    ],
+    "result": {
+      "item": "hqblock:light_gray_stained_glass_slab",
+      "count": 2
+    },
+    "unlock": [
+      {
+        "item": "minecraft:light_gray_stained_glass"
+      }
+    ]
+  }
+}

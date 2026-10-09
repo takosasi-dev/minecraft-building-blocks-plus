@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "hqblock:stone_slope_out_stonecutter"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "minecraft:stone"
+      }
+    ],
+    "result": {
+      "item": "hqblock:stone_slope_out",
+      "count": 2
+    },
+    "unlock": [
+      {
+        "item": "minecraft:stone"
+      }
+    ]
+  }
+}

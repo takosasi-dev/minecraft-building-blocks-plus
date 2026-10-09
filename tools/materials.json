@@ -1,0 +1,3624 @@
+[
+  {
+    "id": "stone",
+    "name_en": "Stone",
+    "name_ja": "石",
+    "item": "minecraft:stone",
+    "tex": {
+      "side": "textures/blocks/stone"
+    },
+    "hardness": 1.5,
+    "blast": 6,
+    "sound": "stone",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "stone"
+  },
+  {
+    "id": "cobblestone",
+    "name_en": "Cobblestone",
+    "name_ja": "丸石",
+    "item": "minecraft:cobblestone",
+    "tex": {
+      "side": "textures/blocks/cobblestone"
+    },
+    "hardness": 2,
+    "blast": 6,
+    "sound": "stone",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "stone"
+  },
+  {
+    "id": "mossy_cobblestone",
+    "name_en": "Mossy Cobblestone",
+    "name_ja": "苔むした丸石",
+    "item": "minecraft:mossy_cobblestone",
+    "tex": {
+      "side": "textures/blocks/cobblestone_mossy"
+    },
+    "hardness": 2,
+    "blast": 6,
+    "sound": "stone",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "stone"
+  },
+  {
+    "id": "stone_bricks",
+    "name_en": "Stone Bricks",
+    "name_ja": "石レンガ",
+    "item": "minecraft:stone_bricks",
+    "tex": {
+      "side": "textures/blocks/stonebrick"
+    },
+    "hardness": 1.5,
+    "blast": 6,
+    "sound": "stone",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "stone"
+  },
+  {
+    "id": "mossy_stone_bricks",
+    "name_en": "Mossy Stone Bricks",
+    "name_ja": "苔むした石レンガ",
+    "item": "minecraft:mossy_stone_bricks",
+    "tex": {
+      "side": "textures/blocks/stonebrick_mossy"
+    },
+    "hardness": 1.5,
+    "blast": 6,
+    "sound": "stone",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "stone"
+  },
+  {
+    "id": "cracked_stone_bricks",
+    "name_en": "Cracked Stone Bricks",
+    "name_ja": "ひび割れた石レンガ",
+    "item": "minecraft:cracked_stone_bricks",
+    "tex": {
+      "side": "textures/blocks/stonebrick_cracked"
+    },
+    "hardness": 1.5,
+    "blast": 6,
+    "sound": "stone",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "stone"
+  },
+  {
+    "id": "smooth_stone",
+    "name_en": "Smooth Stone",
+    "name_ja": "滑らかな石",
+    "item": "minecraft:smooth_stone",
+    "tex": {
+      "side": "textures/blocks/stone_slab_top"
+    },
+    "hardness": 2,
+    "blast": 6,
+    "sound": "stone",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "stone"
+  },
+  {
+    "id": "granite",
+    "name_en": "Granite",
+    "name_ja": "花崗岩",
+    "item": "minecraft:granite",
+    "tex": {
+      "side": "textures/blocks/stone_granite"
+    },
+    "hardness": 1.5,
+    "blast": 6,
+    "sound": "stone",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "stone"
+  },
+  {
+    "id": "polished_granite",
+    "name_en": "Polished Granite",
+    "name_ja": "磨かれた花崗岩",
+    "item": "minecraft:polished_granite",
+    "tex": {
+      "side": "textures/blocks/stone_granite_smooth"
+    },
+    "hardness": 1.5,
+    "blast": 6,
+    "sound": "stone",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "stone"
+  },
+  {
+    "id": "diorite",
+    "name_en": "Diorite",
+    "name_ja": "閃緑岩",
+    "item": "minecraft:diorite",
+    "tex": {
+      "side": "textures/blocks/stone_diorite"
+    },
+    "hardness": 1.5,
+    "blast": 6,
+    "sound": "stone",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "stone"
+  },
+  {
+    "id": "polished_diorite",
+    "name_en": "Polished Diorite",
+    "name_ja": "磨かれた閃緑岩",
+    "item": "minecraft:polished_diorite",
+    "tex": {
+      "side": "textures/blocks/stone_diorite_smooth"
+    },
+    "hardness": 1.5,
+    "blast": 6,
+    "sound": "stone",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "stone"
+  },
+  {
+    "id": "andesite",
+    "name_en": "Andesite",
+    "name_ja": "安山岩",
+    "item": "minecraft:andesite",
+    "tex": {
+      "side": "textures/blocks/stone_andesite"
+    },
+    "hardness": 1.5,
+    "blast": 6,
+    "sound": "stone",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "stone"
+  },
+  {
+    "id": "polished_andesite",
+    "name_en": "Polished Andesite",
+    "name_ja": "磨かれた安山岩",
+    "item": "minecraft:polished_andesite",
+    "tex": {
+      "side": "textures/blocks/stone_andesite_smooth"
+    },
+    "hardness": 1.5,
+    "blast": 6,
+    "sound": "stone",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "stone"
+  },
+  {
+    "id": "deepslate",
+    "name_en": "Deepslate",
+    "name_ja": "深層岩",
+    "item": "minecraft:deepslate",
+    "tex": {
+      "side": "textures/blocks/deepslate/deepslate",
+      "up": "textures/blocks/deepslate/deepslate_top",
+      "down": "textures/blocks/deepslate/deepslate_top"
+    },
+    "hardness": 3,
+    "blast": 6,
+    "sound": "deepslate",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "stone"
+  },
+  {
+    "id": "cobbled_deepslate",
+    "name_en": "Cobbled Deepslate",
+    "name_ja": "深層岩の丸石",
+    "item": "minecraft:cobbled_deepslate",
+    "tex": {
+      "side": "textures/blocks/deepslate/cobbled_deepslate"
+    },
+    "hardness": 3.5,
+    "blast": 6,
+    "sound": "deepslate",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "stone"
+  },
+  {
+    "id": "polished_deepslate",
+    "name_en": "Polished Deepslate",
+    "name_ja": "磨かれた深層岩",
+    "item": "minecraft:polished_deepslate",
+    "tex": {
+      "side": "textures/blocks/deepslate/polished_deepslate"
+    },
+    "hardness": 3.5,
+    "blast": 6,
+    "sound": "deepslate",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "stone"
+  },
+  {
+    "id": "deepslate_bricks",
+    "name_en": "Deepslate Bricks",
+    "name_ja": "深層岩レンガ",
+    "item": "minecraft:deepslate_bricks",
+    "tex": {
+      "side": "textures/blocks/deepslate/deepslate_bricks"
+    },
+    "hardness": 3.5,
+    "blast": 6,
+    "sound": "deepslate_bricks",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "stone"
+  },
+  {
+    "id": "cracked_deepslate_bricks",
+    "name_en": "Cracked Deepslate Bricks",
+    "name_ja": "ひび割れた深層岩レンガ",
+    "item": "minecraft:cracked_deepslate_bricks",
+    "tex": {
+      "side": "textures/blocks/deepslate/cracked_deepslate_bricks"
+    },
+    "hardness": 3.5,
+    "blast": 6,
+    "sound": "deepslate_bricks",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "stone"
+  },
+  {
+    "id": "deepslate_tiles",
+    "name_en": "Deepslate Tiles",
+    "name_ja": "深層岩タイル",
+    "item": "minecraft:deepslate_tiles",
+    "tex": {
+      "side": "textures/blocks/deepslate/deepslate_tiles"
+    },
+    "hardness": 3.5,
+    "blast": 6,
+    "sound": "deepslate_bricks",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "stone"
+  },
+  {
+    "id": "cracked_deepslate_tiles",
+    "name_en": "Cracked Deepslate Tiles",
+    "name_ja": "ひび割れた深層岩タイル",
+    "item": "minecraft:cracked_deepslate_tiles",
+    "tex": {
+      "side": "textures/blocks/deepslate/cracked_deepslate_tiles"
+    },
+    "hardness": 3.5,
+    "blast": 6,
+    "sound": "deepslate_bricks",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "stone"
+  },
+  {
+    "id": "tuff",
+    "name_en": "Tuff",
+    "name_ja": "凝灰岩",
+    "item": "minecraft:tuff",
+    "tex": {
+      "side": "textures/blocks/tuff"
+    },
+    "hardness": 1.5,
+    "blast": 6,
+    "sound": "tuff",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "stone"
+  },
+  {
+    "id": "polished_tuff",
+    "name_en": "Polished Tuff",
+    "name_ja": "磨かれた凝灰岩",
+    "item": "minecraft:polished_tuff",
+    "tex": {
+      "side": "textures/blocks/polished_tuff"
+    },
+    "hardness": 1.5,
+    "blast": 6,
+    "sound": "polished_tuff",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "stone"
+  },
+  {
+    "id": "tuff_bricks",
+    "name_en": "Tuff Bricks",
+    "name_ja": "凝灰岩レンガ",
+    "item": "minecraft:tuff_bricks",
+    "tex": {
+      "side": "textures/blocks/tuff_bricks"
+    },
+    "hardness": 1.5,
+    "blast": 6,
+    "sound": "tuff_bricks",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "stone"
+  },
+  {
+    "id": "blackstone",
+    "name_en": "Blackstone",
+    "name_ja": "ブラックストーン",
+    "item": "minecraft:blackstone",
+    "tex": {
+      "side": "textures/blocks/blackstone",
+      "up": "textures/blocks/blackstone_top",
+      "down": "textures/blocks/blackstone_top"
+    },
+    "hardness": 1.5,
+    "blast": 6,
+    "sound": "stone",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "stone"
+  },
+  {
+    "id": "polished_blackstone",
+    "name_en": "Polished Blackstone",
+    "name_ja": "磨かれたブラックストーン",
+    "item": "minecraft:polished_blackstone",
+    "tex": {
+      "side": "textures/blocks/polished_blackstone"
+    },
+    "hardness": 2,
+    "blast": 6,
+    "sound": "stone",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "stone"
+  },
+  {
+    "id": "polished_blackstone_bricks",
+    "name_en": "Polished Blackstone Bricks",
+    "name_ja": "磨かれたブラックストーンレンガ",
+    "item": "minecraft:polished_blackstone_bricks",
+    "tex": {
+      "side": "textures/blocks/polished_blackstone_bricks"
+    },
+    "hardness": 1.5,
+    "blast": 6,
+    "sound": "stone",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "stone"
+  },
+  {
+    "id": "cracked_polished_blackstone_bricks",
+    "name_en": "Cracked Polished Blackstone Bricks",
+    "name_ja": "ひび割れた磨かれたブラックストーンレンガ",
+    "item": "minecraft:cracked_polished_blackstone_bricks",
+    "tex": {
+      "side": "textures/blocks/cracked_polished_blackstone_bricks"
+    },
+    "hardness": 1.5,
+    "blast": 6,
+    "sound": "stone",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "stone"
+  },
+  {
+    "id": "basalt",
+    "name_en": "Basalt",
+    "name_ja": "玄武岩",
+    "item": "minecraft:basalt",
+    "tex": {
+      "side": "textures/blocks/basalt_side",
+      "up": "textures/blocks/basalt_top",
+      "down": "textures/blocks/basalt_top"
+    },
+    "hardness": 1.25,
+    "blast": 4.2,
+    "sound": "basalt",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "stone"
+  },
+  {
+    "id": "polished_basalt",
+    "name_en": "Polished Basalt",
+    "name_ja": "磨かれた玄武岩",
+    "item": "minecraft:polished_basalt",
+    "tex": {
+      "side": "textures/blocks/polished_basalt_side",
+      "up": "textures/blocks/polished_basalt_top",
+      "down": "textures/blocks/polished_basalt_top"
+    },
+    "hardness": 1.25,
+    "blast": 4.2,
+    "sound": "basalt",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "stone"
+  },
+  {
+    "id": "smooth_basalt",
+    "name_en": "Smooth Basalt",
+    "name_ja": "滑らかな玄武岩",
+    "item": "minecraft:smooth_basalt",
+    "tex": {
+      "side": "textures/blocks/smooth_basalt"
+    },
+    "hardness": 1.25,
+    "blast": 4.2,
+    "sound": "basalt",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "stone"
+  },
+  {
+    "id": "calcite",
+    "name_en": "Calcite",
+    "name_ja": "方解石",
+    "item": "minecraft:calcite",
+    "tex": {
+      "side": "textures/blocks/calcite"
+    },
+    "hardness": 0.75,
+    "blast": 0.75,
+    "sound": "calcite",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "stone"
+  },
+  {
+    "id": "dripstone_block",
+    "name_en": "Dripstone Block",
+    "name_ja": "鍾乳石ブロック",
+    "item": "minecraft:dripstone_block",
+    "tex": {
+      "side": "textures/blocks/dripstone_block"
+    },
+    "hardness": 1.5,
+    "blast": 1,
+    "sound": "dripstone_block",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "stone"
+  },
+  {
+    "id": "obsidian",
+    "name_en": "Obsidian",
+    "name_ja": "黒曜石",
+    "item": "minecraft:obsidian",
+    "tex": {
+      "side": "textures/blocks/obsidian"
+    },
+    "hardness": 50,
+    "blast": 1200,
+    "sound": "stone",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "stone"
+  },
+  {
+    "id": "cinnabar",
+    "name_en": "Cinnabar",
+    "name_ja": "辰砂",
+    "item": "minecraft:cinnabar",
+    "tex": {
+      "side": "textures/blocks/cinnabar"
+    },
+    "hardness": 1.5,
+    "blast": 6,
+    "sound": "cinnabar",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "stone"
+  },
+  {
+    "id": "polished_cinnabar",
+    "name_en": "Polished Cinnabar",
+    "name_ja": "磨かれた辰砂",
+    "item": "minecraft:polished_cinnabar",
+    "tex": {
+      "side": "textures/blocks/polished_cinnabar"
+    },
+    "hardness": 1.5,
+    "blast": 6,
+    "sound": "cinnabar",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "stone"
+  },
+  {
+    "id": "cinnabar_bricks",
+    "name_en": "Cinnabar Bricks",
+    "name_ja": "辰砂レンガ",
+    "item": "minecraft:cinnabar_bricks",
+    "tex": {
+      "side": "textures/blocks/cinnabar_bricks"
+    },
+    "hardness": 1.5,
+    "blast": 6,
+    "sound": "cinnabar",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "stone"
+  },
+  {
+    "id": "sulfur",
+    "name_en": "Sulfur",
+    "name_ja": "硫黄",
+    "item": "minecraft:sulfur",
+    "tex": {
+      "side": "textures/blocks/sulfur"
+    },
+    "hardness": 1.5,
+    "blast": 6,
+    "sound": "sulfur",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "stone"
+  },
+  {
+    "id": "polished_sulfur",
+    "name_en": "Polished Sulfur",
+    "name_ja": "磨かれた硫黄",
+    "item": "minecraft:polished_sulfur",
+    "tex": {
+      "side": "textures/blocks/polished_sulfur"
+    },
+    "hardness": 1.5,
+    "blast": 6,
+    "sound": "sulfur",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "stone"
+  },
+  {
+    "id": "sulfur_bricks",
+    "name_en": "Sulfur Bricks",
+    "name_ja": "硫黄レンガ",
+    "item": "minecraft:sulfur_bricks",
+    "tex": {
+      "side": "textures/blocks/sulfur_bricks"
+    },
+    "hardness": 1.5,
+    "blast": 6,
+    "sound": "sulfur",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "stone"
+  },
+  {
+    "id": "oak_planks",
+    "name_en": "Oak Planks",
+    "name_ja": "オークの板材",
+    "item": "minecraft:oak_planks",
+    "tex": {
+      "side": "textures/blocks/planks_oak"
+    },
+    "hardness": 2,
+    "blast": 3,
+    "sound": "wood",
+    "tool": "axe",
+    "flammable": {
+      "catch": 5,
+      "destroy": 20
+    },
+    "render": "opaque",
+    "group": "wood"
+  },
+  {
+    "id": "spruce_planks",
+    "name_en": "Spruce Planks",
+    "name_ja": "トウヒの板材",
+    "item": "minecraft:spruce_planks",
+    "tex": {
+      "side": "textures/blocks/planks_spruce"
+    },
+    "hardness": 2,
+    "blast": 3,
+    "sound": "wood",
+    "tool": "axe",
+    "flammable": {
+      "catch": 5,
+      "destroy": 20
+    },
+    "render": "opaque",
+    "group": "wood"
+  },
+  {
+    "id": "birch_planks",
+    "name_en": "Birch Planks",
+    "name_ja": "シラカバの板材",
+    "item": "minecraft:birch_planks",
+    "tex": {
+      "side": "textures/blocks/planks_birch"
+    },
+    "hardness": 2,
+    "blast": 3,
+    "sound": "wood",
+    "tool": "axe",
+    "flammable": {
+      "catch": 5,
+      "destroy": 20
+    },
+    "render": "opaque",
+    "group": "wood"
+  },
+  {
+    "id": "jungle_planks",
+    "name_en": "Jungle Planks",
+    "name_ja": "ジャングルの板材",
+    "item": "minecraft:jungle_planks",
+    "tex": {
+      "side": "textures/blocks/planks_jungle"
+    },
+    "hardness": 2,
+    "blast": 3,
+    "sound": "wood",
+    "tool": "axe",
+    "flammable": {
+      "catch": 5,
+      "destroy": 20
+    },
+    "render": "opaque",
+    "group": "wood"
+  },
+  {
+    "id": "acacia_planks",
+    "name_en": "Acacia Planks",
+    "name_ja": "アカシアの板材",
+    "item": "minecraft:acacia_planks",
+    "tex": {
+      "side": "textures/blocks/planks_acacia"
+    },
+    "hardness": 2,
+    "blast": 3,
+    "sound": "wood",
+    "tool": "axe",
+    "flammable": {
+      "catch": 5,
+      "destroy": 20
+    },
+    "render": "opaque",
+    "group": "wood"
+  },
+  {
+    "id": "dark_oak_planks",
+    "name_en": "Dark Oak Planks",
+    "name_ja": "ダークオークの板材",
+    "item": "minecraft:dark_oak_planks",
+    "tex": {
+      "side": "textures/blocks/planks_big_oak"
+    },
+    "hardness": 2,
+    "blast": 3,
+    "sound": "wood",
+    "tool": "axe",
+    "flammable": {
+      "catch": 5,
+      "destroy": 20
+    },
+    "render": "opaque",
+    "group": "wood"
+  },
+  {
+    "id": "mangrove_planks",
+    "name_en": "Mangrove Planks",
+    "name_ja": "マングローブの板材",
+    "item": "minecraft:mangrove_planks",
+    "tex": {
+      "side": "textures/blocks/mangrove_planks"
+    },
+    "hardness": 2,
+    "blast": 3,
+    "sound": "wood",
+    "tool": "axe",
+    "flammable": {
+      "catch": 5,
+      "destroy": 20
+    },
+    "render": "opaque",
+    "group": "wood"
+  },
+  {
+    "id": "cherry_planks",
+    "name_en": "Cherry Planks",
+    "name_ja": "サクラの板材",
+    "item": "minecraft:cherry_planks",
+    "tex": {
+      "side": "textures/blocks/cherry_planks"
+    },
+    "hardness": 2,
+    "blast": 3,
+    "sound": "cherry_wood",
+    "tool": "axe",
+    "flammable": {
+      "catch": 5,
+      "destroy": 20
+    },
+    "render": "opaque",
+    "group": "wood"
+  },
+  {
+    "id": "pale_oak_planks",
+    "name_en": "Pale Oak Planks",
+    "name_ja": "ペールオークの板材",
+    "item": "minecraft:pale_oak_planks",
+    "tex": {
+      "side": "textures/blocks/pale_oak_planks"
+    },
+    "hardness": 2,
+    "blast": 3,
+    "sound": "wood",
+    "tool": "axe",
+    "flammable": {
+      "catch": 5,
+      "destroy": 20
+    },
+    "render": "opaque",
+    "group": "wood"
+  },
+  {
+    "id": "poplar_planks",
+    "name_en": "Poplar Planks",
+    "name_ja": "ポプラの板材",
+    "item": "minecraft:poplar_planks",
+    "tex": {
+      "side": "textures/blocks/poplar_planks"
+    },
+    "hardness": 2,
+    "blast": 3,
+    "sound": "wood",
+    "tool": "axe",
+    "flammable": {
+      "catch": 5,
+      "destroy": 20
+    },
+    "render": "opaque",
+    "group": "wood"
+  },
+  {
+    "id": "bamboo_planks",
+    "name_en": "Bamboo Planks",
+    "name_ja": "竹の板材",
+    "item": "minecraft:bamboo_planks",
+    "tex": {
+      "side": "textures/blocks/bamboo_planks"
+    },
+    "hardness": 2,
+    "blast": 3,
+    "sound": "bamboo_wood",
+    "tool": "axe",
+    "flammable": {
+      "catch": 5,
+      "destroy": 20
+    },
+    "render": "opaque",
+    "group": "wood"
+  },
+  {
+    "id": "crimson_planks",
+    "name_en": "Crimson Planks",
+    "name_ja": "真紅の板材",
+    "item": "minecraft:crimson_planks",
+    "tex": {
+      "side": "textures/blocks/huge_fungus/crimson_planks"
+    },
+    "hardness": 2,
+    "blast": 3,
+    "sound": "nether_wood",
+    "tool": "axe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "wood"
+  },
+  {
+    "id": "warped_planks",
+    "name_en": "Warped Planks",
+    "name_ja": "歪んだ板材",
+    "item": "minecraft:warped_planks",
+    "tex": {
+      "side": "textures/blocks/huge_fungus/warped_planks"
+    },
+    "hardness": 2,
+    "blast": 3,
+    "sound": "nether_wood",
+    "tool": "axe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "wood"
+  },
+  {
+    "id": "oak_log",
+    "name_en": "Oak Log",
+    "name_ja": "オークの原木",
+    "item": "minecraft:oak_log",
+    "tex": {
+      "side": "textures/blocks/log_oak",
+      "up": "textures/blocks/log_oak_top",
+      "down": "textures/blocks/log_oak_top"
+    },
+    "hardness": 2,
+    "blast": 2,
+    "sound": "wood",
+    "tool": "axe",
+    "flammable": {
+      "catch": 5,
+      "destroy": 5
+    },
+    "render": "opaque",
+    "group": "log"
+  },
+  {
+    "id": "spruce_log",
+    "name_en": "Spruce Log",
+    "name_ja": "トウヒの原木",
+    "item": "minecraft:spruce_log",
+    "tex": {
+      "side": "textures/blocks/log_spruce",
+      "up": "textures/blocks/log_spruce_top",
+      "down": "textures/blocks/log_spruce_top"
+    },
+    "hardness": 2,
+    "blast": 2,
+    "sound": "wood",
+    "tool": "axe",
+    "flammable": {
+      "catch": 5,
+      "destroy": 5
+    },
+    "render": "opaque",
+    "group": "log"
+  },
+  {
+    "id": "birch_log",
+    "name_en": "Birch Log",
+    "name_ja": "シラカバの原木",
+    "item": "minecraft:birch_log",
+    "tex": {
+      "side": "textures/blocks/log_birch",
+      "up": "textures/blocks/log_birch_top",
+      "down": "textures/blocks/log_birch_top"
+    },
+    "hardness": 2,
+    "blast": 2,
+    "sound": "wood",
+    "tool": "axe",
+    "flammable": {
+      "catch": 5,
+      "destroy": 5
+    },
+    "render": "opaque",
+    "group": "log"
+  },
+  {
+    "id": "jungle_log",
+    "name_en": "Jungle Log",
+    "name_ja": "ジャングルの原木",
+    "item": "minecraft:jungle_log",
+    "tex": {
+      "side": "textures/blocks/log_jungle",
+      "up": "textures/blocks/log_jungle_top",
+      "down": "textures/blocks/log_jungle_top"
+    },
+    "hardness": 2,
+    "blast": 2,
+    "sound": "wood",
+    "tool": "axe",
+    "flammable": {
+      "catch": 5,
+      "destroy": 5
+    },
+    "render": "opaque",
+    "group": "log"
+  },
+  {
+    "id": "acacia_log",
+    "name_en": "Acacia Log",
+    "name_ja": "アカシアの原木",
+    "item": "minecraft:acacia_log",
+    "tex": {
+      "side": "textures/blocks/log_acacia",
+      "up": "textures/blocks/log_acacia_top",
+      "down": "textures/blocks/log_acacia_top"
+    },
+    "hardness": 2,
+    "blast": 2,
+    "sound": "wood",
+    "tool": "axe",
+    "flammable": {
+      "catch": 5,
+      "destroy": 5
+    },
+    "render": "opaque",
+    "group": "log"
+  },
+  {
+    "id": "dark_oak_log",
+    "name_en": "Dark Oak Log",
+    "name_ja": "ダークオークの原木",
+    "item": "minecraft:dark_oak_log",
+    "tex": {
+      "side": "textures/blocks/log_big_oak",
+      "up": "textures/blocks/log_big_oak_top",
+      "down": "textures/blocks/log_big_oak_top"
+    },
+    "hardness": 2,
+    "blast": 2,
+    "sound": "wood",
+    "tool": "axe",
+    "flammable": {
+      "catch": 5,
+      "destroy": 5
+    },
+    "render": "opaque",
+    "group": "log"
+  },
+  {
+    "id": "mangrove_log",
+    "name_en": "Mangrove Log",
+    "name_ja": "マングローブの原木",
+    "item": "minecraft:mangrove_log",
+    "tex": {
+      "side": "textures/blocks/mangrove_log_side",
+      "up": "textures/blocks/mangrove_log_top",
+      "down": "textures/blocks/mangrove_log_top"
+    },
+    "hardness": 2,
+    "blast": 2,
+    "sound": "wood",
+    "tool": "axe",
+    "flammable": {
+      "catch": 5,
+      "destroy": 5
+    },
+    "render": "opaque",
+    "group": "log"
+  },
+  {
+    "id": "cherry_log",
+    "name_en": "Cherry Log",
+    "name_ja": "サクラの原木",
+    "item": "minecraft:cherry_log",
+    "tex": {
+      "side": "textures/blocks/cherry_log_side",
+      "up": "textures/blocks/cherry_log_top",
+      "down": "textures/blocks/cherry_log_top"
+    },
+    "hardness": 2,
+    "blast": 2,
+    "sound": "cherry_wood",
+    "tool": "axe",
+    "flammable": {
+      "catch": 5,
+      "destroy": 5
+    },
+    "render": "opaque",
+    "group": "log"
+  },
+  {
+    "id": "pale_oak_log",
+    "name_en": "Pale Oak Log",
+    "name_ja": "ペールオークの原木",
+    "item": "minecraft:pale_oak_log",
+    "tex": {
+      "side": "textures/blocks/pale_oak_log_side",
+      "up": "textures/blocks/pale_oak_log_top",
+      "down": "textures/blocks/pale_oak_log_top"
+    },
+    "hardness": 2,
+    "blast": 2,
+    "sound": "wood",
+    "tool": "axe",
+    "flammable": {
+      "catch": 5,
+      "destroy": 5
+    },
+    "render": "opaque",
+    "group": "log"
+  },
+  {
+    "id": "poplar_log",
+    "name_en": "Poplar Log",
+    "name_ja": "ポプラの原木",
+    "item": "minecraft:poplar_log",
+    "tex": {
+      "side": "textures/blocks/poplar_log_side",
+      "up": "textures/blocks/poplar_log_top",
+      "down": "textures/blocks/poplar_log_top"
+    },
+    "hardness": 2,
+    "blast": 2,
+    "sound": "wood",
+    "tool": "axe",
+    "flammable": {
+      "catch": 5,
+      "destroy": 5
+    },
+    "render": "opaque",
+    "group": "log"
+  },
+  {
+    "id": "crimson_stem",
+    "name_en": "Crimson Stem",
+    "name_ja": "真紅の幹",
+    "item": "minecraft:crimson_stem",
+    "tex": {
+      "side": "textures/blocks/huge_fungus/crimson_log_side",
+      "up": "textures/blocks/huge_fungus/crimson_log_top",
+      "down": "textures/blocks/huge_fungus/crimson_log_top"
+    },
+    "hardness": 2,
+    "blast": 2,
+    "sound": "stem",
+    "tool": "axe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "log"
+  },
+  {
+    "id": "warped_stem",
+    "name_en": "Warped Stem",
+    "name_ja": "歪んだ幹",
+    "item": "minecraft:warped_stem",
+    "tex": {
+      "side": "textures/blocks/huge_fungus/warped_stem_side",
+      "up": "textures/blocks/huge_fungus/warped_stem_top",
+      "down": "textures/blocks/huge_fungus/warped_stem_top"
+    },
+    "hardness": 2,
+    "blast": 2,
+    "sound": "stem",
+    "tool": "axe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "log"
+  },
+  {
+    "id": "bamboo_block",
+    "name_en": "Block of Bamboo",
+    "name_ja": "竹ブロック",
+    "item": "minecraft:bamboo_block",
+    "tex": {
+      "side": "textures/blocks/bamboo_block",
+      "up": "textures/blocks/bamboo_block_top",
+      "down": "textures/blocks/bamboo_block_top"
+    },
+    "hardness": 2,
+    "blast": 3,
+    "sound": "bamboo_wood",
+    "tool": "axe",
+    "flammable": {
+      "catch": 5,
+      "destroy": 5
+    },
+    "render": "opaque",
+    "group": "log"
+  },
+  {
+    "id": "stripped_oak_log",
+    "name_en": "Stripped Oak Log",
+    "name_ja": "樹皮を剥いだオークの原木",
+    "item": "minecraft:stripped_oak_log",
+    "tex": {
+      "side": "textures/blocks/stripped_oak_log",
+      "up": "textures/blocks/stripped_oak_log_top",
+      "down": "textures/blocks/stripped_oak_log_top"
+    },
+    "hardness": 2,
+    "blast": 2,
+    "sound": "wood",
+    "tool": "axe",
+    "flammable": {
+      "catch": 5,
+      "destroy": 5
+    },
+    "render": "opaque",
+    "group": "log"
+  },
+  {
+    "id": "stripped_spruce_log",
+    "name_en": "Stripped Spruce Log",
+    "name_ja": "樹皮を剥いだトウヒの原木",
+    "item": "minecraft:stripped_spruce_log",
+    "tex": {
+      "side": "textures/blocks/stripped_spruce_log",
+      "up": "textures/blocks/stripped_spruce_log_top",
+      "down": "textures/blocks/stripped_spruce_log_top"
+    },
+    "hardness": 2,
+    "blast": 2,
+    "sound": "wood",
+    "tool": "axe",
+    "flammable": {
+      "catch": 5,
+      "destroy": 5
+    },
+    "render": "opaque",
+    "group": "log"
+  },
+  {
+    "id": "stripped_birch_log",
+    "name_en": "Stripped Birch Log",
+    "name_ja": "樹皮を剥いだシラカバの原木",
+    "item": "minecraft:stripped_birch_log",
+    "tex": {
+      "side": "textures/blocks/stripped_birch_log",
+      "up": "textures/blocks/stripped_birch_log_top",
+      "down": "textures/blocks/stripped_birch_log_top"
+    },
+    "hardness": 2,
+    "blast": 2,
+    "sound": "wood",
+    "tool": "axe",
+    "flammable": {
+      "catch": 5,
+      "destroy": 5
+    },
+    "render": "opaque",
+    "group": "log"
+  },
+  {
+    "id": "stripped_jungle_log",
+    "name_en": "Stripped Jungle Log",
+    "name_ja": "樹皮を剥いだジャングルの原木",
+    "item": "minecraft:stripped_jungle_log",
+    "tex": {
+      "side": "textures/blocks/stripped_jungle_log",
+      "up": "textures/blocks/stripped_jungle_log_top",
+      "down": "textures/blocks/stripped_jungle_log_top"
+    },
+    "hardness": 2,
+    "blast": 2,
+    "sound": "wood",
+    "tool": "axe",
+    "flammable": {
+      "catch": 5,
+      "destroy": 5
+    },
+    "render": "opaque",
+    "group": "log"
+  },
+  {
+    "id": "stripped_acacia_log",
+    "name_en": "Stripped Acacia Log",
+    "name_ja": "樹皮を剥いだアカシアの原木",
+    "item": "minecraft:stripped_acacia_log",
+    "tex": {
+      "side": "textures/blocks/stripped_acacia_log",
+      "up": "textures/blocks/stripped_acacia_log_top",
+      "down": "textures/blocks/stripped_acacia_log_top"
+    },
+    "hardness": 2,
+    "blast": 2,
+    "sound": "wood",
+    "tool": "axe",
+    "flammable": {
+      "catch": 5,
+      "destroy": 5
+    },
+    "render": "opaque",
+    "group": "log"
+  },
+  {
+    "id": "stripped_dark_oak_log",
+    "name_en": "Stripped Dark Oak Log",
+    "name_ja": "樹皮を剥いだダークオークの原木",
+    "item": "minecraft:stripped_dark_oak_log",
+    "tex": {
+      "side": "textures/blocks/stripped_dark_oak_log",
+      "up": "textures/blocks/stripped_dark_oak_log_top",
+      "down": "textures/blocks/stripped_dark_oak_log_top"
+    },
+    "hardness": 2,
+    "blast": 2,
+    "sound": "wood",
+    "tool": "axe",
+    "flammable": {
+      "catch": 5,
+      "destroy": 5
+    },
+    "render": "opaque",
+    "group": "log"
+  },
+  {
+    "id": "stripped_mangrove_log",
+    "name_en": "Stripped Mangrove Log",
+    "name_ja": "樹皮を剥いだマングローブの原木",
+    "item": "minecraft:stripped_mangrove_log",
+    "tex": {
+      "side": "textures/blocks/stripped_mangrove_log_side",
+      "up": "textures/blocks/stripped_mangrove_log_top",
+      "down": "textures/blocks/stripped_mangrove_log_top"
+    },
+    "hardness": 2,
+    "blast": 2,
+    "sound": "wood",
+    "tool": "axe",
+    "flammable": {
+      "catch": 5,
+      "destroy": 5
+    },
+    "render": "opaque",
+    "group": "log"
+  },
+  {
+    "id": "stripped_cherry_log",
+    "name_en": "Stripped Cherry Log",
+    "name_ja": "樹皮を剥いだサクラの原木",
+    "item": "minecraft:stripped_cherry_log",
+    "tex": {
+      "side": "textures/blocks/stripped_cherry_log_side",
+      "up": "textures/blocks/stripped_cherry_log_top",
+      "down": "textures/blocks/stripped_cherry_log_top"
+    },
+    "hardness": 2,
+    "blast": 2,
+    "sound": "cherry_wood",
+    "tool": "axe",
+    "flammable": {
+      "catch": 5,
+      "destroy": 5
+    },
+    "render": "opaque",
+    "group": "log"
+  },
+  {
+    "id": "stripped_pale_oak_log",
+    "name_en": "Stripped Pale Oak Log",
+    "name_ja": "樹皮を剥いだペールオークの原木",
+    "item": "minecraft:stripped_pale_oak_log",
+    "tex": {
+      "side": "textures/blocks/stripped_pale_oak_log_side",
+      "up": "textures/blocks/stripped_pale_oak_log_top",
+      "down": "textures/blocks/stripped_pale_oak_log_top"
+    },
+    "hardness": 2,
+    "blast": 2,
+    "sound": "wood",
+    "tool": "axe",
+    "flammable": {
+      "catch": 5,
+      "destroy": 5
+    },
+    "render": "opaque",
+    "group": "log"
+  },
+  {
+    "id": "stripped_poplar_log",
+    "name_en": "Stripped Poplar Log",
+    "name_ja": "樹皮を剥いだポプラの原木",
+    "item": "minecraft:stripped_poplar_log",
+    "tex": {
+      "side": "textures/blocks/stripped_poplar_log_side",
+      "up": "textures/blocks/stripped_poplar_log_top",
+      "down": "textures/blocks/stripped_poplar_log_top"
+    },
+    "hardness": 2,
+    "blast": 2,
+    "sound": "wood",
+    "tool": "axe",
+    "flammable": {
+      "catch": 5,
+      "destroy": 5
+    },
+    "render": "opaque",
+    "group": "log"
+  },
+  {
+    "id": "stripped_crimson_stem",
+    "name_en": "Stripped Crimson Stem",
+    "name_ja": "表皮を剥いだ真紅の幹",
+    "item": "minecraft:stripped_crimson_stem",
+    "tex": {
+      "side": "textures/blocks/huge_fungus/stripped_crimson_stem_side",
+      "up": "textures/blocks/huge_fungus/stripped_crimson_stem_top",
+      "down": "textures/blocks/huge_fungus/stripped_crimson_stem_top"
+    },
+    "hardness": 2,
+    "blast": 2,
+    "sound": "stem",
+    "tool": "axe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "log"
+  },
+  {
+    "id": "stripped_warped_stem",
+    "name_en": "Stripped Warped Stem",
+    "name_ja": "表皮を剥いだ歪んだ幹",
+    "item": "minecraft:stripped_warped_stem",
+    "tex": {
+      "side": "textures/blocks/huge_fungus/stripped_warped_stem_side",
+      "up": "textures/blocks/huge_fungus/stripped_warped_stem_top",
+      "down": "textures/blocks/huge_fungus/stripped_warped_stem_top"
+    },
+    "hardness": 2,
+    "blast": 2,
+    "sound": "stem",
+    "tool": "axe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "log"
+  },
+  {
+    "id": "stripped_bamboo_block",
+    "name_en": "Block of Stripped Bamboo",
+    "name_ja": "表皮を剥いだ竹ブロック",
+    "item": "minecraft:stripped_bamboo_block",
+    "tex": {
+      "side": "textures/blocks/stripped_bamboo_block",
+      "up": "textures/blocks/stripped_bamboo_block_top",
+      "down": "textures/blocks/stripped_bamboo_block_top"
+    },
+    "hardness": 2,
+    "blast": 3,
+    "sound": "bamboo_wood",
+    "tool": "axe",
+    "flammable": {
+      "catch": 5,
+      "destroy": 5
+    },
+    "render": "opaque",
+    "group": "log"
+  },
+  {
+    "id": "bricks",
+    "name_en": "Bricks",
+    "name_ja": "レンガ",
+    "item": "minecraft:brick_block",
+    "tex": {
+      "side": "textures/blocks/brick"
+    },
+    "hardness": 2,
+    "blast": 6,
+    "sound": "stone",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "brick"
+  },
+  {
+    "id": "mud_bricks",
+    "name_en": "Mud Bricks",
+    "name_ja": "泥レンガ",
+    "item": "minecraft:mud_bricks",
+    "tex": {
+      "side": "textures/blocks/mud_bricks"
+    },
+    "hardness": 1.5,
+    "blast": 3,
+    "sound": "mud_bricks",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "brick"
+  },
+  {
+    "id": "packed_mud",
+    "name_en": "Packed Mud",
+    "name_ja": "固めた泥",
+    "item": "minecraft:packed_mud",
+    "tex": {
+      "side": "textures/blocks/packed_mud"
+    },
+    "hardness": 1,
+    "blast": 3,
+    "sound": "packed_mud",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "brick"
+  },
+  {
+    "id": "resin_bricks",
+    "name_en": "Resin Bricks",
+    "name_ja": "樹脂レンガ",
+    "item": "minecraft:resin_bricks",
+    "tex": {
+      "side": "textures/blocks/resin_bricks"
+    },
+    "hardness": 1.5,
+    "blast": 6,
+    "sound": "resin_brick",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "brick"
+  },
+  {
+    "id": "sandstone",
+    "name_en": "Sandstone",
+    "name_ja": "砂岩",
+    "item": "minecraft:sandstone",
+    "tex": {
+      "side": "textures/blocks/sandstone_normal",
+      "up": "textures/blocks/sandstone_top",
+      "down": "textures/blocks/sandstone_bottom"
+    },
+    "hardness": 0.8,
+    "blast": 0.8,
+    "sound": "stone",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "brick"
+  },
+  {
+    "id": "cut_sandstone",
+    "name_en": "Cut Sandstone",
+    "name_ja": "研がれた砂岩",
+    "item": "minecraft:cut_sandstone",
+    "tex": {
+      "side": "textures/blocks/sandstone_smooth",
+      "up": "textures/blocks/sandstone_top",
+      "down": "textures/blocks/sandstone_top"
+    },
+    "hardness": 0.8,
+    "blast": 0.8,
+    "sound": "stone",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "brick"
+  },
+  {
+    "id": "smooth_sandstone",
+    "name_en": "Smooth Sandstone",
+    "name_ja": "滑らかな砂岩",
+    "item": "minecraft:smooth_sandstone",
+    "tex": {
+      "side": "textures/blocks/sandstone_top"
+    },
+    "hardness": 2,
+    "blast": 6,
+    "sound": "stone",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "brick"
+  },
+  {
+    "id": "red_sandstone",
+    "name_en": "Red Sandstone",
+    "name_ja": "赤い砂岩",
+    "item": "minecraft:red_sandstone",
+    "tex": {
+      "side": "textures/blocks/red_sandstone_normal",
+      "up": "textures/blocks/red_sandstone_top",
+      "down": "textures/blocks/red_sandstone_bottom"
+    },
+    "hardness": 0.8,
+    "blast": 0.8,
+    "sound": "stone",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "brick"
+  },
+  {
+    "id": "cut_red_sandstone",
+    "name_en": "Cut Red Sandstone",
+    "name_ja": "研がれた赤い砂岩",
+    "item": "minecraft:cut_red_sandstone",
+    "tex": {
+      "side": "textures/blocks/red_sandstone_smooth",
+      "up": "textures/blocks/red_sandstone_top",
+      "down": "textures/blocks/red_sandstone_top"
+    },
+    "hardness": 0.8,
+    "blast": 0.8,
+    "sound": "stone",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "brick"
+  },
+  {
+    "id": "smooth_red_sandstone",
+    "name_en": "Smooth Red Sandstone",
+    "name_ja": "滑らかな赤い砂岩",
+    "item": "minecraft:smooth_red_sandstone",
+    "tex": {
+      "side": "textures/blocks/red_sandstone_top"
+    },
+    "hardness": 2,
+    "blast": 6,
+    "sound": "stone",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "brick"
+  },
+  {
+    "id": "nether_bricks",
+    "name_en": "Nether Bricks",
+    "name_ja": "ネザーレンガ",
+    "item": "minecraft:nether_brick",
+    "tex": {
+      "side": "textures/blocks/nether_brick"
+    },
+    "hardness": 2,
+    "blast": 6,
+    "sound": "nether_brick",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "brick"
+  },
+  {
+    "id": "cracked_nether_bricks",
+    "name_en": "Cracked Nether Bricks",
+    "name_ja": "ひび割れたネザーレンガ",
+    "item": "minecraft:cracked_nether_bricks",
+    "tex": {
+      "side": "textures/blocks/cracked_nether_bricks"
+    },
+    "hardness": 2,
+    "blast": 6,
+    "sound": "nether_brick",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "brick"
+  },
+  {
+    "id": "red_nether_bricks",
+    "name_en": "Red Nether Bricks",
+    "name_ja": "赤いネザーレンガ",
+    "item": "minecraft:red_nether_brick",
+    "tex": {
+      "side": "textures/blocks/red_nether_brick"
+    },
+    "hardness": 2,
+    "blast": 6,
+    "sound": "nether_brick",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "brick"
+  },
+  {
+    "id": "end_stone",
+    "name_en": "End Stone",
+    "name_ja": "エンドストーン",
+    "item": "minecraft:end_stone",
+    "tex": {
+      "side": "textures/blocks/end_stone"
+    },
+    "hardness": 3,
+    "blast": 9,
+    "sound": "stone",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "brick"
+  },
+  {
+    "id": "end_stone_bricks",
+    "name_en": "End Stone Bricks",
+    "name_ja": "エンドストーンレンガ",
+    "item": "minecraft:end_bricks",
+    "tex": {
+      "side": "textures/blocks/end_bricks"
+    },
+    "hardness": 3,
+    "blast": 9,
+    "sound": "stone",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "brick"
+  },
+  {
+    "id": "purpur_block",
+    "name_en": "Purpur Block",
+    "name_ja": "プルプァブロック",
+    "item": "minecraft:purpur_block",
+    "tex": {
+      "side": "textures/blocks/purpur_block"
+    },
+    "hardness": 1.5,
+    "blast": 6,
+    "sound": "stone",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "brick"
+  },
+  {
+    "id": "prismarine",
+    "name_en": "Prismarine",
+    "name_ja": "プリズマリン",
+    "item": "minecraft:prismarine",
+    "tex": {
+      "side": "textures/blocks/prismarine_rough"
+    },
+    "hardness": 1.5,
+    "blast": 6,
+    "sound": "stone",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "brick"
+  },
+  {
+    "id": "prismarine_bricks",
+    "name_en": "Prismarine Bricks",
+    "name_ja": "プリズマリンレンガ",
+    "item": "minecraft:prismarine_bricks",
+    "tex": {
+      "side": "textures/blocks/prismarine_bricks"
+    },
+    "hardness": 1.5,
+    "blast": 6,
+    "sound": "stone",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "brick"
+  },
+  {
+    "id": "dark_prismarine",
+    "name_en": "Dark Prismarine",
+    "name_ja": "ダークプリズマリン",
+    "item": "minecraft:dark_prismarine",
+    "tex": {
+      "side": "textures/blocks/prismarine_dark"
+    },
+    "hardness": 1.5,
+    "blast": 6,
+    "sound": "stone",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "brick"
+  },
+  {
+    "id": "quartz_block",
+    "name_en": "Block of Quartz",
+    "name_ja": "クォーツブロック",
+    "item": "minecraft:quartz_block",
+    "tex": {
+      "side": "textures/blocks/quartz_block_side",
+      "up": "textures/blocks/quartz_block_top",
+      "down": "textures/blocks/quartz_block_top"
+    },
+    "hardness": 0.8,
+    "blast": 0.8,
+    "sound": "stone",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "mineral"
+  },
+  {
+    "id": "smooth_quartz",
+    "name_en": "Smooth Quartz Block",
+    "name_ja": "滑らかなクォーツブロック",
+    "item": "minecraft:smooth_quartz",
+    "tex": {
+      "side": "textures/blocks/quartz_block_bottom"
+    },
+    "hardness": 2,
+    "blast": 6,
+    "sound": "stone",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "mineral"
+  },
+  {
+    "id": "quartz_bricks",
+    "name_en": "Quartz Bricks",
+    "name_ja": "クォーツレンガ",
+    "item": "minecraft:quartz_bricks",
+    "tex": {
+      "side": "textures/blocks/quartz_bricks"
+    },
+    "hardness": 0.8,
+    "blast": 0.8,
+    "sound": "stone",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "mineral"
+  },
+  {
+    "id": "copper_block",
+    "name_en": "Block of Copper",
+    "name_ja": "銅ブロック",
+    "item": "minecraft:copper_block",
+    "tex": {
+      "side": "textures/blocks/copper_block"
+    },
+    "hardness": 3,
+    "blast": 6,
+    "sound": "copper",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "mineral"
+  },
+  {
+    "id": "exposed_copper",
+    "name_en": "Exposed Copper",
+    "name_ja": "風化した銅",
+    "item": "minecraft:exposed_copper",
+    "tex": {
+      "side": "textures/blocks/exposed_copper"
+    },
+    "hardness": 3,
+    "blast": 6,
+    "sound": "copper",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "mineral"
+  },
+  {
+    "id": "weathered_copper",
+    "name_en": "Weathered Copper",
+    "name_ja": "錆びた銅",
+    "item": "minecraft:weathered_copper",
+    "tex": {
+      "side": "textures/blocks/weathered_copper"
+    },
+    "hardness": 3,
+    "blast": 6,
+    "sound": "copper",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "mineral"
+  },
+  {
+    "id": "oxidized_copper",
+    "name_en": "Oxidized Copper",
+    "name_ja": "酸化した銅",
+    "item": "minecraft:oxidized_copper",
+    "tex": {
+      "side": "textures/blocks/oxidized_copper"
+    },
+    "hardness": 3,
+    "blast": 6,
+    "sound": "copper",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "mineral"
+  },
+  {
+    "id": "cut_copper",
+    "name_en": "Cut Copper",
+    "name_ja": "切り込み入りの銅",
+    "item": "minecraft:cut_copper",
+    "tex": {
+      "side": "textures/blocks/cut_copper"
+    },
+    "hardness": 3,
+    "blast": 6,
+    "sound": "copper",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "mineral"
+  },
+  {
+    "id": "exposed_cut_copper",
+    "name_en": "Exposed Cut Copper",
+    "name_ja": "風化した切り込み入りの銅",
+    "item": "minecraft:exposed_cut_copper",
+    "tex": {
+      "side": "textures/blocks/exposed_cut_copper"
+    },
+    "hardness": 3,
+    "blast": 6,
+    "sound": "copper",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "mineral"
+  },
+  {
+    "id": "weathered_cut_copper",
+    "name_en": "Weathered Cut Copper",
+    "name_ja": "錆びた切り込み入りの銅",
+    "item": "minecraft:weathered_cut_copper",
+    "tex": {
+      "side": "textures/blocks/weathered_cut_copper"
+    },
+    "hardness": 3,
+    "blast": 6,
+    "sound": "copper",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "mineral"
+  },
+  {
+    "id": "oxidized_cut_copper",
+    "name_en": "Oxidized Cut Copper",
+    "name_ja": "酸化した切り込み入りの銅",
+    "item": "minecraft:oxidized_cut_copper",
+    "tex": {
+      "side": "textures/blocks/oxidized_cut_copper"
+    },
+    "hardness": 3,
+    "blast": 6,
+    "sound": "copper",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "mineral"
+  },
+  {
+    "id": "amethyst_block",
+    "name_en": "Block of Amethyst",
+    "name_ja": "アメジストブロック",
+    "item": "minecraft:amethyst_block",
+    "tex": {
+      "side": "textures/blocks/amethyst_block"
+    },
+    "hardness": 1.5,
+    "blast": 1.5,
+    "sound": "amethyst_block",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "mineral"
+  },
+  {
+    "id": "iron_block",
+    "name_en": "Block of Iron",
+    "name_ja": "鉄ブロック",
+    "item": "minecraft:iron_block",
+    "tex": {
+      "side": "textures/blocks/iron_block"
+    },
+    "hardness": 5,
+    "blast": 6,
+    "sound": "iron",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "mineral"
+  },
+  {
+    "id": "gold_block",
+    "name_en": "Block of Gold",
+    "name_ja": "金ブロック",
+    "item": "minecraft:gold_block",
+    "tex": {
+      "side": "textures/blocks/gold_block"
+    },
+    "hardness": 3,
+    "blast": 6,
+    "sound": "metal",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "mineral"
+  },
+  {
+    "id": "diamond_block",
+    "name_en": "Block of Diamond",
+    "name_ja": "ダイヤモンドブロック",
+    "item": "minecraft:diamond_block",
+    "tex": {
+      "side": "textures/blocks/diamond_block"
+    },
+    "hardness": 5,
+    "blast": 6,
+    "sound": "metal",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "mineral"
+  },
+  {
+    "id": "emerald_block",
+    "name_en": "Block of Emerald",
+    "name_ja": "エメラルドブロック",
+    "item": "minecraft:emerald_block",
+    "tex": {
+      "side": "textures/blocks/emerald_block"
+    },
+    "hardness": 5,
+    "blast": 6,
+    "sound": "metal",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "mineral"
+  },
+  {
+    "id": "lapis_block",
+    "name_en": "Block of Lapis Lazuli",
+    "name_ja": "ラピスラズリブロック",
+    "item": "minecraft:lapis_block",
+    "tex": {
+      "side": "textures/blocks/lapis_block"
+    },
+    "hardness": 3,
+    "blast": 3,
+    "sound": "stone",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "mineral"
+  },
+  {
+    "id": "netherite_block",
+    "name_en": "Block of Netherite",
+    "name_ja": "ネザライトブロック",
+    "item": "minecraft:netherite_block",
+    "tex": {
+      "side": "textures/blocks/netherite_block"
+    },
+    "hardness": 50,
+    "blast": 1200,
+    "sound": "netherite",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "mineral"
+  },
+  {
+    "id": "raw_iron_block",
+    "name_en": "Block of Raw Iron",
+    "name_ja": "鉄の原石ブロック",
+    "item": "minecraft:raw_iron_block",
+    "tex": {
+      "side": "textures/blocks/raw_iron_block"
+    },
+    "hardness": 5,
+    "blast": 6,
+    "sound": "stone",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "mineral"
+  },
+  {
+    "id": "raw_copper_block",
+    "name_en": "Block of Raw Copper",
+    "name_ja": "銅の原石ブロック",
+    "item": "minecraft:raw_copper_block",
+    "tex": {
+      "side": "textures/blocks/raw_copper_block"
+    },
+    "hardness": 5,
+    "blast": 6,
+    "sound": "stone",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "mineral"
+  },
+  {
+    "id": "raw_gold_block",
+    "name_en": "Block of Raw Gold",
+    "name_ja": "金の原石ブロック",
+    "item": "minecraft:raw_gold_block",
+    "tex": {
+      "side": "textures/blocks/raw_gold_block"
+    },
+    "hardness": 5,
+    "blast": 6,
+    "sound": "stone",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "mineral"
+  },
+  {
+    "id": "coal_block",
+    "name_en": "Block of Coal",
+    "name_ja": "石炭ブロック",
+    "item": "minecraft:coal_block",
+    "tex": {
+      "side": "textures/blocks/coal_block"
+    },
+    "hardness": 5,
+    "blast": 6,
+    "sound": "stone",
+    "tool": "pickaxe",
+    "flammable": {
+      "catch": 5,
+      "destroy": 5
+    },
+    "render": "opaque",
+    "group": "mineral"
+  },
+  {
+    "id": "white_concrete",
+    "name_en": "White Concrete",
+    "name_ja": "白色のコンクリート",
+    "item": "minecraft:white_concrete",
+    "tex": {
+      "side": "textures/blocks/concrete_white"
+    },
+    "hardness": 1.8,
+    "blast": 1.8,
+    "sound": "stone",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "concrete"
+  },
+  {
+    "id": "light_gray_concrete",
+    "name_en": "Light Gray Concrete",
+    "name_ja": "薄灰色のコンクリート",
+    "item": "minecraft:light_gray_concrete",
+    "tex": {
+      "side": "textures/blocks/concrete_silver"
+    },
+    "hardness": 1.8,
+    "blast": 1.8,
+    "sound": "stone",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "concrete"
+  },
+  {
+    "id": "gray_concrete",
+    "name_en": "Gray Concrete",
+    "name_ja": "灰色のコンクリート",
+    "item": "minecraft:gray_concrete",
+    "tex": {
+      "side": "textures/blocks/concrete_gray"
+    },
+    "hardness": 1.8,
+    "blast": 1.8,
+    "sound": "stone",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "concrete"
+  },
+  {
+    "id": "black_concrete",
+    "name_en": "Black Concrete",
+    "name_ja": "黒色のコンクリート",
+    "item": "minecraft:black_concrete",
+    "tex": {
+      "side": "textures/blocks/concrete_black"
+    },
+    "hardness": 1.8,
+    "blast": 1.8,
+    "sound": "stone",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "concrete"
+  },
+  {
+    "id": "brown_concrete",
+    "name_en": "Brown Concrete",
+    "name_ja": "茶色のコンクリート",
+    "item": "minecraft:brown_concrete",
+    "tex": {
+      "side": "textures/blocks/concrete_brown"
+    },
+    "hardness": 1.8,
+    "blast": 1.8,
+    "sound": "stone",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "concrete"
+  },
+  {
+    "id": "red_concrete",
+    "name_en": "Red Concrete",
+    "name_ja": "赤色のコンクリート",
+    "item": "minecraft:red_concrete",
+    "tex": {
+      "side": "textures/blocks/concrete_red"
+    },
+    "hardness": 1.8,
+    "blast": 1.8,
+    "sound": "stone",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "concrete"
+  },
+  {
+    "id": "orange_concrete",
+    "name_en": "Orange Concrete",
+    "name_ja": "橙色のコンクリート",
+    "item": "minecraft:orange_concrete",
+    "tex": {
+      "side": "textures/blocks/concrete_orange"
+    },
+    "hardness": 1.8,
+    "blast": 1.8,
+    "sound": "stone",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "concrete"
+  },
+  {
+    "id": "yellow_concrete",
+    "name_en": "Yellow Concrete",
+    "name_ja": "黄色のコンクリート",
+    "item": "minecraft:yellow_concrete",
+    "tex": {
+      "side": "textures/blocks/concrete_yellow"
+    },
+    "hardness": 1.8,
+    "blast": 1.8,
+    "sound": "stone",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "concrete"
+  },
+  {
+    "id": "lime_concrete",
+    "name_en": "Lime Concrete",
+    "name_ja": "黄緑色のコンクリート",
+    "item": "minecraft:lime_concrete",
+    "tex": {
+      "side": "textures/blocks/concrete_lime"
+    },
+    "hardness": 1.8,
+    "blast": 1.8,
+    "sound": "stone",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "concrete"
+  },
+  {
+    "id": "green_concrete",
+    "name_en": "Green Concrete",
+    "name_ja": "緑色のコンクリート",
+    "item": "minecraft:green_concrete",
+    "tex": {
+      "side": "textures/blocks/concrete_green"
+    },
+    "hardness": 1.8,
+    "blast": 1.8,
+    "sound": "stone",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "concrete"
+  },
+  {
+    "id": "cyan_concrete",
+    "name_en": "Cyan Concrete",
+    "name_ja": "青緑色のコンクリート",
+    "item": "minecraft:cyan_concrete",
+    "tex": {
+      "side": "textures/blocks/concrete_cyan"
+    },
+    "hardness": 1.8,
+    "blast": 1.8,
+    "sound": "stone",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "concrete"
+  },
+  {
+    "id": "light_blue_concrete",
+    "name_en": "Light Blue Concrete",
+    "name_ja": "空色のコンクリート",
+    "item": "minecraft:light_blue_concrete",
+    "tex": {
+      "side": "textures/blocks/concrete_light_blue"
+    },
+    "hardness": 1.8,
+    "blast": 1.8,
+    "sound": "stone",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "concrete"
+  },
+  {
+    "id": "blue_concrete",
+    "name_en": "Blue Concrete",
+    "name_ja": "青色のコンクリート",
+    "item": "minecraft:blue_concrete",
+    "tex": {
+      "side": "textures/blocks/concrete_blue"
+    },
+    "hardness": 1.8,
+    "blast": 1.8,
+    "sound": "stone",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "concrete"
+  },
+  {
+    "id": "purple_concrete",
+    "name_en": "Purple Concrete",
+    "name_ja": "紫色のコンクリート",
+    "item": "minecraft:purple_concrete",
+    "tex": {
+      "side": "textures/blocks/concrete_purple"
+    },
+    "hardness": 1.8,
+    "blast": 1.8,
+    "sound": "stone",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "concrete"
+  },
+  {
+    "id": "magenta_concrete",
+    "name_en": "Magenta Concrete",
+    "name_ja": "赤紫色のコンクリート",
+    "item": "minecraft:magenta_concrete",
+    "tex": {
+      "side": "textures/blocks/concrete_magenta"
+    },
+    "hardness": 1.8,
+    "blast": 1.8,
+    "sound": "stone",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "concrete"
+  },
+  {
+    "id": "pink_concrete",
+    "name_en": "Pink Concrete",
+    "name_ja": "桃色のコンクリート",
+    "item": "minecraft:pink_concrete",
+    "tex": {
+      "side": "textures/blocks/concrete_pink"
+    },
+    "hardness": 1.8,
+    "blast": 1.8,
+    "sound": "stone",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "concrete"
+  },
+  {
+    "id": "terracotta",
+    "name_en": "Terracotta",
+    "name_ja": "テラコッタ",
+    "item": "minecraft:hardened_clay",
+    "tex": {
+      "side": "textures/blocks/hardened_clay"
+    },
+    "hardness": 1.25,
+    "blast": 4.2,
+    "sound": "terracotta",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "terracotta"
+  },
+  {
+    "id": "white_terracotta",
+    "name_en": "White Terracotta",
+    "name_ja": "白色のテラコッタ",
+    "item": "minecraft:white_terracotta",
+    "tex": {
+      "side": "textures/blocks/hardened_clay_stained_white"
+    },
+    "hardness": 1.25,
+    "blast": 4.2,
+    "sound": "terracotta",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "terracotta"
+  },
+  {
+    "id": "light_gray_terracotta",
+    "name_en": "Light Gray Terracotta",
+    "name_ja": "薄灰色のテラコッタ",
+    "item": "minecraft:light_gray_terracotta",
+    "tex": {
+      "side": "textures/blocks/hardened_clay_stained_silver"
+    },
+    "hardness": 1.25,
+    "blast": 4.2,
+    "sound": "terracotta",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "terracotta"
+  },
+  {
+    "id": "gray_terracotta",
+    "name_en": "Gray Terracotta",
+    "name_ja": "灰色のテラコッタ",
+    "item": "minecraft:gray_terracotta",
+    "tex": {
+      "side": "textures/blocks/hardened_clay_stained_gray"
+    },
+    "hardness": 1.25,
+    "blast": 4.2,
+    "sound": "terracotta",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "terracotta"
+  },
+  {
+    "id": "black_terracotta",
+    "name_en": "Black Terracotta",
+    "name_ja": "黒色のテラコッタ",
+    "item": "minecraft:black_terracotta",
+    "tex": {
+      "side": "textures/blocks/hardened_clay_stained_black"
+    },
+    "hardness": 1.25,
+    "blast": 4.2,
+    "sound": "terracotta",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "terracotta"
+  },
+  {
+    "id": "brown_terracotta",
+    "name_en": "Brown Terracotta",
+    "name_ja": "茶色のテラコッタ",
+    "item": "minecraft:brown_terracotta",
+    "tex": {
+      "side": "textures/blocks/hardened_clay_stained_brown"
+    },
+    "hardness": 1.25,
+    "blast": 4.2,
+    "sound": "terracotta",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "terracotta"
+  },
+  {
+    "id": "red_terracotta",
+    "name_en": "Red Terracotta",
+    "name_ja": "赤色のテラコッタ",
+    "item": "minecraft:red_terracotta",
+    "tex": {
+      "side": "textures/blocks/hardened_clay_stained_red"
+    },
+    "hardness": 1.25,
+    "blast": 4.2,
+    "sound": "terracotta",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "terracotta"
+  },
+  {
+    "id": "orange_terracotta",
+    "name_en": "Orange Terracotta",
+    "name_ja": "橙色のテラコッタ",
+    "item": "minecraft:orange_terracotta",
+    "tex": {
+      "side": "textures/blocks/hardened_clay_stained_orange"
+    },
+    "hardness": 1.25,
+    "blast": 4.2,
+    "sound": "terracotta",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "terracotta"
+  },
+  {
+    "id": "yellow_terracotta",
+    "name_en": "Yellow Terracotta",
+    "name_ja": "黄色のテラコッタ",
+    "item": "minecraft:yellow_terracotta",
+    "tex": {
+      "side": "textures/blocks/hardened_clay_stained_yellow"
+    },
+    "hardness": 1.25,
+    "blast": 4.2,
+    "sound": "terracotta",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "terracotta"
+  },
+  {
+    "id": "lime_terracotta",
+    "name_en": "Lime Terracotta",
+    "name_ja": "黄緑色のテラコッタ",
+    "item": "minecraft:lime_terracotta",
+    "tex": {
+      "side": "textures/blocks/hardened_clay_stained_lime"
+    },
+    "hardness": 1.25,
+    "blast": 4.2,
+    "sound": "terracotta",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "terracotta"
+  },
+  {
+    "id": "green_terracotta",
+    "name_en": "Green Terracotta",
+    "name_ja": "緑色のテラコッタ",
+    "item": "minecraft:green_terracotta",
+    "tex": {
+      "side": "textures/blocks/hardened_clay_stained_green"
+    },
+    "hardness": 1.25,
+    "blast": 4.2,
+    "sound": "terracotta",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "terracotta"
+  },
+  {
+    "id": "cyan_terracotta",
+    "name_en": "Cyan Terracotta",
+    "name_ja": "青緑色のテラコッタ",
+    "item": "minecraft:cyan_terracotta",
+    "tex": {
+      "side": "textures/blocks/hardened_clay_stained_cyan"
+    },
+    "hardness": 1.25,
+    "blast": 4.2,
+    "sound": "terracotta",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "terracotta"
+  },
+  {
+    "id": "light_blue_terracotta",
+    "name_en": "Light Blue Terracotta",
+    "name_ja": "空色のテラコッタ",
+    "item": "minecraft:light_blue_terracotta",
+    "tex": {
+      "side": "textures/blocks/hardened_clay_stained_light_blue"
+    },
+    "hardness": 1.25,
+    "blast": 4.2,
+    "sound": "terracotta",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "terracotta"
+  },
+  {
+    "id": "blue_terracotta",
+    "name_en": "Blue Terracotta",
+    "name_ja": "青色のテラコッタ",
+    "item": "minecraft:blue_terracotta",
+    "tex": {
+      "side": "textures/blocks/hardened_clay_stained_blue"
+    },
+    "hardness": 1.25,
+    "blast": 4.2,
+    "sound": "terracotta",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "terracotta"
+  },
+  {
+    "id": "purple_terracotta",
+    "name_en": "Purple Terracotta",
+    "name_ja": "紫色のテラコッタ",
+    "item": "minecraft:purple_terracotta",
+    "tex": {
+      "side": "textures/blocks/hardened_clay_stained_purple"
+    },
+    "hardness": 1.25,
+    "blast": 4.2,
+    "sound": "terracotta",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "terracotta"
+  },
+  {
+    "id": "magenta_terracotta",
+    "name_en": "Magenta Terracotta",
+    "name_ja": "赤紫色のテラコッタ",
+    "item": "minecraft:magenta_terracotta",
+    "tex": {
+      "side": "textures/blocks/hardened_clay_stained_magenta"
+    },
+    "hardness": 1.25,
+    "blast": 4.2,
+    "sound": "terracotta",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "terracotta"
+  },
+  {
+    "id": "pink_terracotta",
+    "name_en": "Pink Terracotta",
+    "name_ja": "桃色のテラコッタ",
+    "item": "minecraft:pink_terracotta",
+    "tex": {
+      "side": "textures/blocks/hardened_clay_stained_pink"
+    },
+    "hardness": 1.25,
+    "blast": 4.2,
+    "sound": "terracotta",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "terracotta"
+  },
+  {
+    "id": "white_wool",
+    "name_en": "White Wool",
+    "name_ja": "白色の羊毛",
+    "item": "minecraft:white_wool",
+    "tex": {
+      "side": "textures/blocks/wool_colored_white"
+    },
+    "hardness": 0.8,
+    "blast": 0.8,
+    "sound": "cloth",
+    "tool": null,
+    "flammable": {
+      "catch": 30,
+      "destroy": 60
+    },
+    "render": "opaque",
+    "group": "wool"
+  },
+  {
+    "id": "light_gray_wool",
+    "name_en": "Light Gray Wool",
+    "name_ja": "薄灰色の羊毛",
+    "item": "minecraft:light_gray_wool",
+    "tex": {
+      "side": "textures/blocks/wool_colored_silver"
+    },
+    "hardness": 0.8,
+    "blast": 0.8,
+    "sound": "cloth",
+    "tool": null,
+    "flammable": {
+      "catch": 30,
+      "destroy": 60
+    },
+    "render": "opaque",
+    "group": "wool"
+  },
+  {
+    "id": "gray_wool",
+    "name_en": "Gray Wool",
+    "name_ja": "灰色の羊毛",
+    "item": "minecraft:gray_wool",
+    "tex": {
+      "side": "textures/blocks/wool_colored_gray"
+    },
+    "hardness": 0.8,
+    "blast": 0.8,
+    "sound": "cloth",
+    "tool": null,
+    "flammable": {
+      "catch": 30,
+      "destroy": 60
+    },
+    "render": "opaque",
+    "group": "wool"
+  },
+  {
+    "id": "black_wool",
+    "name_en": "Black Wool",
+    "name_ja": "黒色の羊毛",
+    "item": "minecraft:black_wool",
+    "tex": {
+      "side": "textures/blocks/wool_colored_black"
+    },
+    "hardness": 0.8,
+    "blast": 0.8,
+    "sound": "cloth",
+    "tool": null,
+    "flammable": {
+      "catch": 30,
+      "destroy": 60
+    },
+    "render": "opaque",
+    "group": "wool"
+  },
+  {
+    "id": "brown_wool",
+    "name_en": "Brown Wool",
+    "name_ja": "茶色の羊毛",
+    "item": "minecraft:brown_wool",
+    "tex": {
+      "side": "textures/blocks/wool_colored_brown"
+    },
+    "hardness": 0.8,
+    "blast": 0.8,
+    "sound": "cloth",
+    "tool": null,
+    "flammable": {
+      "catch": 30,
+      "destroy": 60
+    },
+    "render": "opaque",
+    "group": "wool"
+  },
+  {
+    "id": "red_wool",
+    "name_en": "Red Wool",
+    "name_ja": "赤色の羊毛",
+    "item": "minecraft:red_wool",
+    "tex": {
+      "side": "textures/blocks/wool_colored_red"
+    },
+    "hardness": 0.8,
+    "blast": 0.8,
+    "sound": "cloth",
+    "tool": null,
+    "flammable": {
+      "catch": 30,
+      "destroy": 60
+    },
+    "render": "opaque",
+    "group": "wool"
+  },
+  {
+    "id": "orange_wool",
+    "name_en": "Orange Wool",
+    "name_ja": "橙色の羊毛",
+    "item": "minecraft:orange_wool",
+    "tex": {
+      "side": "textures/blocks/wool_colored_orange"
+    },
+    "hardness": 0.8,
+    "blast": 0.8,
+    "sound": "cloth",
+    "tool": null,
+    "flammable": {
+      "catch": 30,
+      "destroy": 60
+    },
+    "render": "opaque",
+    "group": "wool"
+  },
+  {
+    "id": "yellow_wool",
+    "name_en": "Yellow Wool",
+    "name_ja": "黄色の羊毛",
+    "item": "minecraft:yellow_wool",
+    "tex": {
+      "side": "textures/blocks/wool_colored_yellow"
+    },
+    "hardness": 0.8,
+    "blast": 0.8,
+    "sound": "cloth",
+    "tool": null,
+    "flammable": {
+      "catch": 30,
+      "destroy": 60
+    },
+    "render": "opaque",
+    "group": "wool"
+  },
+  {
+    "id": "lime_wool",
+    "name_en": "Lime Wool",
+    "name_ja": "黄緑色の羊毛",
+    "item": "minecraft:lime_wool",
+    "tex": {
+      "side": "textures/blocks/wool_colored_lime"
+    },
+    "hardness": 0.8,
+    "blast": 0.8,
+    "sound": "cloth",
+    "tool": null,
+    "flammable": {
+      "catch": 30,
+      "destroy": 60
+    },
+    "render": "opaque",
+    "group": "wool"
+  },
+  {
+    "id": "green_wool",
+    "name_en": "Green Wool",
+    "name_ja": "緑色の羊毛",
+    "item": "minecraft:green_wool",
+    "tex": {
+      "side": "textures/blocks/wool_colored_green"
+    },
+    "hardness": 0.8,
+    "blast": 0.8,
+    "sound": "cloth",
+    "tool": null,
+    "flammable": {
+      "catch": 30,
+      "destroy": 60
+    },
+    "render": "opaque",
+    "group": "wool"
+  },
+  {
+    "id": "cyan_wool",
+    "name_en": "Cyan Wool",
+    "name_ja": "青緑色の羊毛",
+    "item": "minecraft:cyan_wool",
+    "tex": {
+      "side": "textures/blocks/wool_colored_cyan"
+    },
+    "hardness": 0.8,
+    "blast": 0.8,
+    "sound": "cloth",
+    "tool": null,
+    "flammable": {
+      "catch": 30,
+      "destroy": 60
+    },
+    "render": "opaque",
+    "group": "wool"
+  },
+  {
+    "id": "light_blue_wool",
+    "name_en": "Light Blue Wool",
+    "name_ja": "空色の羊毛",
+    "item": "minecraft:light_blue_wool",
+    "tex": {
+      "side": "textures/blocks/wool_colored_light_blue"
+    },
+    "hardness": 0.8,
+    "blast": 0.8,
+    "sound": "cloth",
+    "tool": null,
+    "flammable": {
+      "catch": 30,
+      "destroy": 60
+    },
+    "render": "opaque",
+    "group": "wool"
+  },
+  {
+    "id": "blue_wool",
+    "name_en": "Blue Wool",
+    "name_ja": "青色の羊毛",
+    "item": "minecraft:blue_wool",
+    "tex": {
+      "side": "textures/blocks/wool_colored_blue"
+    },
+    "hardness": 0.8,
+    "blast": 0.8,
+    "sound": "cloth",
+    "tool": null,
+    "flammable": {
+      "catch": 30,
+      "destroy": 60
+    },
+    "render": "opaque",
+    "group": "wool"
+  },
+  {
+    "id": "purple_wool",
+    "name_en": "Purple Wool",
+    "name_ja": "紫色の羊毛",
+    "item": "minecraft:purple_wool",
+    "tex": {
+      "side": "textures/blocks/wool_colored_purple"
+    },
+    "hardness": 0.8,
+    "blast": 0.8,
+    "sound": "cloth",
+    "tool": null,
+    "flammable": {
+      "catch": 30,
+      "destroy": 60
+    },
+    "render": "opaque",
+    "group": "wool"
+  },
+  {
+    "id": "magenta_wool",
+    "name_en": "Magenta Wool",
+    "name_ja": "赤紫色の羊毛",
+    "item": "minecraft:magenta_wool",
+    "tex": {
+      "side": "textures/blocks/wool_colored_magenta"
+    },
+    "hardness": 0.8,
+    "blast": 0.8,
+    "sound": "cloth",
+    "tool": null,
+    "flammable": {
+      "catch": 30,
+      "destroy": 60
+    },
+    "render": "opaque",
+    "group": "wool"
+  },
+  {
+    "id": "pink_wool",
+    "name_en": "Pink Wool",
+    "name_ja": "桃色の羊毛",
+    "item": "minecraft:pink_wool",
+    "tex": {
+      "side": "textures/blocks/wool_colored_pink"
+    },
+    "hardness": 0.8,
+    "blast": 0.8,
+    "sound": "cloth",
+    "tool": null,
+    "flammable": {
+      "catch": 30,
+      "destroy": 60
+    },
+    "render": "opaque",
+    "group": "wool"
+  },
+  {
+    "id": "glass",
+    "name_en": "Glass",
+    "name_ja": "ガラス",
+    "item": "minecraft:glass",
+    "tex": {
+      "side": "textures/blocks/glass"
+    },
+    "hardness": 0.3,
+    "blast": 0.3,
+    "sound": "glass",
+    "tool": null,
+    "flammable": null,
+    "render": "blend",
+    "group": "glass"
+  },
+  {
+    "id": "white_stained_glass",
+    "name_en": "White Stained Glass",
+    "name_ja": "白色の色付きガラス",
+    "item": "minecraft:white_stained_glass",
+    "tex": {
+      "side": "textures/blocks/glass_white"
+    },
+    "hardness": 0.3,
+    "blast": 0.3,
+    "sound": "glass",
+    "tool": null,
+    "flammable": null,
+    "render": "blend",
+    "group": "glass"
+  },
+  {
+    "id": "light_gray_stained_glass",
+    "name_en": "Light Gray Stained Glass",
+    "name_ja": "薄灰色の色付きガラス",
+    "item": "minecraft:light_gray_stained_glass",
+    "tex": {
+      "side": "textures/blocks/glass_silver"
+    },
+    "hardness": 0.3,
+    "blast": 0.3,
+    "sound": "glass",
+    "tool": null,
+    "flammable": null,
+    "render": "blend",
+    "group": "glass"
+  },
+  {
+    "id": "gray_stained_glass",
+    "name_en": "Gray Stained Glass",
+    "name_ja": "灰色の色付きガラス",
+    "item": "minecraft:gray_stained_glass",
+    "tex": {
+      "side": "textures/blocks/glass_gray"
+    },
+    "hardness": 0.3,
+    "blast": 0.3,
+    "sound": "glass",
+    "tool": null,
+    "flammable": null,
+    "render": "blend",
+    "group": "glass"
+  },
+  {
+    "id": "black_stained_glass",
+    "name_en": "Black Stained Glass",
+    "name_ja": "黒色の色付きガラス",
+    "item": "minecraft:black_stained_glass",
+    "tex": {
+      "side": "textures/blocks/glass_black"
+    },
+    "hardness": 0.3,
+    "blast": 0.3,
+    "sound": "glass",
+    "tool": null,
+    "flammable": null,
+    "render": "blend",
+    "group": "glass"
+  },
+  {
+    "id": "brown_stained_glass",
+    "name_en": "Brown Stained Glass",
+    "name_ja": "茶色の色付きガラス",
+    "item": "minecraft:brown_stained_glass",
+    "tex": {
+      "side": "textures/blocks/glass_brown"
+    },
+    "hardness": 0.3,
+    "blast": 0.3,
+    "sound": "glass",
+    "tool": null,
+    "flammable": null,
+    "render": "blend",
+    "group": "glass"
+  },
+  {
+    "id": "red_stained_glass",
+    "name_en": "Red Stained Glass",
+    "name_ja": "赤色の色付きガラス",
+    "item": "minecraft:red_stained_glass",
+    "tex": {
+      "side": "textures/blocks/glass_red"
+    },
+    "hardness": 0.3,
+    "blast": 0.3,
+    "sound": "glass",
+    "tool": null,
+    "flammable": null,
+    "render": "blend",
+    "group": "glass"
+  },
+  {
+    "id": "orange_stained_glass",
+    "name_en": "Orange Stained Glass",
+    "name_ja": "橙色の色付きガラス",
+    "item": "minecraft:orange_stained_glass",
+    "tex": {
+      "side": "textures/blocks/glass_orange"
+    },
+    "hardness": 0.3,
+    "blast": 0.3,
+    "sound": "glass",
+    "tool": null,
+    "flammable": null,
+    "render": "blend",
+    "group": "glass"
+  },
+  {
+    "id": "yellow_stained_glass",
+    "name_en": "Yellow Stained Glass",
+    "name_ja": "黄色の色付きガラス",
+    "item": "minecraft:yellow_stained_glass",
+    "tex": {
+      "side": "textures/blocks/glass_yellow"
+    },
+    "hardness": 0.3,
+    "blast": 0.3,
+    "sound": "glass",
+    "tool": null,
+    "flammable": null,
+    "render": "blend",
+    "group": "glass"
+  },
+  {
+    "id": "lime_stained_glass",
+    "name_en": "Lime Stained Glass",
+    "name_ja": "黄緑色の色付きガラス",
+    "item": "minecraft:lime_stained_glass",
+    "tex": {
+      "side": "textures/blocks/glass_lime"
+    },
+    "hardness": 0.3,
+    "blast": 0.3,
+    "sound": "glass",
+    "tool": null,
+    "flammable": null,
+    "render": "blend",
+    "group": "glass"
+  },
+  {
+    "id": "green_stained_glass",
+    "name_en": "Green Stained Glass",
+    "name_ja": "緑色の色付きガラス",
+    "item": "minecraft:green_stained_glass",
+    "tex": {
+      "side": "textures/blocks/glass_green"
+    },
+    "hardness": 0.3,
+    "blast": 0.3,
+    "sound": "glass",
+    "tool": null,
+    "flammable": null,
+    "render": "blend",
+    "group": "glass"
+  },
+  {
+    "id": "cyan_stained_glass",
+    "name_en": "Cyan Stained Glass",
+    "name_ja": "青緑色の色付きガラス",
+    "item": "minecraft:cyan_stained_glass",
+    "tex": {
+      "side": "textures/blocks/glass_cyan"
+    },
+    "hardness": 0.3,
+    "blast": 0.3,
+    "sound": "glass",
+    "tool": null,
+    "flammable": null,
+    "render": "blend",
+    "group": "glass"
+  },
+  {
+    "id": "light_blue_stained_glass",
+    "name_en": "Light Blue Stained Glass",
+    "name_ja": "空色の色付きガラス",
+    "item": "minecraft:light_blue_stained_glass",
+    "tex": {
+      "side": "textures/blocks/glass_light_blue"
+    },
+    "hardness": 0.3,
+    "blast": 0.3,
+    "sound": "glass",
+    "tool": null,
+    "flammable": null,
+    "render": "blend",
+    "group": "glass"
+  },
+  {
+    "id": "blue_stained_glass",
+    "name_en": "Blue Stained Glass",
+    "name_ja": "青色の色付きガラス",
+    "item": "minecraft:blue_stained_glass",
+    "tex": {
+      "side": "textures/blocks/glass_blue"
+    },
+    "hardness": 0.3,
+    "blast": 0.3,
+    "sound": "glass",
+    "tool": null,
+    "flammable": null,
+    "render": "blend",
+    "group": "glass"
+  },
+  {
+    "id": "purple_stained_glass",
+    "name_en": "Purple Stained Glass",
+    "name_ja": "紫色の色付きガラス",
+    "item": "minecraft:purple_stained_glass",
+    "tex": {
+      "side": "textures/blocks/glass_purple"
+    },
+    "hardness": 0.3,
+    "blast": 0.3,
+    "sound": "glass",
+    "tool": null,
+    "flammable": null,
+    "render": "blend",
+    "group": "glass"
+  },
+  {
+    "id": "magenta_stained_glass",
+    "name_en": "Magenta Stained Glass",
+    "name_ja": "赤紫色の色付きガラス",
+    "item": "minecraft:magenta_stained_glass",
+    "tex": {
+      "side": "textures/blocks/glass_magenta"
+    },
+    "hardness": 0.3,
+    "blast": 0.3,
+    "sound": "glass",
+    "tool": null,
+    "flammable": null,
+    "render": "blend",
+    "group": "glass"
+  },
+  {
+    "id": "pink_stained_glass",
+    "name_en": "Pink Stained Glass",
+    "name_ja": "桃色の色付きガラス",
+    "item": "minecraft:pink_stained_glass",
+    "tex": {
+      "side": "textures/blocks/glass_pink"
+    },
+    "hardness": 0.3,
+    "blast": 0.3,
+    "sound": "glass",
+    "tool": null,
+    "flammable": null,
+    "render": "blend",
+    "group": "glass"
+  },
+  {
+    "id": "bone_block",
+    "name_en": "Bone Block",
+    "name_ja": "骨ブロック",
+    "item": "minecraft:bone_block",
+    "tex": {
+      "side": "textures/blocks/bone_block_side",
+      "up": "textures/blocks/bone_block_top",
+      "down": "textures/blocks/bone_block_top"
+    },
+    "hardness": 2,
+    "blast": 2,
+    "sound": "bone_block",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "misc"
+  },
+  {
+    "id": "snow",
+    "name_en": "Snow Block",
+    "name_ja": "雪ブロック",
+    "item": "minecraft:snow",
+    "tex": {
+      "side": "textures/blocks/snow"
+    },
+    "hardness": 0.2,
+    "blast": 0.2,
+    "sound": "snow",
+    "tool": "shovel",
+    "flammable": null,
+    "render": "opaque",
+    "group": "misc"
+  },
+  {
+    "id": "packed_ice",
+    "name_en": "Packed Ice",
+    "name_ja": "氷塊",
+    "item": "minecraft:packed_ice",
+    "tex": {
+      "side": "textures/blocks/ice_packed"
+    },
+    "hardness": 0.5,
+    "blast": 0.5,
+    "sound": "glass",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "misc"
+  },
+  {
+    "id": "blue_ice",
+    "name_en": "Blue Ice",
+    "name_ja": "青氷",
+    "item": "minecraft:blue_ice",
+    "tex": {
+      "side": "textures/blocks/blue_ice"
+    },
+    "hardness": 2.8,
+    "blast": 2.8,
+    "sound": "glass",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "misc"
+  },
+  {
+    "id": "moss_block",
+    "name_en": "Moss Block",
+    "name_ja": "苔ブロック",
+    "item": "minecraft:moss_block",
+    "tex": {
+      "side": "textures/blocks/moss_block"
+    },
+    "hardness": 0.1,
+    "blast": 0.1,
+    "sound": "moss_block",
+    "tool": "hoe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "misc"
+  },
+  {
+    "id": "pale_moss_block",
+    "name_en": "Pale Moss Block",
+    "name_ja": "色あせた苔ブロック",
+    "item": "minecraft:pale_moss_block",
+    "tex": {
+      "side": "textures/blocks/pale_moss_block"
+    },
+    "hardness": 0.1,
+    "blast": 0.1,
+    "sound": "moss_block",
+    "tool": "hoe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "misc"
+  },
+  {
+    "id": "clay",
+    "name_en": "Clay",
+    "name_ja": "粘土",
+    "item": "minecraft:clay",
+    "tex": {
+      "side": "textures/blocks/clay"
+    },
+    "hardness": 0.6,
+    "blast": 0.6,
+    "sound": "gravel",
+    "tool": "shovel",
+    "flammable": null,
+    "render": "opaque",
+    "group": "misc"
+  },
+  {
+    "id": "honeycomb_block",
+    "name_en": "Honeycomb Block",
+    "name_ja": "ハニカムブロック",
+    "item": "minecraft:honeycomb_block",
+    "tex": {
+      "side": "textures/blocks/honeycomb"
+    },
+    "hardness": 0.6,
+    "blast": 0.6,
+    "sound": "coral",
+    "tool": null,
+    "flammable": null,
+    "render": "opaque",
+    "group": "misc"
+  },
+  {
+    "id": "netherrack",
+    "name_en": "Netherrack",
+    "name_ja": "ネザーラック",
+    "item": "minecraft:netherrack",
+    "tex": {
+      "side": "textures/blocks/netherrack"
+    },
+    "hardness": 0.4,
+    "blast": 0.4,
+    "sound": "netherrack",
+    "tool": "pickaxe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "misc"
+  },
+  {
+    "id": "nether_wart_block",
+    "name_en": "Nether Wart Block",
+    "name_ja": "ネザーウォートブロック",
+    "item": "minecraft:nether_wart_block",
+    "tex": {
+      "side": "textures/blocks/nether_wart_block"
+    },
+    "hardness": 1,
+    "blast": 1,
+    "sound": "nether_wart",
+    "tool": "hoe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "misc"
+  },
+  {
+    "id": "warped_wart_block",
+    "name_en": "Warped Wart Block",
+    "name_ja": "歪んだウォートブロック",
+    "item": "minecraft:warped_wart_block",
+    "tex": {
+      "side": "textures/blocks/warped_wart_block"
+    },
+    "hardness": 1,
+    "blast": 1,
+    "sound": "nether_wart",
+    "tool": "hoe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "misc"
+  },
+  {
+    "id": "glowstone",
+    "name_en": "Glowstone",
+    "name_ja": "グロウストーン",
+    "item": "minecraft:glowstone",
+    "tex": {
+      "side": "textures/blocks/glowstone"
+    },
+    "hardness": 0.3,
+    "blast": 0.3,
+    "sound": "glass",
+    "tool": null,
+    "flammable": null,
+    "render": "opaque",
+    "group": "light",
+    "glow": 15
+  },
+  {
+    "id": "shroomlight",
+    "name_en": "Shroomlight",
+    "name_ja": "シュルームライト",
+    "item": "minecraft:shroomlight",
+    "tex": {
+      "side": "textures/blocks/shroomlight"
+    },
+    "hardness": 1,
+    "blast": 1,
+    "sound": "shroomlight",
+    "tool": "hoe",
+    "flammable": null,
+    "render": "opaque",
+    "group": "light",
+    "glow": 15
+  },
+  {
+    "id": "ochre_froglight",
+    "name_en": "Ochre Froglight",
+    "name_ja": "黄土色のフロッグライト",
+    "item": "minecraft:ochre_froglight",
+    "tex": {
+      "side": "textures/blocks/ochre_froglight_side",
+      "up": "textures/blocks/ochre_froglight_top",
+      "down": "textures/blocks/ochre_froglight_top"
+    },
+    "hardness": 0.3,
+    "blast": 0.3,
+    "sound": "froglight",
+    "tool": null,
+    "flammable": null,
+    "render": "opaque",
+    "group": "light",
+    "glow": 15
+  },
+  {
+    "id": "verdant_froglight",
+    "name_en": "Verdant Froglight",
+    "name_ja": "新緑色のフロッグライト",
+    "item": "minecraft:verdant_froglight",
+    "tex": {
+      "side": "textures/blocks/verdant_froglight_side",
+      "up": "textures/blocks/verdant_froglight_top",
+      "down": "textures/blocks/verdant_froglight_top"
+    },
+    "hardness": 0.3,
+    "blast": 0.3,
+    "sound": "froglight",
+    "tool": null,
+    "flammable": null,
+    "render": "opaque",
+    "group": "light",
+    "glow": 15
+  },
+  {
+    "id": "pearlescent_froglight",
+    "name_en": "Pearlescent Froglight",
+    "name_ja": "真珠色のフロッグライト",
+    "item": "minecraft:pearlescent_froglight",
+    "tex": {
+      "side": "textures/blocks/pearlescent_froglight_side",
+      "up": "textures/blocks/pearlescent_froglight_top",
+      "down": "textures/blocks/pearlescent_froglight_top"
+    },
+    "hardness": 0.3,
+    "blast": 0.3,
+    "sound": "froglight",
+    "tool": null,
+    "flammable": null,
+    "render": "opaque",
+    "group": "light",
+    "glow": 15
+  },
+  {
+    "id": "grass_block",
+    "name_en": "Grass Block",
+    "name_ja": "草ブロック",
+    "item": "minecraft:grass_block",
+    "tex": {
+      "side": "textures/blocks/grass_side",
+      "up": "textures/blocks/grass_top",
+      "down": "textures/blocks/dirt"
+    },
+    "hardness": 0.6,
+    "blast": 0.6,
+    "sound": "grass",
+    "tool": "shovel",
+    "flammable": null,
+    "render": "opaque",
+    "group": "terrain",
+    "tint": {
+      "side": "grass",
+      "up": "grass"
+    },
+    "tint_mask": [
+      "side"
+    ]
+  },
+  {
+    "id": "dirt",
+    "name_en": "Dirt",
+    "name_ja": "土",
+    "item": "minecraft:dirt",
+    "tex": {
+      "side": "textures/blocks/dirt"
+    },
+    "hardness": 0.5,
+    "blast": 0.5,
+    "sound": "gravel",
+    "tool": "shovel",
+    "flammable": null,
+    "render": "opaque",
+    "group": "terrain"
+  },
+  {
+    "id": "coarse_dirt",
+    "name_en": "Coarse Dirt",
+    "name_ja": "粗い土",
+    "item": "minecraft:coarse_dirt",
+    "tex": {
+      "side": "textures/blocks/coarse_dirt"
+    },
+    "hardness": 0.5,
+    "blast": 0.5,
+    "sound": "gravel",
+    "tool": "shovel",
+    "flammable": null,
+    "render": "opaque",
+    "group": "terrain"
+  },
+  {
+    "id": "rooted_dirt",
+    "name_en": "Rooted Dirt",
+    "name_ja": "根付いた土",
+    "item": "minecraft:dirt_with_roots",
+    "tex": {
+      "side": "textures/blocks/dirt_with_roots"
+    },
+    "hardness": 0.5,
+    "blast": 0.5,
+    "sound": "dirt_with_roots",
+    "tool": "shovel",
+    "flammable": null,
+    "render": "opaque",
+    "group": "terrain"
+  },
+  {
+    "id": "podzol",
+    "name_en": "Podzol",
+    "name_ja": "ポドゾル",
+    "item": "minecraft:podzol",
+    "tex": {
+      "side": "textures/blocks/dirt_podzol_side",
+      "up": "textures/blocks/dirt_podzol_top",
+      "down": "textures/blocks/dirt"
+    },
+    "hardness": 0.5,
+    "blast": 0.5,
+    "sound": "gravel",
+    "tool": "shovel",
+    "flammable": null,
+    "render": "opaque",
+    "group": "terrain"
+  },
+  {
+    "id": "mycelium",
+    "name_en": "Mycelium",
+    "name_ja": "菌糸",
+    "item": "minecraft:mycelium",
+    "tex": {
+      "side": "textures/blocks/mycelium_side",
+      "up": "textures/blocks/mycelium_top",
+      "down": "textures/blocks/dirt"
+    },
+    "hardness": 0.6,
+    "blast": 0.6,
+    "sound": "grass",
+    "tool": "shovel",
+    "flammable": null,
+    "render": "opaque",
+    "group": "terrain"
+  },
+  {
+    "id": "mud",
+    "name_en": "Mud",
+    "name_ja": "泥",
+    "item": "minecraft:mud",
+    "tex": {
+      "side": "textures/blocks/mud"
+    },
+    "hardness": 0.5,
+    "blast": 0.5,
+    "sound": "mud",
+    "tool": "shovel",
+    "flammable": null,
+    "render": "opaque",
+    "group": "terrain"
+  },
+  {
+    "id": "sand",
+    "name_en": "Sand",
+    "name_ja": "砂",
+    "item": "minecraft:sand",
+    "tex": {
+      "side": "textures/blocks/sand"
+    },
+    "hardness": 0.5,
+    "blast": 0.5,
+    "sound": "sand",
+    "tool": "shovel",
+    "flammable": null,
+    "render": "opaque",
+    "group": "terrain"
+  },
+  {
+    "id": "red_sand",
+    "name_en": "Red Sand",
+    "name_ja": "赤い砂",
+    "item": "minecraft:red_sand",
+    "tex": {
+      "side": "textures/blocks/red_sand"
+    },
+    "hardness": 0.5,
+    "blast": 0.5,
+    "sound": "sand",
+    "tool": "shovel",
+    "flammable": null,
+    "render": "opaque",
+    "group": "terrain"
+  },
+  {
+    "id": "gravel",
+    "name_en": "Gravel",
+    "name_ja": "砂利",
+    "item": "minecraft:gravel",
+    "tex": {
+      "side": "textures/blocks/gravel"
+    },
+    "hardness": 0.6,
+    "blast": 0.6,
+    "sound": "gravel",
+    "tool": "shovel",
+    "flammable": null,
+    "render": "opaque",
+    "group": "terrain"
+  }
+]

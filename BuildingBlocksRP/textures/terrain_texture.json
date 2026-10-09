@@ -1,0 +1,2534 @@
+{
+  "resource_pack_name": "hqblock",
+  "texture_name": "atlas.terrain",
+  "padding": 8,
+  "num_mip_levels": 4,
+  "texture_data": {
+    "hqblock_stone": {
+      "textures": "textures/blocks/stone"
+    },
+    "hqblock_cobblestone": {
+      "textures": "textures/blocks/cobblestone"
+    },
+    "hqblock_cobblestone_mossy": {
+      "textures": "textures/blocks/cobblestone_mossy"
+    },
+    "hqblock_stonebrick": {
+      "textures": "textures/blocks/stonebrick"
+    },
+    "hqblock_stonebrick_mossy": {
+      "textures": "textures/blocks/stonebrick_mossy"
+    },
+    "hqblock_stonebrick_cracked": {
+      "textures": "textures/blocks/stonebrick_cracked"
+    },
+    "hqblock_stone_slab_top": {
+      "textures": "textures/blocks/stone_slab_top"
+    },
+    "hqblock_stone_granite": {
+      "textures": "textures/blocks/stone_granite"
+    },
+    "hqblock_stone_granite_smooth": {
+      "textures": "textures/blocks/stone_granite_smooth"
+    },
+    "hqblock_stone_diorite": {
+      "textures": "textures/blocks/stone_diorite"
+    },
+    "hqblock_stone_diorite_smooth": {
+      "textures": "textures/blocks/stone_diorite_smooth"
+    },
+    "hqblock_stone_andesite": {
+      "textures": "textures/blocks/stone_andesite"
+    },
+    "hqblock_stone_andesite_smooth": {
+      "textures": "textures/blocks/stone_andesite_smooth"
+    },
+    "hqblock_deepslate_deepslate": {
+      "textures": "textures/blocks/deepslate/deepslate"
+    },
+    "hqblock_deepslate_deepslate_top": {
+      "textures": "textures/blocks/deepslate/deepslate_top"
+    },
+    "hqblock_deepslate_cobbled_deepslate": {
+      "textures": "textures/blocks/deepslate/cobbled_deepslate"
+    },
+    "hqblock_deepslate_polished_deepslate": {
+      "textures": "textures/blocks/deepslate/polished_deepslate"
+    },
+    "hqblock_deepslate_deepslate_bricks": {
+      "textures": "textures/blocks/deepslate/deepslate_bricks"
+    },
+    "hqblock_deepslate_cracked_deepslate_bricks": {
+      "textures": "textures/blocks/deepslate/cracked_deepslate_bricks"
+    },
+    "hqblock_deepslate_deepslate_tiles": {
+      "textures": "textures/blocks/deepslate/deepslate_tiles"
+    },
+    "hqblock_deepslate_cracked_deepslate_tiles": {
+      "textures": "textures/blocks/deepslate/cracked_deepslate_tiles"
+    },
+    "hqblock_tuff": {
+      "textures": "textures/blocks/tuff"
+    },
+    "hqblock_polished_tuff": {
+      "textures": "textures/blocks/polished_tuff"
+    },
+    "hqblock_tuff_bricks": {
+      "textures": "textures/blocks/tuff_bricks"
+    },
+    "hqblock_blackstone": {
+      "textures": "textures/blocks/blackstone"
+    },
+    "hqblock_blackstone_top": {
+      "textures": "textures/blocks/blackstone_top"
+    },
+    "hqblock_polished_blackstone": {
+      "textures": "textures/blocks/polished_blackstone"
+    },
+    "hqblock_polished_blackstone_bricks": {
+      "textures": "textures/blocks/polished_blackstone_bricks"
+    },
+    "hqblock_cracked_polished_blackstone_bricks": {
+      "textures": "textures/blocks/cracked_polished_blackstone_bricks"
+    },
+    "hqblock_basalt_side": {
+      "textures": "textures/blocks/basalt_side"
+    },
+    "hqblock_basalt_top": {
+      "textures": "textures/blocks/basalt_top"
+    },
+    "hqblock_polished_basalt_side": {
+      "textures": "textures/blocks/polished_basalt_side"
+    },
+    "hqblock_polished_basalt_top": {
+      "textures": "textures/blocks/polished_basalt_top"
+    },
+    "hqblock_smooth_basalt": {
+      "textures": "textures/blocks/smooth_basalt"
+    },
+    "hqblock_calcite": {
+      "textures": "textures/blocks/calcite"
+    },
+    "hqblock_dripstone_block": {
+      "textures": "textures/blocks/dripstone_block"
+    },
+    "hqblock_obsidian": {
+      "textures": "textures/blocks/obsidian"
+    },
+    "hqblock_cinnabar": {
+      "textures": "textures/blocks/cinnabar"
+    },
+    "hqblock_polished_cinnabar": {
+      "textures": "textures/blocks/polished_cinnabar"
+    },
+    "hqblock_cinnabar_bricks": {
+      "textures": "textures/blocks/cinnabar_bricks"
+    },
+    "hqblock_sulfur": {
+      "textures": "textures/blocks/sulfur"
+    },
+    "hqblock_polished_sulfur": {
+      "textures": "textures/blocks/polished_sulfur"
+    },
+    "hqblock_sulfur_bricks": {
+      "textures": "textures/blocks/sulfur_bricks"
+    },
+    "hqblock_planks_oak": {
+      "textures": "textures/blocks/planks_oak"
+    },
+    "hqblock_planks_spruce": {
+      "textures": "textures/blocks/planks_spruce"
+    },
+    "hqblock_planks_birch": {
+      "textures": "textures/blocks/planks_birch"
+    },
+    "hqblock_planks_jungle": {
+      "textures": "textures/blocks/planks_jungle"
+    },
+    "hqblock_planks_acacia": {
+      "textures": "textures/blocks/planks_acacia"
+    },
+    "hqblock_planks_big_oak": {
+      "textures": "textures/blocks/planks_big_oak"
+    },
+    "hqblock_mangrove_planks": {
+      "textures": "textures/blocks/mangrove_planks"
+    },
+    "hqblock_cherry_planks": {
+      "textures": "textures/blocks/cherry_planks"
+    },
+    "hqblock_pale_oak_planks": {
+      "textures": "textures/blocks/pale_oak_planks"
+    },
+    "hqblock_poplar_planks": {
+      "textures": "textures/blocks/poplar_planks"
+    },
+    "hqblock_bamboo_planks": {
+      "textures": "textures/blocks/bamboo_planks"
+    },
+    "hqblock_huge_fungus_crimson_planks": {
+      "textures": "textures/blocks/huge_fungus/crimson_planks"
+    },
+    "hqblock_huge_fungus_warped_planks": {
+      "textures": "textures/blocks/huge_fungus/warped_planks"
+    },
+    "hqblock_log_oak": {
+      "textures": "textures/blocks/log_oak"
+    },
+    "hqblock_log_oak_top": {
+      "textures": "textures/blocks/log_oak_top"
+    },
+    "hqblock_log_spruce": {
+      "textures": "textures/blocks/log_spruce"
+    },
+    "hqblock_log_spruce_top": {
+      "textures": "textures/blocks/log_spruce_top"
+    },
+    "hqblock_log_birch": {
+      "textures": "textures/blocks/log_birch"
+    },
+    "hqblock_log_birch_top": {
+      "textures": "textures/blocks/log_birch_top"
+    },
+    "hqblock_log_jungle": {
+      "textures": "textures/blocks/log_jungle"
+    },
+    "hqblock_log_jungle_top": {
+      "textures": "textures/blocks/log_jungle_top"
+    },
+    "hqblock_log_acacia": {
+      "textures": "textures/blocks/log_acacia"
+    },
+    "hqblock_log_acacia_top": {
+      "textures": "textures/blocks/log_acacia_top"
+    },
+    "hqblock_log_big_oak": {
+      "textures": "textures/blocks/log_big_oak"
+    },
+    "hqblock_log_big_oak_top": {
+      "textures": "textures/blocks/log_big_oak_top"
+    },
+    "hqblock_mangrove_log_side": {
+      "textures": "textures/blocks/mangrove_log_side"
+    },
+    "hqblock_mangrove_log_top": {
+      "textures": "textures/blocks/mangrove_log_top"
+    },
+    "hqblock_cherry_log_side": {
+      "textures": "textures/blocks/cherry_log_side"
+    },
+    "hqblock_cherry_log_top": {
+      "textures": "textures/blocks/cherry_log_top"
+    },
+    "hqblock_pale_oak_log_side": {
+      "textures": "textures/blocks/pale_oak_log_side"
+    },
+    "hqblock_pale_oak_log_top": {
+      "textures": "textures/blocks/pale_oak_log_top"
+    },
+    "hqblock_poplar_log_side": {
+      "textures": "textures/blocks/poplar_log_side"
+    },
+    "hqblock_poplar_log_top": {
+      "textures": "textures/blocks/poplar_log_top"
+    },
+    "hqblock_huge_fungus_crimson_log_side": {
+      "textures": "textures/blocks/huge_fungus/crimson_log_side"
+    },
+    "hqblock_huge_fungus_crimson_log_top": {
+      "textures": "textures/blocks/huge_fungus/crimson_log_top"
+    },
+    "hqblock_huge_fungus_warped_stem_side": {
+      "textures": "textures/blocks/huge_fungus/warped_stem_side"
+    },
+    "hqblock_huge_fungus_warped_stem_top": {
+      "textures": "textures/blocks/huge_fungus/warped_stem_top"
+    },
+    "hqblock_bamboo_block": {
+      "textures": "textures/blocks/bamboo_block"
+    },
+    "hqblock_bamboo_block_top": {
+      "textures": "textures/blocks/bamboo_block_top"
+    },
+    "hqblock_stripped_oak_log": {
+      "textures": "textures/blocks/stripped_oak_log"
+    },
+    "hqblock_stripped_oak_log_top": {
+      "textures": "textures/blocks/stripped_oak_log_top"
+    },
+    "hqblock_stripped_spruce_log": {
+      "textures": "textures/blocks/stripped_spruce_log"
+    },
+    "hqblock_stripped_spruce_log_top": {
+      "textures": "textures/blocks/stripped_spruce_log_top"
+    },
+    "hqblock_stripped_birch_log": {
+      "textures": "textures/blocks/stripped_birch_log"
+    },
+    "hqblock_stripped_birch_log_top": {
+      "textures": "textures/blocks/stripped_birch_log_top"
+    },
+    "hqblock_stripped_jungle_log": {
+      "textures": "textures/blocks/stripped_jungle_log"
+    },
+    "hqblock_stripped_jungle_log_top": {
+      "textures": "textures/blocks/stripped_jungle_log_top"
+    },
+    "hqblock_stripped_acacia_log": {
+      "textures": "textures/blocks/stripped_acacia_log"
+    },
+    "hqblock_stripped_acacia_log_top": {
+      "textures": "textures/blocks/stripped_acacia_log_top"
+    },
+    "hqblock_stripped_dark_oak_log": {
+      "textures": "textures/blocks/stripped_dark_oak_log"
+    },
+    "hqblock_stripped_dark_oak_log_top": {
+      "textures": "textures/blocks/stripped_dark_oak_log_top"
+    },
+    "hqblock_stripped_mangrove_log_side": {
+      "textures": "textures/blocks/stripped_mangrove_log_side"
+    },
+    "hqblock_stripped_mangrove_log_top": {
+      "textures": "textures/blocks/stripped_mangrove_log_top"
+    },
+    "hqblock_stripped_cherry_log_side": {
+      "textures": "textures/blocks/stripped_cherry_log_side"
+    },
+    "hqblock_stripped_cherry_log_top": {
+      "textures": "textures/blocks/stripped_cherry_log_top"
+    },
+    "hqblock_stripped_pale_oak_log_side": {
+      "textures": "textures/blocks/stripped_pale_oak_log_side"
+    },
+    "hqblock_stripped_pale_oak_log_top": {
+      "textures": "textures/blocks/stripped_pale_oak_log_top"
+    },
+    "hqblock_stripped_poplar_log_side": {
+      "textures": "textures/blocks/stripped_poplar_log_side"
+    },
+    "hqblock_stripped_poplar_log_top": {
+      "textures": "textures/blocks/stripped_poplar_log_top"
+    },
+    "hqblock_huge_fungus_stripped_crimson_stem_side": {
+      "textures": "textures/blocks/huge_fungus/stripped_crimson_stem_side"
+    },
+    "hqblock_huge_fungus_stripped_crimson_stem_top": {
+      "textures": "textures/blocks/huge_fungus/stripped_crimson_stem_top"
+    },
+    "hqblock_huge_fungus_stripped_warped_stem_side": {
+      "textures": "textures/blocks/huge_fungus/stripped_warped_stem_side"
+    },
+    "hqblock_huge_fungus_stripped_warped_stem_top": {
+      "textures": "textures/blocks/huge_fungus/stripped_warped_stem_top"
+    },
+    "hqblock_stripped_bamboo_block": {
+      "textures": "textures/blocks/stripped_bamboo_block"
+    },
+    "hqblock_stripped_bamboo_block_top": {
+      "textures": "textures/blocks/stripped_bamboo_block_top"
+    },
+    "hqblock_brick": {
+      "textures": "textures/blocks/brick"
+    },
+    "hqblock_mud_bricks": {
+      "textures": "textures/blocks/mud_bricks"
+    },
+    "hqblock_packed_mud": {
+      "textures": "textures/blocks/packed_mud"
+    },
+    "hqblock_resin_bricks": {
+      "textures": "textures/blocks/resin_bricks"
+    },
+    "hqblock_sandstone_normal": {
+      "textures": "textures/blocks/sandstone_normal"
+    },
+    "hqblock_sandstone_top": {
+      "textures": "textures/blocks/sandstone_top"
+    },
+    "hqblock_sandstone_bottom": {
+      "textures": "textures/blocks/sandstone_bottom"
+    },
+    "hqblock_sandstone_smooth": {
+      "textures": "textures/blocks/sandstone_smooth"
+    },
+    "hqblock_red_sandstone_normal": {
+      "textures": "textures/blocks/red_sandstone_normal"
+    },
+    "hqblock_red_sandstone_top": {
+      "textures": "textures/blocks/red_sandstone_top"
+    },
+    "hqblock_red_sandstone_bottom": {
+      "textures": "textures/blocks/red_sandstone_bottom"
+    },
+    "hqblock_red_sandstone_smooth": {
+      "textures": "textures/blocks/red_sandstone_smooth"
+    },
+    "hqblock_nether_brick": {
+      "textures": "textures/blocks/nether_brick"
+    },
+    "hqblock_cracked_nether_bricks": {
+      "textures": "textures/blocks/cracked_nether_bricks"
+    },
+    "hqblock_red_nether_brick": {
+      "textures": "textures/blocks/red_nether_brick"
+    },
+    "hqblock_end_stone": {
+      "textures": "textures/blocks/end_stone"
+    },
+    "hqblock_end_bricks": {
+      "textures": "textures/blocks/end_bricks"
+    },
+    "hqblock_purpur_block": {
+      "textures": "textures/blocks/purpur_block"
+    },
+    "hqblock_prismarine_rough": {
+      "textures": "textures/blocks/prismarine_rough"
+    },
+    "hqblock_prismarine_bricks": {
+      "textures": "textures/blocks/prismarine_bricks"
+    },
+    "hqblock_prismarine_dark": {
+      "textures": "textures/blocks/prismarine_dark"
+    },
+    "hqblock_quartz_block_side": {
+      "textures": "textures/blocks/quartz_block_side"
+    },
+    "hqblock_quartz_block_top": {
+      "textures": "textures/blocks/quartz_block_top"
+    },
+    "hqblock_quartz_block_bottom": {
+      "textures": "textures/blocks/quartz_block_bottom"
+    },
+    "hqblock_quartz_bricks": {
+      "textures": "textures/blocks/quartz_bricks"
+    },
+    "hqblock_copper_block": {
+      "textures": "textures/blocks/copper_block"
+    },
+    "hqblock_exposed_copper": {
+      "textures": "textures/blocks/exposed_copper"
+    },
+    "hqblock_weathered_copper": {
+      "textures": "textures/blocks/weathered_copper"
+    },
+    "hqblock_oxidized_copper": {
+      "textures": "textures/blocks/oxidized_copper"
+    },
+    "hqblock_cut_copper": {
+      "textures": "textures/blocks/cut_copper"
+    },
+    "hqblock_exposed_cut_copper": {
+      "textures": "textures/blocks/exposed_cut_copper"
+    },
+    "hqblock_weathered_cut_copper": {
+      "textures": "textures/blocks/weathered_cut_copper"
+    },
+    "hqblock_oxidized_cut_copper": {
+      "textures": "textures/blocks/oxidized_cut_copper"
+    },
+    "hqblock_amethyst_block": {
+      "textures": "textures/blocks/amethyst_block"
+    },
+    "hqblock_iron_block": {
+      "textures": "textures/blocks/iron_block"
+    },
+    "hqblock_gold_block": {
+      "textures": "textures/blocks/gold_block"
+    },
+    "hqblock_diamond_block": {
+      "textures": "textures/blocks/diamond_block"
+    },
+    "hqblock_emerald_block": {
+      "textures": "textures/blocks/emerald_block"
+    },
+    "hqblock_lapis_block": {
+      "textures": "textures/blocks/lapis_block"
+    },
+    "hqblock_netherite_block": {
+      "textures": "textures/blocks/netherite_block"
+    },
+    "hqblock_raw_iron_block": {
+      "textures": "textures/blocks/raw_iron_block"
+    },
+    "hqblock_raw_copper_block": {
+      "textures": "textures/blocks/raw_copper_block"
+    },
+    "hqblock_raw_gold_block": {
+      "textures": "textures/blocks/raw_gold_block"
+    },
+    "hqblock_coal_block": {
+      "textures": "textures/blocks/coal_block"
+    },
+    "hqblock_concrete_white": {
+      "textures": "textures/blocks/concrete_white"
+    },
+    "hqblock_concrete_silver": {
+      "textures": "textures/blocks/concrete_silver"
+    },
+    "hqblock_concrete_gray": {
+      "textures": "textures/blocks/concrete_gray"
+    },
+    "hqblock_concrete_black": {
+      "textures": "textures/blocks/concrete_black"
+    },
+    "hqblock_concrete_brown": {
+      "textures": "textures/blocks/concrete_brown"
+    },
+    "hqblock_concrete_red": {
+      "textures": "textures/blocks/concrete_red"
+    },
+    "hqblock_concrete_orange": {
+      "textures": "textures/blocks/concrete_orange"
+    },
+    "hqblock_concrete_yellow": {
+      "textures": "textures/blocks/concrete_yellow"
+    },
+    "hqblock_concrete_lime": {
+      "textures": "textures/blocks/concrete_lime"
+    },
+    "hqblock_concrete_green": {
+      "textures": "textures/blocks/concrete_green"
+    },
+    "hqblock_concrete_cyan": {
+      "textures": "textures/blocks/concrete_cyan"
+    },
+    "hqblock_concrete_light_blue": {
+      "textures": "textures/blocks/concrete_light_blue"
+    },
+    "hqblock_concrete_blue": {
+      "textures": "textures/blocks/concrete_blue"
+    },
+    "hqblock_concrete_purple": {
+      "textures": "textures/blocks/concrete_purple"
+    },
+    "hqblock_concrete_magenta": {
+      "textures": "textures/blocks/concrete_magenta"
+    },
+    "hqblock_concrete_pink": {
+      "textures": "textures/blocks/concrete_pink"
+    },
+    "hqblock_hardened_clay": {
+      "textures": "textures/blocks/hardened_clay"
+    },
+    "hqblock_hardened_clay_stained_white": {
+      "textures": "textures/blocks/hardened_clay_stained_white"
+    },
+    "hqblock_hardened_clay_stained_silver": {
+      "textures": "textures/blocks/hardened_clay_stained_silver"
+    },
+    "hqblock_hardened_clay_stained_gray": {
+      "textures": "textures/blocks/hardened_clay_stained_gray"
+    },
+    "hqblock_hardened_clay_stained_black": {
+      "textures": "textures/blocks/hardened_clay_stained_black"
+    },
+    "hqblock_hardened_clay_stained_brown": {
+      "textures": "textures/blocks/hardened_clay_stained_brown"
+    },
+    "hqblock_hardened_clay_stained_red": {
+      "textures": "textures/blocks/hardened_clay_stained_red"
+    },
+    "hqblock_hardened_clay_stained_orange": {
+      "textures": "textures/blocks/hardened_clay_stained_orange"
+    },
+    "hqblock_hardened_clay_stained_yellow": {
+      "textures": "textures/blocks/hardened_clay_stained_yellow"
+    },
+    "hqblock_hardened_clay_stained_lime": {
+      "textures": "textures/blocks/hardened_clay_stained_lime"
+    },
+    "hqblock_hardened_clay_stained_green": {
+      "textures": "textures/blocks/hardened_clay_stained_green"
+    },
+    "hqblock_hardened_clay_stained_cyan": {
+      "textures": "textures/blocks/hardened_clay_stained_cyan"
+    },
+    "hqblock_hardened_clay_stained_light_blue": {
+      "textures": "textures/blocks/hardened_clay_stained_light_blue"
+    },
+    "hqblock_hardened_clay_stained_blue": {
+      "textures": "textures/blocks/hardened_clay_stained_blue"
+    },
+    "hqblock_hardened_clay_stained_purple": {
+      "textures": "textures/blocks/hardened_clay_stained_purple"
+    },
+    "hqblock_hardened_clay_stained_magenta": {
+      "textures": "textures/blocks/hardened_clay_stained_magenta"
+    },
+    "hqblock_hardened_clay_stained_pink": {
+      "textures": "textures/blocks/hardened_clay_stained_pink"
+    },
+    "hqblock_wool_colored_white": {
+      "textures": "textures/blocks/wool_colored_white"
+    },
+    "hqblock_wool_colored_silver": {
+      "textures": "textures/blocks/wool_colored_silver"
+    },
+    "hqblock_wool_colored_gray": {
+      "textures": "textures/blocks/wool_colored_gray"
+    },
+    "hqblock_wool_colored_black": {
+      "textures": "textures/blocks/wool_colored_black"
+    },
+    "hqblock_wool_colored_brown": {
+      "textures": "textures/blocks/wool_colored_brown"
+    },
+    "hqblock_wool_colored_red": {
+      "textures": "textures/blocks/wool_colored_red"
+    },
+    "hqblock_wool_colored_orange": {
+      "textures": "textures/blocks/wool_colored_orange"
+    },
+    "hqblock_wool_colored_yellow": {
+      "textures": "textures/blocks/wool_colored_yellow"
+    },
+    "hqblock_wool_colored_lime": {
+      "textures": "textures/blocks/wool_colored_lime"
+    },
+    "hqblock_wool_colored_green": {
+      "textures": "textures/blocks/wool_colored_green"
+    },
+    "hqblock_wool_colored_cyan": {
+      "textures": "textures/blocks/wool_colored_cyan"
+    },
+    "hqblock_wool_colored_light_blue": {
+      "textures": "textures/blocks/wool_colored_light_blue"
+    },
+    "hqblock_wool_colored_blue": {
+      "textures": "textures/blocks/wool_colored_blue"
+    },
+    "hqblock_wool_colored_purple": {
+      "textures": "textures/blocks/wool_colored_purple"
+    },
+    "hqblock_wool_colored_magenta": {
+      "textures": "textures/blocks/wool_colored_magenta"
+    },
+    "hqblock_wool_colored_pink": {
+      "textures": "textures/blocks/wool_colored_pink"
+    },
+    "hqblock_glass": {
+      "textures": "textures/blocks/glass"
+    },
+    "hqblock_glass_white": {
+      "textures": "textures/blocks/glass_white"
+    },
+    "hqblock_glass_silver": {
+      "textures": "textures/blocks/glass_silver"
+    },
+    "hqblock_glass_gray": {
+      "textures": "textures/blocks/glass_gray"
+    },
+    "hqblock_glass_black": {
+      "textures": "textures/blocks/glass_black"
+    },
+    "hqblock_glass_brown": {
+      "textures": "textures/blocks/glass_brown"
+    },
+    "hqblock_glass_red": {
+      "textures": "textures/blocks/glass_red"
+    },
+    "hqblock_glass_orange": {
+      "textures": "textures/blocks/glass_orange"
+    },
+    "hqblock_glass_yellow": {
+      "textures": "textures/blocks/glass_yellow"
+    },
+    "hqblock_glass_lime": {
+      "textures": "textures/blocks/glass_lime"
+    },
+    "hqblock_glass_green": {
+      "textures": "textures/blocks/glass_green"
+    },
+    "hqblock_glass_cyan": {
+      "textures": "textures/blocks/glass_cyan"
+    },
+    "hqblock_glass_light_blue": {
+      "textures": "textures/blocks/glass_light_blue"
+    },
+    "hqblock_glass_blue": {
+      "textures": "textures/blocks/glass_blue"
+    },
+    "hqblock_glass_purple": {
+      "textures": "textures/blocks/glass_purple"
+    },
+    "hqblock_glass_magenta": {
+      "textures": "textures/blocks/glass_magenta"
+    },
+    "hqblock_glass_pink": {
+      "textures": "textures/blocks/glass_pink"
+    },
+    "hqblock_bone_block_side": {
+      "textures": "textures/blocks/bone_block_side"
+    },
+    "hqblock_bone_block_top": {
+      "textures": "textures/blocks/bone_block_top"
+    },
+    "hqblock_snow": {
+      "textures": "textures/blocks/snow"
+    },
+    "hqblock_ice_packed": {
+      "textures": "textures/blocks/ice_packed"
+    },
+    "hqblock_blue_ice": {
+      "textures": "textures/blocks/blue_ice"
+    },
+    "hqblock_moss_block": {
+      "textures": "textures/blocks/moss_block"
+    },
+    "hqblock_pale_moss_block": {
+      "textures": "textures/blocks/pale_moss_block"
+    },
+    "hqblock_clay": {
+      "textures": "textures/blocks/clay"
+    },
+    "hqblock_honeycomb": {
+      "textures": "textures/blocks/honeycomb"
+    },
+    "hqblock_netherrack": {
+      "textures": "textures/blocks/netherrack"
+    },
+    "hqblock_nether_wart_block": {
+      "textures": "textures/blocks/nether_wart_block"
+    },
+    "hqblock_warped_wart_block": {
+      "textures": "textures/blocks/warped_wart_block"
+    },
+    "hqblock_glowstone": {
+      "textures": "textures/blocks/glowstone"
+    },
+    "hqblock_shroomlight": {
+      "textures": "textures/blocks/shroomlight"
+    },
+    "hqblock_ochre_froglight_side": {
+      "textures": "textures/blocks/ochre_froglight_side"
+    },
+    "hqblock_ochre_froglight_top": {
+      "textures": "textures/blocks/ochre_froglight_top"
+    },
+    "hqblock_verdant_froglight_side": {
+      "textures": "textures/blocks/verdant_froglight_side"
+    },
+    "hqblock_verdant_froglight_top": {
+      "textures": "textures/blocks/verdant_froglight_top"
+    },
+    "hqblock_pearlescent_froglight_side": {
+      "textures": "textures/blocks/pearlescent_froglight_side"
+    },
+    "hqblock_pearlescent_froglight_top": {
+      "textures": "textures/blocks/pearlescent_froglight_top"
+    },
+    "hqblock_grass_side": {
+      "textures": "textures/blocks/grass_side"
+    },
+    "hqblock_grass_top": {
+      "textures": "textures/blocks/grass_top"
+    },
+    "hqblock_dirt": {
+      "textures": "textures/blocks/dirt"
+    },
+    "hqblock_coarse_dirt": {
+      "textures": "textures/blocks/coarse_dirt"
+    },
+    "hqblock_dirt_with_roots": {
+      "textures": "textures/blocks/dirt_with_roots"
+    },
+    "hqblock_dirt_podzol_side": {
+      "textures": "textures/blocks/dirt_podzol_side"
+    },
+    "hqblock_dirt_podzol_top": {
+      "textures": "textures/blocks/dirt_podzol_top"
+    },
+    "hqblock_mycelium_side": {
+      "textures": "textures/blocks/mycelium_side"
+    },
+    "hqblock_mycelium_top": {
+      "textures": "textures/blocks/mycelium_top"
+    },
+    "hqblock_mud": {
+      "textures": "textures/blocks/mud"
+    },
+    "hqblock_sand": {
+      "textures": "textures/blocks/sand"
+    },
+    "hqblock_red_sand": {
+      "textures": "textures/blocks/red_sand"
+    },
+    "hqblock_gravel": {
+      "textures": "textures/blocks/gravel"
+    },
+    "hqblock_hqblock_china_liuli_yellow": {
+      "textures": "textures/blocks/hqblock/china_liuli_yellow"
+    },
+    "hqblock_hqblock_china_liuli_yellow_top": {
+      "textures": "textures/blocks/hqblock/china_liuli_yellow_top"
+    },
+    "hqblock_hqblock_china_liuli_yellow_bottom": {
+      "textures": "textures/blocks/hqblock/china_liuli_yellow_bottom"
+    },
+    "hqblock_hqblock_china_liuli_yellow_front": {
+      "textures": "textures/blocks/hqblock/china_liuli_yellow_front"
+    },
+    "hqblock_hqblock_china_liuli_green": {
+      "textures": "textures/blocks/hqblock/china_liuli_green"
+    },
+    "hqblock_hqblock_china_liuli_green_top": {
+      "textures": "textures/blocks/hqblock/china_liuli_green_top"
+    },
+    "hqblock_hqblock_china_liuli_green_bottom": {
+      "textures": "textures/blocks/hqblock/china_liuli_green_bottom"
+    },
+    "hqblock_hqblock_china_liuli_green_front": {
+      "textures": "textures/blocks/hqblock/china_liuli_green_front"
+    },
+    "hqblock_hqblock_china_liuli_gray": {
+      "textures": "textures/blocks/hqblock/china_liuli_gray"
+    },
+    "hqblock_hqblock_china_liuli_gray_top": {
+      "textures": "textures/blocks/hqblock/china_liuli_gray_top"
+    },
+    "hqblock_hqblock_china_liuli_gray_bottom": {
+      "textures": "textures/blocks/hqblock/china_liuli_gray_bottom"
+    },
+    "hqblock_hqblock_china_liuli_gray_front": {
+      "textures": "textures/blocks/hqblock/china_liuli_gray_front"
+    },
+    "hqblock_hqblock_china_qingzhuan": {
+      "textures": "textures/blocks/hqblock/china_qingzhuan"
+    },
+    "hqblock_hqblock_china_jinzhuan": {
+      "textures": "textures/blocks/hqblock/china_jinzhuan"
+    },
+    "hqblock_hqblock_china_jinzhuan_top": {
+      "textures": "textures/blocks/hqblock/china_jinzhuan_top"
+    },
+    "hqblock_hqblock_china_jinzhuan_bottom": {
+      "textures": "textures/blocks/hqblock/china_jinzhuan_bottom"
+    },
+    "hqblock_hqblock_china_hanbaiyu": {
+      "textures": "textures/blocks/hqblock/china_hanbaiyu"
+    },
+    "hqblock_hqblock_china_hanbaiyu_yunwen": {
+      "textures": "textures/blocks/hqblock/china_hanbaiyu_yunwen"
+    },
+    "hqblock_hqblock_china_hanbaiyu_yunwen_front": {
+      "textures": "textures/blocks/hqblock/china_hanbaiyu_yunwen_front"
+    },
+    "hqblock_hqblock_china_hangtu": {
+      "textures": "textures/blocks/hqblock/china_hangtu"
+    },
+    "hqblock_hqblock_china_hangtu_top": {
+      "textures": "textures/blocks/hqblock/china_hangtu_top"
+    },
+    "hqblock_hqblock_china_hangtu_bottom": {
+      "textures": "textures/blocks/hqblock/china_hangtu_bottom"
+    },
+    "hqblock_hqblock_china_gongqiang": {
+      "textures": "textures/blocks/hqblock/china_gongqiang"
+    },
+    "hqblock_hqblock_china_zhuqi": {
+      "textures": "textures/blocks/hqblock/china_zhuqi"
+    },
+    "hqblock_hqblock_china_zhuqi_top": {
+      "textures": "textures/blocks/hqblock/china_zhuqi_top"
+    },
+    "hqblock_hqblock_china_zhuqi_bottom": {
+      "textures": "textures/blocks/hqblock/china_zhuqi_bottom"
+    },
+    "hqblock_hqblock_china_menting": {
+      "textures": "textures/blocks/hqblock/china_menting"
+    },
+    "hqblock_hqblock_china_menting_top": {
+      "textures": "textures/blocks/hqblock/china_menting_top"
+    },
+    "hqblock_hqblock_china_menting_bottom": {
+      "textures": "textures/blocks/hqblock/china_menting_bottom"
+    },
+    "hqblock_hqblock_china_bingliewen": {
+      "textures": "textures/blocks/hqblock/china_bingliewen"
+    },
+    "hqblock_hqblock_china_bingliewen_top": {
+      "textures": "textures/blocks/hqblock/china_bingliewen_top"
+    },
+    "hqblock_hqblock_china_bingliewen_bottom": {
+      "textures": "textures/blocks/hqblock/china_bingliewen_bottom"
+    },
+    "hqblock_hqblock_china_huiwen": {
+      "textures": "textures/blocks/hqblock/china_huiwen"
+    },
+    "hqblock_hqblock_china_huiwen_top": {
+      "textures": "textures/blocks/hqblock/china_huiwen_top"
+    },
+    "hqblock_hqblock_china_huiwen_bottom": {
+      "textures": "textures/blocks/hqblock/china_huiwen_bottom"
+    },
+    "hqblock_hqblock_china_huachuang": {
+      "textures": "textures/blocks/hqblock/china_huachuang"
+    },
+    "hqblock_hqblock_china_huachuang_top": {
+      "textures": "textures/blocks/hqblock/china_huachuang_top"
+    },
+    "hqblock_hqblock_china_huachuang_bottom": {
+      "textures": "textures/blocks/hqblock/china_huachuang_bottom"
+    },
+    "hqblock_hqblock_china_caihua": {
+      "textures": "textures/blocks/hqblock/china_caihua"
+    },
+    "hqblock_hqblock_china_caihua_top": {
+      "textures": "textures/blocks/hqblock/china_caihua_top"
+    },
+    "hqblock_hqblock_china_caihua_bottom": {
+      "textures": "textures/blocks/hqblock/china_caihua_bottom"
+    },
+    "hqblock_hqblock_china_dougong": {
+      "textures": "textures/blocks/hqblock/china_dougong"
+    },
+    "hqblock_hqblock_china_dougong_top": {
+      "textures": "textures/blocks/hqblock/china_dougong_top"
+    },
+    "hqblock_hqblock_china_dougong_bottom": {
+      "textures": "textures/blocks/hqblock/china_dougong_bottom"
+    },
+    "hqblock_hqblock_china_biane": {
+      "textures": "textures/blocks/hqblock/china_biane"
+    },
+    "hqblock_hqblock_china_biane_front": {
+      "textures": "textures/blocks/hqblock/china_biane_front"
+    },
+    "hqblock_hqblock_china_denglong": {
+      "textures": "textures/blocks/hqblock/china_denglong"
+    },
+    "hqblock_hqblock_china_denglong_top": {
+      "textures": "textures/blocks/hqblock/china_denglong_top"
+    },
+    "hqblock_hqblock_china_denglong_bottom": {
+      "textures": "textures/blocks/hqblock/china_denglong_bottom"
+    },
+    "hqblock_hqblock_china_gongdeng": {
+      "textures": "textures/blocks/hqblock/china_gongdeng"
+    },
+    "hqblock_hqblock_china_gongdeng_top": {
+      "textures": "textures/blocks/hqblock/china_gongdeng_top"
+    },
+    "hqblock_hqblock_china_gongdeng_bottom": {
+      "textures": "textures/blocks/hqblock/china_gongdeng_bottom"
+    },
+    "hqblock_hqblock_china_jin": {
+      "textures": "textures/blocks/hqblock/china_jin"
+    },
+    "hqblock_hqblock_china_qinghua": {
+      "textures": "textures/blocks/hqblock/china_qinghua"
+    },
+    "hqblock_hqblock_city_brick_white": {
+      "textures": "textures/blocks/hqblock/city_brick_white"
+    },
+    "hqblock_hqblock_city_brick_white_up": {
+      "textures": "textures/blocks/hqblock/city_brick_white_up"
+    },
+    "hqblock_hqblock_city_brick_light_gray": {
+      "textures": "textures/blocks/hqblock/city_brick_light_gray"
+    },
+    "hqblock_hqblock_city_brick_light_gray_up": {
+      "textures": "textures/blocks/hqblock/city_brick_light_gray_up"
+    },
+    "hqblock_hqblock_city_brick_gray": {
+      "textures": "textures/blocks/hqblock/city_brick_gray"
+    },
+    "hqblock_hqblock_city_brick_gray_up": {
+      "textures": "textures/blocks/hqblock/city_brick_gray_up"
+    },
+    "hqblock_hqblock_city_brick_black": {
+      "textures": "textures/blocks/hqblock/city_brick_black"
+    },
+    "hqblock_hqblock_city_brick_black_up": {
+      "textures": "textures/blocks/hqblock/city_brick_black_up"
+    },
+    "hqblock_hqblock_city_brick_brown": {
+      "textures": "textures/blocks/hqblock/city_brick_brown"
+    },
+    "hqblock_hqblock_city_brick_brown_up": {
+      "textures": "textures/blocks/hqblock/city_brick_brown_up"
+    },
+    "hqblock_hqblock_city_brick_red": {
+      "textures": "textures/blocks/hqblock/city_brick_red"
+    },
+    "hqblock_hqblock_city_brick_red_up": {
+      "textures": "textures/blocks/hqblock/city_brick_red_up"
+    },
+    "hqblock_hqblock_city_brick_orange": {
+      "textures": "textures/blocks/hqblock/city_brick_orange"
+    },
+    "hqblock_hqblock_city_brick_orange_up": {
+      "textures": "textures/blocks/hqblock/city_brick_orange_up"
+    },
+    "hqblock_hqblock_city_brick_yellow": {
+      "textures": "textures/blocks/hqblock/city_brick_yellow"
+    },
+    "hqblock_hqblock_city_brick_yellow_up": {
+      "textures": "textures/blocks/hqblock/city_brick_yellow_up"
+    },
+    "hqblock_hqblock_city_brick_lime": {
+      "textures": "textures/blocks/hqblock/city_brick_lime"
+    },
+    "hqblock_hqblock_city_brick_lime_up": {
+      "textures": "textures/blocks/hqblock/city_brick_lime_up"
+    },
+    "hqblock_hqblock_city_brick_green": {
+      "textures": "textures/blocks/hqblock/city_brick_green"
+    },
+    "hqblock_hqblock_city_brick_green_up": {
+      "textures": "textures/blocks/hqblock/city_brick_green_up"
+    },
+    "hqblock_hqblock_city_brick_cyan": {
+      "textures": "textures/blocks/hqblock/city_brick_cyan"
+    },
+    "hqblock_hqblock_city_brick_cyan_up": {
+      "textures": "textures/blocks/hqblock/city_brick_cyan_up"
+    },
+    "hqblock_hqblock_city_brick_light_blue": {
+      "textures": "textures/blocks/hqblock/city_brick_light_blue"
+    },
+    "hqblock_hqblock_city_brick_light_blue_up": {
+      "textures": "textures/blocks/hqblock/city_brick_light_blue_up"
+    },
+    "hqblock_hqblock_city_brick_blue": {
+      "textures": "textures/blocks/hqblock/city_brick_blue"
+    },
+    "hqblock_hqblock_city_brick_blue_up": {
+      "textures": "textures/blocks/hqblock/city_brick_blue_up"
+    },
+    "hqblock_hqblock_city_brick_purple": {
+      "textures": "textures/blocks/hqblock/city_brick_purple"
+    },
+    "hqblock_hqblock_city_brick_purple_up": {
+      "textures": "textures/blocks/hqblock/city_brick_purple_up"
+    },
+    "hqblock_hqblock_city_brick_magenta": {
+      "textures": "textures/blocks/hqblock/city_brick_magenta"
+    },
+    "hqblock_hqblock_city_brick_magenta_up": {
+      "textures": "textures/blocks/hqblock/city_brick_magenta_up"
+    },
+    "hqblock_hqblock_city_brick_pink": {
+      "textures": "textures/blocks/hqblock/city_brick_pink"
+    },
+    "hqblock_hqblock_city_brick_pink_up": {
+      "textures": "textures/blocks/hqblock/city_brick_pink_up"
+    },
+    "hqblock_hqblock_city_small_tile_white": {
+      "textures": "textures/blocks/hqblock/city_small_tile_white"
+    },
+    "hqblock_hqblock_city_small_tile_white_up": {
+      "textures": "textures/blocks/hqblock/city_small_tile_white_up"
+    },
+    "hqblock_hqblock_city_small_tile_light_gray": {
+      "textures": "textures/blocks/hqblock/city_small_tile_light_gray"
+    },
+    "hqblock_hqblock_city_small_tile_light_gray_up": {
+      "textures": "textures/blocks/hqblock/city_small_tile_light_gray_up"
+    },
+    "hqblock_hqblock_city_small_tile_gray": {
+      "textures": "textures/blocks/hqblock/city_small_tile_gray"
+    },
+    "hqblock_hqblock_city_small_tile_gray_up": {
+      "textures": "textures/blocks/hqblock/city_small_tile_gray_up"
+    },
+    "hqblock_hqblock_city_small_tile_black": {
+      "textures": "textures/blocks/hqblock/city_small_tile_black"
+    },
+    "hqblock_hqblock_city_small_tile_black_up": {
+      "textures": "textures/blocks/hqblock/city_small_tile_black_up"
+    },
+    "hqblock_hqblock_city_small_tile_brown": {
+      "textures": "textures/blocks/hqblock/city_small_tile_brown"
+    },
+    "hqblock_hqblock_city_small_tile_brown_up": {
+      "textures": "textures/blocks/hqblock/city_small_tile_brown_up"
+    },
+    "hqblock_hqblock_city_small_tile_red": {
+      "textures": "textures/blocks/hqblock/city_small_tile_red"
+    },
+    "hqblock_hqblock_city_small_tile_red_up": {
+      "textures": "textures/blocks/hqblock/city_small_tile_red_up"
+    },
+    "hqblock_hqblock_city_small_tile_orange": {
+      "textures": "textures/blocks/hqblock/city_small_tile_orange"
+    },
+    "hqblock_hqblock_city_small_tile_orange_up": {
+      "textures": "textures/blocks/hqblock/city_small_tile_orange_up"
+    },
+    "hqblock_hqblock_city_small_tile_yellow": {
+      "textures": "textures/blocks/hqblock/city_small_tile_yellow"
+    },
+    "hqblock_hqblock_city_small_tile_yellow_up": {
+      "textures": "textures/blocks/hqblock/city_small_tile_yellow_up"
+    },
+    "hqblock_hqblock_city_small_tile_lime": {
+      "textures": "textures/blocks/hqblock/city_small_tile_lime"
+    },
+    "hqblock_hqblock_city_small_tile_lime_up": {
+      "textures": "textures/blocks/hqblock/city_small_tile_lime_up"
+    },
+    "hqblock_hqblock_city_small_tile_green": {
+      "textures": "textures/blocks/hqblock/city_small_tile_green"
+    },
+    "hqblock_hqblock_city_small_tile_green_up": {
+      "textures": "textures/blocks/hqblock/city_small_tile_green_up"
+    },
+    "hqblock_hqblock_city_small_tile_cyan": {
+      "textures": "textures/blocks/hqblock/city_small_tile_cyan"
+    },
+    "hqblock_hqblock_city_small_tile_cyan_up": {
+      "textures": "textures/blocks/hqblock/city_small_tile_cyan_up"
+    },
+    "hqblock_hqblock_city_small_tile_light_blue": {
+      "textures": "textures/blocks/hqblock/city_small_tile_light_blue"
+    },
+    "hqblock_hqblock_city_small_tile_light_blue_up": {
+      "textures": "textures/blocks/hqblock/city_small_tile_light_blue_up"
+    },
+    "hqblock_hqblock_city_small_tile_blue": {
+      "textures": "textures/blocks/hqblock/city_small_tile_blue"
+    },
+    "hqblock_hqblock_city_small_tile_blue_up": {
+      "textures": "textures/blocks/hqblock/city_small_tile_blue_up"
+    },
+    "hqblock_hqblock_city_small_tile_purple": {
+      "textures": "textures/blocks/hqblock/city_small_tile_purple"
+    },
+    "hqblock_hqblock_city_small_tile_purple_up": {
+      "textures": "textures/blocks/hqblock/city_small_tile_purple_up"
+    },
+    "hqblock_hqblock_city_small_tile_magenta": {
+      "textures": "textures/blocks/hqblock/city_small_tile_magenta"
+    },
+    "hqblock_hqblock_city_small_tile_magenta_up": {
+      "textures": "textures/blocks/hqblock/city_small_tile_magenta_up"
+    },
+    "hqblock_hqblock_city_small_tile_pink": {
+      "textures": "textures/blocks/hqblock/city_small_tile_pink"
+    },
+    "hqblock_hqblock_city_small_tile_pink_up": {
+      "textures": "textures/blocks/hqblock/city_small_tile_pink_up"
+    },
+    "hqblock_hqblock_city_asphalt": {
+      "textures": "textures/blocks/hqblock/city_asphalt"
+    },
+    "hqblock_hqblock_city_road_white_line_top": {
+      "textures": "textures/blocks/hqblock/city_road_white_line_top"
+    },
+    "hqblock_hqblock_city_road_yellow_line_top": {
+      "textures": "textures/blocks/hqblock/city_road_yellow_line_top"
+    },
+    "hqblock_hqblock_city_road_crosswalk_top": {
+      "textures": "textures/blocks/hqblock/city_road_crosswalk_top"
+    },
+    "hqblock_hqblock_city_manhole_top": {
+      "textures": "textures/blocks/hqblock/city_manhole_top"
+    },
+    "hqblock_hqblock_city_paver": {
+      "textures": "textures/blocks/hqblock/city_paver"
+    },
+    "hqblock_hqblock_city_paver_gray": {
+      "textures": "textures/blocks/hqblock/city_paver_gray"
+    },
+    "hqblock_hqblock_city_exposed_concrete": {
+      "textures": "textures/blocks/hqblock/city_exposed_concrete"
+    },
+    "hqblock_hqblock_city_cmu": {
+      "textures": "textures/blocks/hqblock/city_cmu"
+    },
+    "hqblock_hqblock_city_cmu_up": {
+      "textures": "textures/blocks/hqblock/city_cmu_up"
+    },
+    "hqblock_hqblock_city_marble_white": {
+      "textures": "textures/blocks/hqblock/city_marble_white"
+    },
+    "hqblock_hqblock_city_marble_black": {
+      "textures": "textures/blocks/hqblock/city_marble_black"
+    },
+    "hqblock_hqblock_city_terrazzo": {
+      "textures": "textures/blocks/hqblock/city_terrazzo"
+    },
+    "hqblock_hqblock_city_terrazzo_dark": {
+      "textures": "textures/blocks/hqblock/city_terrazzo_dark"
+    },
+    "hqblock_hqblock_city_steel_plate": {
+      "textures": "textures/blocks/hqblock/city_steel_plate"
+    },
+    "hqblock_hqblock_city_checker_plate": {
+      "textures": "textures/blocks/hqblock/city_checker_plate"
+    },
+    "hqblock_hqblock_city_rusty_plate": {
+      "textures": "textures/blocks/hqblock/city_rusty_plate"
+    },
+    "hqblock_hqblock_city_riveted_plate": {
+      "textures": "textures/blocks/hqblock/city_riveted_plate"
+    },
+    "hqblock_hqblock_city_corrugated": {
+      "textures": "textures/blocks/hqblock/city_corrugated"
+    },
+    "hqblock_hqblock_city_corrugated_up": {
+      "textures": "textures/blocks/hqblock/city_corrugated_up"
+    },
+    "hqblock_hqblock_city_corrugated_red": {
+      "textures": "textures/blocks/hqblock/city_corrugated_red"
+    },
+    "hqblock_hqblock_city_corrugated_red_up": {
+      "textures": "textures/blocks/hqblock/city_corrugated_red_up"
+    },
+    "hqblock_hqblock_city_corrugated_blue": {
+      "textures": "textures/blocks/hqblock/city_corrugated_blue"
+    },
+    "hqblock_hqblock_city_corrugated_blue_up": {
+      "textures": "textures/blocks/hqblock/city_corrugated_blue_up"
+    },
+    "hqblock_hqblock_city_corrugated_green": {
+      "textures": "textures/blocks/hqblock/city_corrugated_green"
+    },
+    "hqblock_hqblock_city_corrugated_green_up": {
+      "textures": "textures/blocks/hqblock/city_corrugated_green_up"
+    },
+    "hqblock_hqblock_city_grating": {
+      "textures": "textures/blocks/hqblock/city_grating"
+    },
+    "hqblock_hqblock_city_chain_link": {
+      "textures": "textures/blocks/hqblock/city_chain_link"
+    },
+    "hqblock_hqblock_city_light_panel_white": {
+      "textures": "textures/blocks/hqblock/city_light_panel_white"
+    },
+    "hqblock_hqblock_city_light_panel_white_down": {
+      "textures": "textures/blocks/hqblock/city_light_panel_white_down"
+    },
+    "hqblock_hqblock_city_light_panel_white_up": {
+      "textures": "textures/blocks/hqblock/city_light_panel_white_up"
+    },
+    "hqblock_hqblock_city_light_panel_warm": {
+      "textures": "textures/blocks/hqblock/city_light_panel_warm"
+    },
+    "hqblock_hqblock_city_light_panel_warm_down": {
+      "textures": "textures/blocks/hqblock/city_light_panel_warm_down"
+    },
+    "hqblock_hqblock_city_light_panel_warm_up": {
+      "textures": "textures/blocks/hqblock/city_light_panel_warm_up"
+    },
+    "hqblock_hqblock_city_light_panel_blue": {
+      "textures": "textures/blocks/hqblock/city_light_panel_blue"
+    },
+    "hqblock_hqblock_city_light_panel_blue_down": {
+      "textures": "textures/blocks/hqblock/city_light_panel_blue_down"
+    },
+    "hqblock_hqblock_city_light_panel_blue_up": {
+      "textures": "textures/blocks/hqblock/city_light_panel_blue_up"
+    },
+    "hqblock_hqblock_city_exit_sign": {
+      "textures": "textures/blocks/hqblock/city_exit_sign"
+    },
+    "hqblock_hqblock_city_exit_sign_front": {
+      "textures": "textures/blocks/hqblock/city_exit_sign_front"
+    },
+    "hqblock_hqblock_city_frosted_glass": {
+      "textures": "textures/blocks/hqblock/city_frosted_glass"
+    },
+    "hqblock_hqblock_city_window": {
+      "textures": "textures/blocks/hqblock/city_window"
+    },
+    "hqblock_hqblock_city_window_up": {
+      "textures": "textures/blocks/hqblock/city_window_up"
+    },
+    "hqblock_hqblock_city_window_dark": {
+      "textures": "textures/blocks/hqblock/city_window_dark"
+    },
+    "hqblock_hqblock_city_window_dark_up": {
+      "textures": "textures/blocks/hqblock/city_window_dark_up"
+    },
+    "hqblock_hqblock_city_sound_barrier": {
+      "textures": "textures/blocks/hqblock/city_sound_barrier"
+    },
+    "hqblock_hqblock_city_sound_barrier_up": {
+      "textures": "textures/blocks/hqblock/city_sound_barrier_up"
+    },
+    "hqblock_hqblock_city_siding_white": {
+      "textures": "textures/blocks/hqblock/city_siding_white"
+    },
+    "hqblock_hqblock_city_siding_white_up": {
+      "textures": "textures/blocks/hqblock/city_siding_white_up"
+    },
+    "hqblock_hqblock_city_siding_gray": {
+      "textures": "textures/blocks/hqblock/city_siding_gray"
+    },
+    "hqblock_hqblock_city_siding_gray_up": {
+      "textures": "textures/blocks/hqblock/city_siding_gray_up"
+    },
+    "hqblock_hqblock_city_siding_beige": {
+      "textures": "textures/blocks/hqblock/city_siding_beige"
+    },
+    "hqblock_hqblock_city_siding_beige_up": {
+      "textures": "textures/blocks/hqblock/city_siding_beige_up"
+    },
+    "hqblock_hqblock_city_insulation": {
+      "textures": "textures/blocks/hqblock/city_insulation"
+    },
+    "hqblock_hqblock_deco_checker_black_white_up": {
+      "textures": "textures/blocks/hqblock/deco_checker_black_white_up"
+    },
+    "hqblock_hqblock_deco_checker_black_white": {
+      "textures": "textures/blocks/hqblock/deco_checker_black_white"
+    },
+    "hqblock_hqblock_deco_checker_black_white_down": {
+      "textures": "textures/blocks/hqblock/deco_checker_black_white_down"
+    },
+    "hqblock_hqblock_deco_checker_red_white_up": {
+      "textures": "textures/blocks/hqblock/deco_checker_red_white_up"
+    },
+    "hqblock_hqblock_deco_checker_red_white": {
+      "textures": "textures/blocks/hqblock/deco_checker_red_white"
+    },
+    "hqblock_hqblock_deco_checker_red_white_down": {
+      "textures": "textures/blocks/hqblock/deco_checker_red_white_down"
+    },
+    "hqblock_hqblock_deco_checker_blue_white_up": {
+      "textures": "textures/blocks/hqblock/deco_checker_blue_white_up"
+    },
+    "hqblock_hqblock_deco_checker_blue_white": {
+      "textures": "textures/blocks/hqblock/deco_checker_blue_white"
+    },
+    "hqblock_hqblock_deco_checker_blue_white_down": {
+      "textures": "textures/blocks/hqblock/deco_checker_blue_white_down"
+    },
+    "hqblock_hqblock_deco_checker_green_white_up": {
+      "textures": "textures/blocks/hqblock/deco_checker_green_white_up"
+    },
+    "hqblock_hqblock_deco_checker_green_white": {
+      "textures": "textures/blocks/hqblock/deco_checker_green_white"
+    },
+    "hqblock_hqblock_deco_checker_green_white_down": {
+      "textures": "textures/blocks/hqblock/deco_checker_green_white_down"
+    },
+    "hqblock_hqblock_deco_checker_gray_white_up": {
+      "textures": "textures/blocks/hqblock/deco_checker_gray_white_up"
+    },
+    "hqblock_hqblock_deco_checker_gray_white": {
+      "textures": "textures/blocks/hqblock/deco_checker_gray_white"
+    },
+    "hqblock_hqblock_deco_checker_gray_white_down": {
+      "textures": "textures/blocks/hqblock/deco_checker_gray_white_down"
+    },
+    "hqblock_hqblock_deco_checker_black_yellow_up": {
+      "textures": "textures/blocks/hqblock/deco_checker_black_yellow_up"
+    },
+    "hqblock_hqblock_deco_checker_black_yellow": {
+      "textures": "textures/blocks/hqblock/deco_checker_black_yellow"
+    },
+    "hqblock_hqblock_deco_checker_black_yellow_down": {
+      "textures": "textures/blocks/hqblock/deco_checker_black_yellow_down"
+    },
+    "hqblock_hqblock_deco_herringbone_oak_up": {
+      "textures": "textures/blocks/hqblock/deco_herringbone_oak_up"
+    },
+    "hqblock_hqblock_deco_herringbone_oak": {
+      "textures": "textures/blocks/hqblock/deco_herringbone_oak"
+    },
+    "hqblock_hqblock_deco_herringbone_oak_down": {
+      "textures": "textures/blocks/hqblock/deco_herringbone_oak_down"
+    },
+    "hqblock_hqblock_deco_herringbone_spruce_up": {
+      "textures": "textures/blocks/hqblock/deco_herringbone_spruce_up"
+    },
+    "hqblock_hqblock_deco_herringbone_spruce": {
+      "textures": "textures/blocks/hqblock/deco_herringbone_spruce"
+    },
+    "hqblock_hqblock_deco_herringbone_spruce_down": {
+      "textures": "textures/blocks/hqblock/deco_herringbone_spruce_down"
+    },
+    "hqblock_hqblock_deco_herringbone_birch_up": {
+      "textures": "textures/blocks/hqblock/deco_herringbone_birch_up"
+    },
+    "hqblock_hqblock_deco_herringbone_birch": {
+      "textures": "textures/blocks/hqblock/deco_herringbone_birch"
+    },
+    "hqblock_hqblock_deco_herringbone_birch_down": {
+      "textures": "textures/blocks/hqblock/deco_herringbone_birch_down"
+    },
+    "hqblock_hqblock_deco_herringbone_dark_oak_up": {
+      "textures": "textures/blocks/hqblock/deco_herringbone_dark_oak_up"
+    },
+    "hqblock_hqblock_deco_herringbone_dark_oak": {
+      "textures": "textures/blocks/hqblock/deco_herringbone_dark_oak"
+    },
+    "hqblock_hqblock_deco_herringbone_dark_oak_down": {
+      "textures": "textures/blocks/hqblock/deco_herringbone_dark_oak_down"
+    },
+    "hqblock_hqblock_deco_herringbone_cherry_up": {
+      "textures": "textures/blocks/hqblock/deco_herringbone_cherry_up"
+    },
+    "hqblock_hqblock_deco_herringbone_cherry": {
+      "textures": "textures/blocks/hqblock/deco_herringbone_cherry"
+    },
+    "hqblock_hqblock_deco_herringbone_cherry_down": {
+      "textures": "textures/blocks/hqblock/deco_herringbone_cherry_down"
+    },
+    "hqblock_hqblock_deco_parquet_oak_dark_oak_up": {
+      "textures": "textures/blocks/hqblock/deco_parquet_oak_dark_oak_up"
+    },
+    "hqblock_hqblock_deco_parquet_oak_dark_oak": {
+      "textures": "textures/blocks/hqblock/deco_parquet_oak_dark_oak"
+    },
+    "hqblock_hqblock_deco_parquet_oak_dark_oak_down": {
+      "textures": "textures/blocks/hqblock/deco_parquet_oak_dark_oak_down"
+    },
+    "hqblock_hqblock_deco_parquet_birch_spruce_up": {
+      "textures": "textures/blocks/hqblock/deco_parquet_birch_spruce_up"
+    },
+    "hqblock_hqblock_deco_parquet_birch_spruce": {
+      "textures": "textures/blocks/hqblock/deco_parquet_birch_spruce"
+    },
+    "hqblock_hqblock_deco_parquet_birch_spruce_down": {
+      "textures": "textures/blocks/hqblock/deco_parquet_birch_spruce_down"
+    },
+    "hqblock_hqblock_deco_parquet_acacia_mangrove_up": {
+      "textures": "textures/blocks/hqblock/deco_parquet_acacia_mangrove_up"
+    },
+    "hqblock_hqblock_deco_parquet_acacia_mangrove": {
+      "textures": "textures/blocks/hqblock/deco_parquet_acacia_mangrove"
+    },
+    "hqblock_hqblock_deco_parquet_acacia_mangrove_down": {
+      "textures": "textures/blocks/hqblock/deco_parquet_acacia_mangrove_down"
+    },
+    "hqblock_hqblock_deco_wainscot_oak": {
+      "textures": "textures/blocks/hqblock/deco_wainscot_oak"
+    },
+    "hqblock_hqblock_deco_wainscot_oak_up": {
+      "textures": "textures/blocks/hqblock/deco_wainscot_oak_up"
+    },
+    "hqblock_hqblock_deco_wainscot_oak_down": {
+      "textures": "textures/blocks/hqblock/deco_wainscot_oak_down"
+    },
+    "hqblock_hqblock_deco_wainscot_spruce": {
+      "textures": "textures/blocks/hqblock/deco_wainscot_spruce"
+    },
+    "hqblock_hqblock_deco_wainscot_spruce_up": {
+      "textures": "textures/blocks/hqblock/deco_wainscot_spruce_up"
+    },
+    "hqblock_hqblock_deco_wainscot_spruce_down": {
+      "textures": "textures/blocks/hqblock/deco_wainscot_spruce_down"
+    },
+    "hqblock_hqblock_deco_wainscot_dark_oak": {
+      "textures": "textures/blocks/hqblock/deco_wainscot_dark_oak"
+    },
+    "hqblock_hqblock_deco_wainscot_dark_oak_up": {
+      "textures": "textures/blocks/hqblock/deco_wainscot_dark_oak_up"
+    },
+    "hqblock_hqblock_deco_wainscot_dark_oak_down": {
+      "textures": "textures/blocks/hqblock/deco_wainscot_dark_oak_down"
+    },
+    "hqblock_hqblock_deco_mosaic_ocean": {
+      "textures": "textures/blocks/hqblock/deco_mosaic_ocean"
+    },
+    "hqblock_hqblock_deco_mosaic_sunset": {
+      "textures": "textures/blocks/hqblock/deco_mosaic_sunset"
+    },
+    "hqblock_hqblock_deco_mosaic_garden": {
+      "textures": "textures/blocks/hqblock/deco_mosaic_garden"
+    },
+    "hqblock_hqblock_deco_mosaic_royal": {
+      "textures": "textures/blocks/hqblock/deco_mosaic_royal"
+    },
+    "hqblock_hqblock_deco_azulejo_blue": {
+      "textures": "textures/blocks/hqblock/deco_azulejo_blue"
+    },
+    "hqblock_hqblock_deco_azulejo_yellow": {
+      "textures": "textures/blocks/hqblock/deco_azulejo_yellow"
+    },
+    "hqblock_hqblock_deco_azulejo_green": {
+      "textures": "textures/blocks/hqblock/deco_azulejo_green"
+    },
+    "hqblock_hqblock_deco_window_harlequin_red_blue": {
+      "textures": "textures/blocks/hqblock/deco_window_harlequin_red_blue"
+    },
+    "hqblock_hqblock_deco_window_harlequin_red_blue_up": {
+      "textures": "textures/blocks/hqblock/deco_window_harlequin_red_blue_up"
+    },
+    "hqblock_hqblock_deco_window_harlequin_red_blue_down": {
+      "textures": "textures/blocks/hqblock/deco_window_harlequin_red_blue_down"
+    },
+    "hqblock_hqblock_deco_window_harlequin_green_yellow": {
+      "textures": "textures/blocks/hqblock/deco_window_harlequin_green_yellow"
+    },
+    "hqblock_hqblock_deco_window_harlequin_green_yellow_up": {
+      "textures": "textures/blocks/hqblock/deco_window_harlequin_green_yellow_up"
+    },
+    "hqblock_hqblock_deco_window_harlequin_green_yellow_down": {
+      "textures": "textures/blocks/hqblock/deco_window_harlequin_green_yellow_down"
+    },
+    "hqblock_hqblock_deco_window_patchwork": {
+      "textures": "textures/blocks/hqblock/deco_window_patchwork"
+    },
+    "hqblock_hqblock_deco_window_patchwork_up": {
+      "textures": "textures/blocks/hqblock/deco_window_patchwork_up"
+    },
+    "hqblock_hqblock_deco_window_patchwork_down": {
+      "textures": "textures/blocks/hqblock/deco_window_patchwork_down"
+    },
+    "hqblock_hqblock_deco_window_rose": {
+      "textures": "textures/blocks/hqblock/deco_window_rose"
+    },
+    "hqblock_hqblock_deco_window_rose_up": {
+      "textures": "textures/blocks/hqblock/deco_window_rose_up"
+    },
+    "hqblock_hqblock_deco_window_rose_down": {
+      "textures": "textures/blocks/hqblock/deco_window_rose_down"
+    },
+    "hqblock_hqblock_deco_window_leaded_clear": {
+      "textures": "textures/blocks/hqblock/deco_window_leaded_clear"
+    },
+    "hqblock_hqblock_deco_window_leaded_clear_up": {
+      "textures": "textures/blocks/hqblock/deco_window_leaded_clear_up"
+    },
+    "hqblock_hqblock_deco_window_leaded_clear_down": {
+      "textures": "textures/blocks/hqblock/deco_window_leaded_clear_down"
+    },
+    "hqblock_hqblock_deco_window_round": {
+      "textures": "textures/blocks/hqblock/deco_window_round"
+    },
+    "hqblock_hqblock_deco_window_round_up": {
+      "textures": "textures/blocks/hqblock/deco_window_round_up"
+    },
+    "hqblock_hqblock_deco_window_round_down": {
+      "textures": "textures/blocks/hqblock/deco_window_round_down"
+    },
+    "hqblock_hqblock_deco_wallpaper_stripe_red": {
+      "textures": "textures/blocks/hqblock/deco_wallpaper_stripe_red"
+    },
+    "hqblock_hqblock_deco_wallpaper_stripe_red_up": {
+      "textures": "textures/blocks/hqblock/deco_wallpaper_stripe_red_up"
+    },
+    "hqblock_hqblock_deco_wallpaper_stripe_red_down": {
+      "textures": "textures/blocks/hqblock/deco_wallpaper_stripe_red_down"
+    },
+    "hqblock_hqblock_deco_wallpaper_stripe_green": {
+      "textures": "textures/blocks/hqblock/deco_wallpaper_stripe_green"
+    },
+    "hqblock_hqblock_deco_wallpaper_stripe_green_up": {
+      "textures": "textures/blocks/hqblock/deco_wallpaper_stripe_green_up"
+    },
+    "hqblock_hqblock_deco_wallpaper_stripe_green_down": {
+      "textures": "textures/blocks/hqblock/deco_wallpaper_stripe_green_down"
+    },
+    "hqblock_hqblock_deco_wallpaper_stripe_blue": {
+      "textures": "textures/blocks/hqblock/deco_wallpaper_stripe_blue"
+    },
+    "hqblock_hqblock_deco_wallpaper_stripe_blue_up": {
+      "textures": "textures/blocks/hqblock/deco_wallpaper_stripe_blue_up"
+    },
+    "hqblock_hqblock_deco_wallpaper_stripe_blue_down": {
+      "textures": "textures/blocks/hqblock/deco_wallpaper_stripe_blue_down"
+    },
+    "hqblock_hqblock_deco_wallpaper_damask_red": {
+      "textures": "textures/blocks/hqblock/deco_wallpaper_damask_red"
+    },
+    "hqblock_hqblock_deco_wallpaper_damask_red_up": {
+      "textures": "textures/blocks/hqblock/deco_wallpaper_damask_red_up"
+    },
+    "hqblock_hqblock_deco_wallpaper_damask_red_down": {
+      "textures": "textures/blocks/hqblock/deco_wallpaper_damask_red_down"
+    },
+    "hqblock_hqblock_deco_wallpaper_damask_blue": {
+      "textures": "textures/blocks/hqblock/deco_wallpaper_damask_blue"
+    },
+    "hqblock_hqblock_deco_wallpaper_damask_blue_up": {
+      "textures": "textures/blocks/hqblock/deco_wallpaper_damask_blue_up"
+    },
+    "hqblock_hqblock_deco_wallpaper_damask_blue_down": {
+      "textures": "textures/blocks/hqblock/deco_wallpaper_damask_blue_down"
+    },
+    "hqblock_hqblock_deco_wallpaper_floral_pink": {
+      "textures": "textures/blocks/hqblock/deco_wallpaper_floral_pink"
+    },
+    "hqblock_hqblock_deco_wallpaper_floral_pink_up": {
+      "textures": "textures/blocks/hqblock/deco_wallpaper_floral_pink_up"
+    },
+    "hqblock_hqblock_deco_wallpaper_floral_pink_down": {
+      "textures": "textures/blocks/hqblock/deco_wallpaper_floral_pink_down"
+    },
+    "hqblock_hqblock_deco_wallpaper_floral_blue": {
+      "textures": "textures/blocks/hqblock/deco_wallpaper_floral_blue"
+    },
+    "hqblock_hqblock_deco_wallpaper_floral_blue_up": {
+      "textures": "textures/blocks/hqblock/deco_wallpaper_floral_blue_up"
+    },
+    "hqblock_hqblock_deco_wallpaper_floral_blue_down": {
+      "textures": "textures/blocks/hqblock/deco_wallpaper_floral_blue_down"
+    },
+    "hqblock_hqblock_deco_marble_green": {
+      "textures": "textures/blocks/hqblock/deco_marble_green"
+    },
+    "hqblock_hqblock_deco_marble_rose": {
+      "textures": "textures/blocks/hqblock/deco_marble_rose"
+    },
+    "hqblock_hqblock_deco_marble_blue": {
+      "textures": "textures/blocks/hqblock/deco_marble_blue"
+    },
+    "hqblock_hqblock_deco_gold_trim_stone": {
+      "textures": "textures/blocks/hqblock/deco_gold_trim_stone"
+    },
+    "hqblock_hqblock_deco_gold_trim_stone_up": {
+      "textures": "textures/blocks/hqblock/deco_gold_trim_stone_up"
+    },
+    "hqblock_hqblock_deco_gold_trim_stone_down": {
+      "textures": "textures/blocks/hqblock/deco_gold_trim_stone_down"
+    },
+    "hqblock_hqblock_deco_gold_trim_blackstone": {
+      "textures": "textures/blocks/hqblock/deco_gold_trim_blackstone"
+    },
+    "hqblock_hqblock_deco_gold_trim_blackstone_up": {
+      "textures": "textures/blocks/hqblock/deco_gold_trim_blackstone_up"
+    },
+    "hqblock_hqblock_deco_gold_trim_blackstone_down": {
+      "textures": "textures/blocks/hqblock/deco_gold_trim_blackstone_down"
+    },
+    "hqblock_hqblock_deco_gold_trim_quartz": {
+      "textures": "textures/blocks/hqblock/deco_gold_trim_quartz"
+    },
+    "hqblock_hqblock_deco_gold_trim_quartz_up": {
+      "textures": "textures/blocks/hqblock/deco_gold_trim_quartz_up"
+    },
+    "hqblock_hqblock_deco_gold_trim_quartz_down": {
+      "textures": "textures/blocks/hqblock/deco_gold_trim_quartz_down"
+    },
+    "hqblock_hqblock_deco_relief_stone": {
+      "textures": "textures/blocks/hqblock/deco_relief_stone"
+    },
+    "hqblock_hqblock_deco_relief_stone_up": {
+      "textures": "textures/blocks/hqblock/deco_relief_stone_up"
+    },
+    "hqblock_hqblock_deco_relief_stone_down": {
+      "textures": "textures/blocks/hqblock/deco_relief_stone_down"
+    },
+    "hqblock_hqblock_deco_relief_sandstone": {
+      "textures": "textures/blocks/hqblock/deco_relief_sandstone"
+    },
+    "hqblock_hqblock_deco_relief_sandstone_up": {
+      "textures": "textures/blocks/hqblock/deco_relief_sandstone_up"
+    },
+    "hqblock_hqblock_deco_relief_sandstone_down": {
+      "textures": "textures/blocks/hqblock/deco_relief_sandstone_down"
+    },
+    "hqblock_hqblock_deco_crystal_amethyst": {
+      "textures": "textures/blocks/hqblock/deco_crystal_amethyst"
+    },
+    "hqblock_hqblock_deco_crystal_aqua": {
+      "textures": "textures/blocks/hqblock/deco_crystal_aqua"
+    },
+    "hqblock_hqblock_deco_crystal_rose": {
+      "textures": "textures/blocks/hqblock/deco_crystal_rose"
+    },
+    "hqblock_hqblock_deco_crystal_citrine": {
+      "textures": "textures/blocks/hqblock/deco_crystal_citrine"
+    },
+    "hqblock_hqblock_deco_rune_stone_blue_front": {
+      "textures": "textures/blocks/hqblock/deco_rune_stone_blue_front"
+    },
+    "hqblock_hqblock_deco_rune_stone_blue": {
+      "textures": "textures/blocks/hqblock/deco_rune_stone_blue"
+    },
+    "hqblock_hqblock_deco_rune_stone_green_front": {
+      "textures": "textures/blocks/hqblock/deco_rune_stone_green_front"
+    },
+    "hqblock_hqblock_deco_rune_stone_green": {
+      "textures": "textures/blocks/hqblock/deco_rune_stone_green"
+    },
+    "hqblock_hqblock_deco_rune_stone_purple_front": {
+      "textures": "textures/blocks/hqblock/deco_rune_stone_purple_front"
+    },
+    "hqblock_hqblock_deco_rune_stone_purple": {
+      "textures": "textures/blocks/hqblock/deco_rune_stone_purple"
+    },
+    "hqblock_hqblock_deco_starry_night": {
+      "textures": "textures/blocks/hqblock/deco_starry_night"
+    },
+    "hqblock_hqblock_deco_starry_nebula": {
+      "textures": "textures/blocks/hqblock/deco_starry_nebula"
+    },
+    "hqblock_hqblock_deco_felt_red": {
+      "textures": "textures/blocks/hqblock/deco_felt_red"
+    },
+    "hqblock_hqblock_deco_felt_green": {
+      "textures": "textures/blocks/hqblock/deco_felt_green"
+    },
+    "hqblock_hqblock_deco_felt_blue": {
+      "textures": "textures/blocks/hqblock/deco_felt_blue"
+    },
+    "hqblock_hqblock_deco_quilt_red_white_up": {
+      "textures": "textures/blocks/hqblock/deco_quilt_red_white_up"
+    },
+    "hqblock_hqblock_deco_quilt_red_white": {
+      "textures": "textures/blocks/hqblock/deco_quilt_red_white"
+    },
+    "hqblock_hqblock_deco_quilt_red_white_down": {
+      "textures": "textures/blocks/hqblock/deco_quilt_red_white_down"
+    },
+    "hqblock_hqblock_deco_quilt_blue_yellow_up": {
+      "textures": "textures/blocks/hqblock/deco_quilt_blue_yellow_up"
+    },
+    "hqblock_hqblock_deco_quilt_blue_yellow": {
+      "textures": "textures/blocks/hqblock/deco_quilt_blue_yellow"
+    },
+    "hqblock_hqblock_deco_quilt_blue_yellow_down": {
+      "textures": "textures/blocks/hqblock/deco_quilt_blue_yellow_down"
+    },
+    "hqblock_hqblock_deco_quilt_green_pink_up": {
+      "textures": "textures/blocks/hqblock/deco_quilt_green_pink_up"
+    },
+    "hqblock_hqblock_deco_quilt_green_pink": {
+      "textures": "textures/blocks/hqblock/deco_quilt_green_pink"
+    },
+    "hqblock_hqblock_deco_quilt_green_pink_down": {
+      "textures": "textures/blocks/hqblock/deco_quilt_green_pink_down"
+    },
+    "hqblock_hqblock_nat_mossy_rock": {
+      "textures": "textures/blocks/hqblock/nat_mossy_rock"
+    },
+    "hqblock_hqblock_nat_mossy_rock_top": {
+      "textures": "textures/blocks/hqblock/nat_mossy_rock_top"
+    },
+    "hqblock_hqblock_nat_mossy_rock_bottom": {
+      "textures": "textures/blocks/hqblock/nat_mossy_rock_bottom"
+    },
+    "hqblock_hqblock_nat_rooted_earth": {
+      "textures": "textures/blocks/hqblock/nat_rooted_earth"
+    },
+    "hqblock_hqblock_nat_grassy_earth": {
+      "textures": "textures/blocks/hqblock/nat_grassy_earth"
+    },
+    "hqblock_hqblock_nat_grassy_earth_top": {
+      "textures": "textures/blocks/hqblock/nat_grassy_earth_top"
+    },
+    "hqblock_hqblock_nat_grassy_earth_bottom": {
+      "textures": "textures/blocks/hqblock/nat_grassy_earth_bottom"
+    },
+    "hqblock_hqblock_nat_river_stones": {
+      "textures": "textures/blocks/hqblock/nat_river_stones"
+    },
+    "hqblock_hqblock_nat_river_stones_top": {
+      "textures": "textures/blocks/hqblock/nat_river_stones_top"
+    },
+    "hqblock_hqblock_nat_river_stones_bottom": {
+      "textures": "textures/blocks/hqblock/nat_river_stones_bottom"
+    },
+    "hqblock_hqblock_nat_ivy_wall": {
+      "textures": "textures/blocks/hqblock/nat_ivy_wall"
+    },
+    "hqblock_hqblock_nat_ivy_screen": {
+      "textures": "textures/blocks/hqblock/nat_ivy_screen"
+    },
+    "hqblock_hqblock_nat_bark_ancient": {
+      "textures": "textures/blocks/hqblock/nat_bark_ancient"
+    },
+    "hqblock_hqblock_nat_bark_ancient_top": {
+      "textures": "textures/blocks/hqblock/nat_bark_ancient_top"
+    },
+    "hqblock_hqblock_nat_bark_ancient_bottom": {
+      "textures": "textures/blocks/hqblock/nat_bark_ancient_bottom"
+    },
+    "hqblock_hqblock_nat_bark_mossy": {
+      "textures": "textures/blocks/hqblock/nat_bark_mossy"
+    },
+    "hqblock_hqblock_nat_bark_mossy_top": {
+      "textures": "textures/blocks/hqblock/nat_bark_mossy_top"
+    },
+    "hqblock_hqblock_nat_bark_mossy_bottom": {
+      "textures": "textures/blocks/hqblock/nat_bark_mossy_bottom"
+    },
+    "hqblock_hqblock_nat_wicker": {
+      "textures": "textures/blocks/hqblock/nat_wicker"
+    },
+    "hqblock_hqblock_nat_wattle_daub": {
+      "textures": "textures/blocks/hqblock/nat_wattle_daub"
+    },
+    "hqblock_hqblock_nat_leaf_thatch": {
+      "textures": "textures/blocks/hqblock/nat_leaf_thatch"
+    },
+    "hqblock_hqblock_nat_leaf_thatch_top": {
+      "textures": "textures/blocks/hqblock/nat_leaf_thatch_top"
+    },
+    "hqblock_hqblock_nat_magic_circle_azure": {
+      "textures": "textures/blocks/hqblock/nat_magic_circle_azure"
+    },
+    "hqblock_hqblock_nat_magic_circle_azure_top": {
+      "textures": "textures/blocks/hqblock/nat_magic_circle_azure_top"
+    },
+    "hqblock_hqblock_nat_magic_circle_azure_bottom": {
+      "textures": "textures/blocks/hqblock/nat_magic_circle_azure_bottom"
+    },
+    "hqblock_hqblock_nat_magic_circle_violet": {
+      "textures": "textures/blocks/hqblock/nat_magic_circle_violet"
+    },
+    "hqblock_hqblock_nat_magic_circle_violet_top": {
+      "textures": "textures/blocks/hqblock/nat_magic_circle_violet_top"
+    },
+    "hqblock_hqblock_nat_magic_circle_violet_bottom": {
+      "textures": "textures/blocks/hqblock/nat_magic_circle_violet_bottom"
+    },
+    "hqblock_hqblock_nat_ruin_stone": {
+      "textures": "textures/blocks/hqblock/nat_ruin_stone"
+    },
+    "hqblock_hqblock_nat_ruin_relief": {
+      "textures": "textures/blocks/hqblock/nat_ruin_relief"
+    },
+    "hqblock_hqblock_nat_ruin_relief_front": {
+      "textures": "textures/blocks/hqblock/nat_ruin_relief_front"
+    },
+    "hqblock_hqblock_nat_ruin_pillar": {
+      "textures": "textures/blocks/hqblock/nat_ruin_pillar"
+    },
+    "hqblock_hqblock_nat_ruin_pillar_top": {
+      "textures": "textures/blocks/hqblock/nat_ruin_pillar_top"
+    },
+    "hqblock_hqblock_nat_ruin_pillar_bottom": {
+      "textures": "textures/blocks/hqblock/nat_ruin_pillar_bottom"
+    },
+    "hqblock_hqblock_nat_mushroom_cap_red": {
+      "textures": "textures/blocks/hqblock/nat_mushroom_cap_red"
+    },
+    "hqblock_hqblock_nat_mushroom_cap_red_top": {
+      "textures": "textures/blocks/hqblock/nat_mushroom_cap_red_top"
+    },
+    "hqblock_hqblock_nat_mushroom_cap_red_bottom": {
+      "textures": "textures/blocks/hqblock/nat_mushroom_cap_red_bottom"
+    },
+    "hqblock_hqblock_nat_mushroom_cap_glow": {
+      "textures": "textures/blocks/hqblock/nat_mushroom_cap_glow"
+    },
+    "hqblock_hqblock_nat_mushroom_cap_glow_top": {
+      "textures": "textures/blocks/hqblock/nat_mushroom_cap_glow_top"
+    },
+    "hqblock_hqblock_nat_mushroom_cap_glow_bottom": {
+      "textures": "textures/blocks/hqblock/nat_mushroom_cap_glow_bottom"
+    },
+    "hqblock_hqblock_nat_fairy_wood": {
+      "textures": "textures/blocks/hqblock/nat_fairy_wood"
+    },
+    "hqblock_hqblock_nat_fairy_wood_top": {
+      "textures": "textures/blocks/hqblock/nat_fairy_wood_top"
+    },
+    "hqblock_hqblock_nat_fairy_wood_bottom": {
+      "textures": "textures/blocks/hqblock/nat_fairy_wood_bottom"
+    },
+    "hqblock_hqblock_nat_fairy_planks": {
+      "textures": "textures/blocks/hqblock/nat_fairy_planks"
+    },
+    "hqblock_hqblock_nat_fairy_leaves": {
+      "textures": "textures/blocks/hqblock/nat_fairy_leaves"
+    },
+    "hqblock_hqblock_sf_hull_panel": {
+      "textures": "textures/blocks/hqblock/sf_hull_panel"
+    },
+    "hqblock_hqblock_sf_hull_panel_dark": {
+      "textures": "textures/blocks/hqblock/sf_hull_panel_dark"
+    },
+    "hqblock_hqblock_sf_hex_armor": {
+      "textures": "textures/blocks/hqblock/sf_hex_armor"
+    },
+    "hqblock_hqblock_sf_heat_tile": {
+      "textures": "textures/blocks/hqblock/sf_heat_tile"
+    },
+    "hqblock_hqblock_sf_glow_line_cyan": {
+      "textures": "textures/blocks/hqblock/sf_glow_line_cyan"
+    },
+    "hqblock_hqblock_sf_glow_line_cyan_up": {
+      "textures": "textures/blocks/hqblock/sf_glow_line_cyan_up"
+    },
+    "hqblock_hqblock_sf_glow_line_orange": {
+      "textures": "textures/blocks/hqblock/sf_glow_line_orange"
+    },
+    "hqblock_hqblock_sf_glow_line_orange_up": {
+      "textures": "textures/blocks/hqblock/sf_glow_line_orange_up"
+    },
+    "hqblock_hqblock_sf_holo_glass": {
+      "textures": "textures/blocks/hqblock/sf_holo_glass"
+    },
+    "hqblock_hqblock_sf_hatch": {
+      "textures": "textures/blocks/hqblock/sf_hatch"
+    },
+    "hqblock_hqblock_sf_bulkhead_door": {
+      "textures": "textures/blocks/hqblock/sf_bulkhead_door"
+    },
+    "hqblock_hqblock_sf_bulkhead_door_up": {
+      "textures": "textures/blocks/hqblock/sf_bulkhead_door_up"
+    },
+    "hqblock_hqblock_sf_shutter": {
+      "textures": "textures/blocks/hqblock/sf_shutter"
+    },
+    "hqblock_hqblock_sf_shutter_up": {
+      "textures": "textures/blocks/hqblock/sf_shutter_up"
+    },
+    "hqblock_hqblock_sf_porthole_hatch": {
+      "textures": "textures/blocks/hqblock/sf_porthole_hatch"
+    },
+    "hqblock_hqblock_sf_pipe_wall": {
+      "textures": "textures/blocks/hqblock/sf_pipe_wall"
+    },
+    "hqblock_hqblock_sf_pipe_wall_up": {
+      "textures": "textures/blocks/hqblock/sf_pipe_wall_up"
+    },
+    "hqblock_hqblock_sf_server_rack": {
+      "textures": "textures/blocks/hqblock/sf_server_rack"
+    },
+    "hqblock_hqblock_sf_server_rack_front": {
+      "textures": "textures/blocks/hqblock/sf_server_rack_front"
+    },
+    "hqblock_hqblock_sf_server_rack_up": {
+      "textures": "textures/blocks/hqblock/sf_server_rack_up"
+    },
+    "hqblock_hqblock_sf_control_panel": {
+      "textures": "textures/blocks/hqblock/sf_control_panel"
+    },
+    "hqblock_hqblock_sf_control_panel_front": {
+      "textures": "textures/blocks/hqblock/sf_control_panel_front"
+    },
+    "hqblock_hqblock_sf_control_panel_up": {
+      "textures": "textures/blocks/hqblock/sf_control_panel_up"
+    },
+    "hqblock_hqblock_sf_control_panel_down": {
+      "textures": "textures/blocks/hqblock/sf_control_panel_down"
+    },
+    "hqblock_hqblock_sf_vent_panel": {
+      "textures": "textures/blocks/hqblock/sf_vent_panel"
+    },
+    "hqblock_hqblock_sf_vent_panel_up": {
+      "textures": "textures/blocks/hqblock/sf_vent_panel_up"
+    },
+    "hqblock_hqblock_sf_circuit_panel": {
+      "textures": "textures/blocks/hqblock/sf_circuit_panel"
+    },
+    "hqblock_hqblock_sf_hazard_stripe": {
+      "textures": "textures/blocks/hqblock/sf_hazard_stripe"
+    },
+    "hqblock_hqblock_sf_hazard_stripe_red": {
+      "textures": "textures/blocks/hqblock/sf_hazard_stripe_red"
+    },
+    "hqblock_hqblock_sf_factory_floor": {
+      "textures": "textures/blocks/hqblock/sf_factory_floor"
+    },
+    "hqblock_hqblock_sf_factory_floor_up": {
+      "textures": "textures/blocks/hqblock/sf_factory_floor_up"
+    },
+    "hqblock_hqblock_sf_factory_floor_down": {
+      "textures": "textures/blocks/hqblock/sf_factory_floor_down"
+    },
+    "hqblock_hqblock_sf_epoxy_floor": {
+      "textures": "textures/blocks/hqblock/sf_epoxy_floor"
+    },
+    "hqblock_hqblock_sf_epoxy_floor_up": {
+      "textures": "textures/blocks/hqblock/sf_epoxy_floor_up"
+    },
+    "hqblock_hqblock_sf_epoxy_floor_down": {
+      "textures": "textures/blocks/hqblock/sf_epoxy_floor_down"
+    },
+    "hqblock_hqblock_wa_plaster_white": {
+      "textures": "textures/blocks/hqblock/wa_plaster_white"
+    },
+    "hqblock_hqblock_wa_plaster_light_gray": {
+      "textures": "textures/blocks/hqblock/wa_plaster_light_gray"
+    },
+    "hqblock_hqblock_wa_plaster_gray": {
+      "textures": "textures/blocks/hqblock/wa_plaster_gray"
+    },
+    "hqblock_hqblock_wa_plaster_black": {
+      "textures": "textures/blocks/hqblock/wa_plaster_black"
+    },
+    "hqblock_hqblock_wa_plaster_brown": {
+      "textures": "textures/blocks/hqblock/wa_plaster_brown"
+    },
+    "hqblock_hqblock_wa_plaster_red": {
+      "textures": "textures/blocks/hqblock/wa_plaster_red"
+    },
+    "hqblock_hqblock_wa_plaster_orange": {
+      "textures": "textures/blocks/hqblock/wa_plaster_orange"
+    },
+    "hqblock_hqblock_wa_plaster_yellow": {
+      "textures": "textures/blocks/hqblock/wa_plaster_yellow"
+    },
+    "hqblock_hqblock_wa_plaster_lime": {
+      "textures": "textures/blocks/hqblock/wa_plaster_lime"
+    },
+    "hqblock_hqblock_wa_plaster_green": {
+      "textures": "textures/blocks/hqblock/wa_plaster_green"
+    },
+    "hqblock_hqblock_wa_plaster_cyan": {
+      "textures": "textures/blocks/hqblock/wa_plaster_cyan"
+    },
+    "hqblock_hqblock_wa_plaster_light_blue": {
+      "textures": "textures/blocks/hqblock/wa_plaster_light_blue"
+    },
+    "hqblock_hqblock_wa_plaster_blue": {
+      "textures": "textures/blocks/hqblock/wa_plaster_blue"
+    },
+    "hqblock_hqblock_wa_plaster_purple": {
+      "textures": "textures/blocks/hqblock/wa_plaster_purple"
+    },
+    "hqblock_hqblock_wa_plaster_magenta": {
+      "textures": "textures/blocks/hqblock/wa_plaster_magenta"
+    },
+    "hqblock_hqblock_wa_plaster_pink": {
+      "textures": "textures/blocks/hqblock/wa_plaster_pink"
+    },
+    "hqblock_hqblock_wa_tsuchikabe_juraku": {
+      "textures": "textures/blocks/hqblock/wa_tsuchikabe_juraku"
+    },
+    "hqblock_hqblock_wa_tsuchikabe_oudo": {
+      "textures": "textures/blocks/hqblock/wa_tsuchikabe_oudo"
+    },
+    "hqblock_hqblock_wa_tsuchikabe_sabi": {
+      "textures": "textures/blocks/hqblock/wa_tsuchikabe_sabi"
+    },
+    "hqblock_hqblock_wa_namakokabe": {
+      "textures": "textures/blocks/hqblock/wa_namakokabe"
+    },
+    "hqblock_hqblock_wa_tatami": {
+      "textures": "textures/blocks/hqblock/wa_tatami"
+    },
+    "hqblock_hqblock_wa_tatami_top": {
+      "textures": "textures/blocks/hqblock/wa_tatami_top"
+    },
+    "hqblock_hqblock_wa_tatami_bottom": {
+      "textures": "textures/blocks/hqblock/wa_tatami_bottom"
+    },
+    "hqblock_hqblock_wa_tatami_old": {
+      "textures": "textures/blocks/hqblock/wa_tatami_old"
+    },
+    "hqblock_hqblock_wa_tatami_old_top": {
+      "textures": "textures/blocks/hqblock/wa_tatami_old_top"
+    },
+    "hqblock_hqblock_wa_tatami_old_bottom": {
+      "textures": "textures/blocks/hqblock/wa_tatami_old_bottom"
+    },
+    "hqblock_hqblock_wa_tatami_ryukyu": {
+      "textures": "textures/blocks/hqblock/wa_tatami_ryukyu"
+    },
+    "hqblock_hqblock_wa_tatami_ryukyu_top": {
+      "textures": "textures/blocks/hqblock/wa_tatami_ryukyu_top"
+    },
+    "hqblock_hqblock_wa_tatami_ryukyu_bottom": {
+      "textures": "textures/blocks/hqblock/wa_tatami_ryukyu_bottom"
+    },
+    "hqblock_hqblock_wa_kawara_ibushi": {
+      "textures": "textures/blocks/hqblock/wa_kawara_ibushi"
+    },
+    "hqblock_hqblock_wa_kawara_ibushi_top": {
+      "textures": "textures/blocks/hqblock/wa_kawara_ibushi_top"
+    },
+    "hqblock_hqblock_wa_kawara_ibushi_bottom": {
+      "textures": "textures/blocks/hqblock/wa_kawara_ibushi_bottom"
+    },
+    "hqblock_hqblock_wa_kawara_black": {
+      "textures": "textures/blocks/hqblock/wa_kawara_black"
+    },
+    "hqblock_hqblock_wa_kawara_black_top": {
+      "textures": "textures/blocks/hqblock/wa_kawara_black_top"
+    },
+    "hqblock_hqblock_wa_kawara_black_bottom": {
+      "textures": "textures/blocks/hqblock/wa_kawara_black_bottom"
+    },
+    "hqblock_hqblock_wa_kawara_red": {
+      "textures": "textures/blocks/hqblock/wa_kawara_red"
+    },
+    "hqblock_hqblock_wa_kawara_red_top": {
+      "textures": "textures/blocks/hqblock/wa_kawara_red_top"
+    },
+    "hqblock_hqblock_wa_kawara_red_bottom": {
+      "textures": "textures/blocks/hqblock/wa_kawara_red_bottom"
+    },
+    "hqblock_hqblock_wa_kawara_green": {
+      "textures": "textures/blocks/hqblock/wa_kawara_green"
+    },
+    "hqblock_hqblock_wa_kawara_green_top": {
+      "textures": "textures/blocks/hqblock/wa_kawara_green_top"
+    },
+    "hqblock_hqblock_wa_kawara_green_bottom": {
+      "textures": "textures/blocks/hqblock/wa_kawara_green_bottom"
+    },
+    "hqblock_hqblock_wa_kawara_brown": {
+      "textures": "textures/blocks/hqblock/wa_kawara_brown"
+    },
+    "hqblock_hqblock_wa_kawara_brown_top": {
+      "textures": "textures/blocks/hqblock/wa_kawara_brown_top"
+    },
+    "hqblock_hqblock_wa_kawara_brown_bottom": {
+      "textures": "textures/blocks/hqblock/wa_kawara_brown_bottom"
+    },
+    "hqblock_hqblock_wa_kawara_ridge": {
+      "textures": "textures/blocks/hqblock/wa_kawara_ridge"
+    },
+    "hqblock_hqblock_wa_kawara_ridge_top": {
+      "textures": "textures/blocks/hqblock/wa_kawara_ridge_top"
+    },
+    "hqblock_hqblock_wa_kawara_ridge_bottom": {
+      "textures": "textures/blocks/hqblock/wa_kawara_ridge_bottom"
+    },
+    "hqblock_hqblock_wa_shoji": {
+      "textures": "textures/blocks/hqblock/wa_shoji"
+    },
+    "hqblock_hqblock_wa_shoji_top": {
+      "textures": "textures/blocks/hqblock/wa_shoji_top"
+    },
+    "hqblock_hqblock_wa_shoji_bottom": {
+      "textures": "textures/blocks/hqblock/wa_shoji_bottom"
+    },
+    "hqblock_hqblock_wa_shoji_torn": {
+      "textures": "textures/blocks/hqblock/wa_shoji_torn"
+    },
+    "hqblock_hqblock_wa_shoji_torn_top": {
+      "textures": "textures/blocks/hqblock/wa_shoji_torn_top"
+    },
+    "hqblock_hqblock_wa_shoji_torn_bottom": {
+      "textures": "textures/blocks/hqblock/wa_shoji_torn_bottom"
+    },
+    "hqblock_hqblock_wa_andon": {
+      "textures": "textures/blocks/hqblock/wa_andon"
+    },
+    "hqblock_hqblock_wa_andon_top": {
+      "textures": "textures/blocks/hqblock/wa_andon_top"
+    },
+    "hqblock_hqblock_wa_andon_bottom": {
+      "textures": "textures/blocks/hqblock/wa_andon_bottom"
+    },
+    "hqblock_hqblock_wa_fusuma_seigaiha": {
+      "textures": "textures/blocks/hqblock/wa_fusuma_seigaiha"
+    },
+    "hqblock_hqblock_wa_fusuma_seigaiha_top": {
+      "textures": "textures/blocks/hqblock/wa_fusuma_seigaiha_top"
+    },
+    "hqblock_hqblock_wa_fusuma_seigaiha_bottom": {
+      "textures": "textures/blocks/hqblock/wa_fusuma_seigaiha_bottom"
+    },
+    "hqblock_hqblock_wa_fusuma_shippo": {
+      "textures": "textures/blocks/hqblock/wa_fusuma_shippo"
+    },
+    "hqblock_hqblock_wa_fusuma_shippo_top": {
+      "textures": "textures/blocks/hqblock/wa_fusuma_shippo_top"
+    },
+    "hqblock_hqblock_wa_fusuma_shippo_bottom": {
+      "textures": "textures/blocks/hqblock/wa_fusuma_shippo_bottom"
+    },
+    "hqblock_hqblock_wa_kinpaku": {
+      "textures": "textures/blocks/hqblock/wa_kinpaku"
+    },
+    "hqblock_hqblock_wa_koshi_oak": {
+      "textures": "textures/blocks/hqblock/wa_koshi_oak"
+    },
+    "hqblock_hqblock_wa_koshi_oak_top": {
+      "textures": "textures/blocks/hqblock/wa_koshi_oak_top"
+    },
+    "hqblock_hqblock_wa_koshi_oak_bottom": {
+      "textures": "textures/blocks/hqblock/wa_koshi_oak_bottom"
+    },
+    "hqblock_hqblock_wa_koshi_spruce": {
+      "textures": "textures/blocks/hqblock/wa_koshi_spruce"
+    },
+    "hqblock_hqblock_wa_koshi_spruce_top": {
+      "textures": "textures/blocks/hqblock/wa_koshi_spruce_top"
+    },
+    "hqblock_hqblock_wa_koshi_spruce_bottom": {
+      "textures": "textures/blocks/hqblock/wa_koshi_spruce_bottom"
+    },
+    "hqblock_hqblock_wa_koshi_dark_oak": {
+      "textures": "textures/blocks/hqblock/wa_koshi_dark_oak"
+    },
+    "hqblock_hqblock_wa_koshi_dark_oak_top": {
+      "textures": "textures/blocks/hqblock/wa_koshi_dark_oak_top"
+    },
+    "hqblock_hqblock_wa_koshi_dark_oak_bottom": {
+      "textures": "textures/blocks/hqblock/wa_koshi_dark_oak_bottom"
+    },
+    "hqblock_hqblock_wa_masugoshi": {
+      "textures": "textures/blocks/hqblock/wa_masugoshi"
+    },
+    "hqblock_hqblock_wa_yakisugi": {
+      "textures": "textures/blocks/hqblock/wa_yakisugi"
+    },
+    "hqblock_hqblock_wa_yakisugi_top": {
+      "textures": "textures/blocks/hqblock/wa_yakisugi_top"
+    },
+    "hqblock_hqblock_wa_yakisugi_bottom": {
+      "textures": "textures/blocks/hqblock/wa_yakisugi_bottom"
+    },
+    "hqblock_hqblock_wa_takekabe": {
+      "textures": "textures/blocks/hqblock/wa_takekabe"
+    },
+    "hqblock_hqblock_wa_takekabe_top": {
+      "textures": "textures/blocks/hqblock/wa_takekabe_top"
+    },
+    "hqblock_hqblock_wa_takekabe_bottom": {
+      "textures": "textures/blocks/hqblock/wa_takekabe_bottom"
+    },
+    "hqblock_hqblock_wa_takekabe_susu": {
+      "textures": "textures/blocks/hqblock/wa_takekabe_susu"
+    },
+    "hqblock_hqblock_wa_takekabe_susu_top": {
+      "textures": "textures/blocks/hqblock/wa_takekabe_susu_top"
+    },
+    "hqblock_hqblock_wa_takekabe_susu_bottom": {
+      "textures": "textures/blocks/hqblock/wa_takekabe_susu_bottom"
+    },
+    "hqblock_hqblock_wa_ajiro": {
+      "textures": "textures/blocks/hqblock/wa_ajiro"
+    },
+    "hqblock_hqblock_wa_ajiro_top": {
+      "textures": "textures/blocks/hqblock/wa_ajiro_top"
+    },
+    "hqblock_hqblock_wa_ajiro_bottom": {
+      "textures": "textures/blocks/hqblock/wa_ajiro_bottom"
+    },
+    "hqblock_hqblock_wa_itabari": {
+      "textures": "textures/blocks/hqblock/wa_itabari"
+    },
+    "hqblock_hqblock_wa_itabari_top": {
+      "textures": "textures/blocks/hqblock/wa_itabari_top"
+    },
+    "hqblock_hqblock_wa_itabari_bottom": {
+      "textures": "textures/blocks/hqblock/wa_itabari_bottom"
+    },
+    "hqblock_hqblock_wa_itabari_dark": {
+      "textures": "textures/blocks/hqblock/wa_itabari_dark"
+    },
+    "hqblock_hqblock_wa_itabari_dark_top": {
+      "textures": "textures/blocks/hqblock/wa_itabari_dark_top"
+    },
+    "hqblock_hqblock_wa_itabari_dark_bottom": {
+      "textures": "textures/blocks/hqblock/wa_itabari_dark_bottom"
+    },
+    "hqblock_hqblock_wa_ishidatami": {
+      "textures": "textures/blocks/hqblock/wa_ishidatami"
+    },
+    "hqblock_hqblock_wa_ishidatami_top": {
+      "textures": "textures/blocks/hqblock/wa_ishidatami_top"
+    },
+    "hqblock_hqblock_wa_ishidatami_bottom": {
+      "textures": "textures/blocks/hqblock/wa_ishidatami_bottom"
+    },
+    "hqblock_hqblock_wa_tamajari": {
+      "textures": "textures/blocks/hqblock/wa_tamajari"
+    },
+    "hqblock_hqblock_wa_tobiishi": {
+      "textures": "textures/blocks/hqblock/wa_tobiishi"
+    },
+    "hqblock_hqblock_wa_tobiishi_top": {
+      "textures": "textures/blocks/hqblock/wa_tobiishi_top"
+    },
+    "hqblock_hqblock_wa_tobiishi_bottom": {
+      "textures": "textures/blocks/hqblock/wa_tobiishi_bottom"
+    },
+    "hqblock_hqblock_wa_mikageishi": {
+      "textures": "textures/blocks/hqblock/wa_mikageishi"
+    },
+    "hqblock_hqblock_wa_mikageishi_cut": {
+      "textures": "textures/blocks/hqblock/wa_mikageishi_cut"
+    },
+    "hqblock_hqblock_west_brick_flemish": {
+      "textures": "textures/blocks/hqblock/west_brick_flemish"
+    },
+    "hqblock_hqblock_west_brick_yellow": {
+      "textures": "textures/blocks/hqblock/west_brick_yellow"
+    },
+    "hqblock_hqblock_west_brick_stoneband": {
+      "textures": "textures/blocks/hqblock/west_brick_stoneband"
+    },
+    "hqblock_hqblock_west_halftimber_cross": {
+      "textures": "textures/blocks/hqblock/west_halftimber_cross"
+    },
+    "hqblock_hqblock_west_halftimber_post": {
+      "textures": "textures/blocks/hqblock/west_halftimber_post"
+    },
+    "hqblock_hqblock_west_halftimber_brick": {
+      "textures": "textures/blocks/hqblock/west_halftimber_brick"
+    },
+    "hqblock_hqblock_west_slate_roof": {
+      "textures": "textures/blocks/hqblock/west_slate_roof"
+    },
+    "hqblock_hqblock_west_slate_roof_top": {
+      "textures": "textures/blocks/hqblock/west_slate_roof_top"
+    },
+    "hqblock_hqblock_west_slate_roof_bottom": {
+      "textures": "textures/blocks/hqblock/west_slate_roof_bottom"
+    },
+    "hqblock_hqblock_west_slate_roof_front": {
+      "textures": "textures/blocks/hqblock/west_slate_roof_front"
+    },
+    "hqblock_hqblock_west_slate_fishscale": {
+      "textures": "textures/blocks/hqblock/west_slate_fishscale"
+    },
+    "hqblock_hqblock_west_slate_fishscale_top": {
+      "textures": "textures/blocks/hqblock/west_slate_fishscale_top"
+    },
+    "hqblock_hqblock_west_slate_fishscale_bottom": {
+      "textures": "textures/blocks/hqblock/west_slate_fishscale_bottom"
+    },
+    "hqblock_hqblock_west_slate_fishscale_front": {
+      "textures": "textures/blocks/hqblock/west_slate_fishscale_front"
+    },
+    "hqblock_hqblock_west_stucco_cornice": {
+      "textures": "textures/blocks/hqblock/west_stucco_cornice"
+    },
+    "hqblock_hqblock_west_stucco_cornice_top": {
+      "textures": "textures/blocks/hqblock/west_stucco_cornice_top"
+    },
+    "hqblock_hqblock_west_stucco_cornice_bottom": {
+      "textures": "textures/blocks/hqblock/west_stucco_cornice_bottom"
+    },
+    "hqblock_hqblock_west_stucco_medallion": {
+      "textures": "textures/blocks/hqblock/west_stucco_medallion"
+    },
+    "hqblock_hqblock_west_stucco_medallion_bottom": {
+      "textures": "textures/blocks/hqblock/west_stucco_medallion_bottom"
+    },
+    "hqblock_hqblock_west_castle_ashlar": {
+      "textures": "textures/blocks/hqblock/west_castle_ashlar"
+    },
+    "hqblock_hqblock_west_castle_rubble": {
+      "textures": "textures/blocks/hqblock/west_castle_rubble"
+    },
+    "hqblock_hqblock_west_castle_arrowslit": {
+      "textures": "textures/blocks/hqblock/west_castle_arrowslit"
+    },
+    "hqblock_hqblock_west_castle_arrowslit_front": {
+      "textures": "textures/blocks/hqblock/west_castle_arrowslit_front"
+    },
+    "hqblock_hqblock_west_flagstone": {
+      "textures": "textures/blocks/hqblock/west_flagstone"
+    },
+    "hqblock_hqblock_west_flagstone_top": {
+      "textures": "textures/blocks/hqblock/west_flagstone_top"
+    },
+    "hqblock_hqblock_west_flagstone_bottom": {
+      "textures": "textures/blocks/hqblock/west_flagstone_bottom"
+    },
+    "hqblock_hqblock_west_window_sash": {
+      "textures": "textures/blocks/hqblock/west_window_sash"
+    },
+    "hqblock_hqblock_west_window_sash_top": {
+      "textures": "textures/blocks/hqblock/west_window_sash_top"
+    },
+    "hqblock_hqblock_west_window_sash_bottom": {
+      "textures": "textures/blocks/hqblock/west_window_sash_bottom"
+    },
+    "hqblock_hqblock_west_window_casement": {
+      "textures": "textures/blocks/hqblock/west_window_casement"
+    },
+    "hqblock_hqblock_west_window_casement_top": {
+      "textures": "textures/blocks/hqblock/west_window_casement_top"
+    },
+    "hqblock_hqblock_west_window_casement_bottom": {
+      "textures": "textures/blocks/hqblock/west_window_casement_bottom"
+    },
+    "hqblock_hqblock_west_door_panel": {
+      "textures": "textures/blocks/hqblock/west_door_panel"
+    },
+    "hqblock_hqblock_west_door_panel_top": {
+      "textures": "textures/blocks/hqblock/west_door_panel_top"
+    },
+    "hqblock_hqblock_west_door_panel_bottom": {
+      "textures": "textures/blocks/hqblock/west_door_panel_bottom"
+    },
+    "hqblock_hqblock_west_door_panel_front": {
+      "textures": "textures/blocks/hqblock/west_door_panel_front"
+    },
+    "hqblock_hqblock_west_door_plank": {
+      "textures": "textures/blocks/hqblock/west_door_plank"
+    },
+    "hqblock_hqblock_west_door_plank_top": {
+      "textures": "textures/blocks/hqblock/west_door_plank_top"
+    },
+    "hqblock_hqblock_west_door_plank_bottom": {
+      "textures": "textures/blocks/hqblock/west_door_plank_bottom"
+    },
+    "hqblock_hqblock_west_door_plank_front": {
+      "textures": "textures/blocks/hqblock/west_door_plank_front"
+    },
+    "hqblock_hqblock_west_shutter": {
+      "textures": "textures/blocks/hqblock/west_shutter"
+    },
+    "hqblock_hqblock_west_lantern": {
+      "textures": "textures/blocks/hqblock/west_lantern"
+    },
+    "hqblock_hqblock_west_lantern_top": {
+      "textures": "textures/blocks/hqblock/west_lantern_top"
+    },
+    "hqblock_hqblock_west_lantern_bottom": {
+      "textures": "textures/blocks/hqblock/west_lantern_bottom"
+    },
+    "hqblock_hqblock_west_fireplace": {
+      "textures": "textures/blocks/hqblock/west_fireplace"
+    },
+    "hqblock_hqblock_west_fireplace_front": {
+      "textures": "textures/blocks/hqblock/west_fireplace_front"
+    },
+    "hqblock_hqblock_china_denglong_off": {
+      "textures": "textures/blocks/hqblock/china_denglong_off"
+    },
+    "hqblock_hqblock_china_denglong_top_off": {
+      "textures": "textures/blocks/hqblock/china_denglong_top_off"
+    },
+    "hqblock_hqblock_china_denglong_bottom_off": {
+      "textures": "textures/blocks/hqblock/china_denglong_bottom_off"
+    },
+    "hqblock_hqblock_china_gongdeng_off": {
+      "textures": "textures/blocks/hqblock/china_gongdeng_off"
+    },
+    "hqblock_hqblock_china_gongdeng_top_off": {
+      "textures": "textures/blocks/hqblock/china_gongdeng_top_off"
+    },
+    "hqblock_hqblock_china_gongdeng_bottom_off": {
+      "textures": "textures/blocks/hqblock/china_gongdeng_bottom_off"
+    },
+    "hqblock_hqblock_city_light_panel_white_off": {
+      "textures": "textures/blocks/hqblock/city_light_panel_white_off"
+    },
+    "hqblock_hqblock_city_light_panel_white_down_off": {
+      "textures": "textures/blocks/hqblock/city_light_panel_white_down_off"
+    },
+    "hqblock_hqblock_city_light_panel_white_up_off": {
+      "textures": "textures/blocks/hqblock/city_light_panel_white_up_off"
+    },
+    "hqblock_hqblock_city_light_panel_warm_off": {
+      "textures": "textures/blocks/hqblock/city_light_panel_warm_off"
+    },
+    "hqblock_hqblock_city_light_panel_warm_down_off": {
+      "textures": "textures/blocks/hqblock/city_light_panel_warm_down_off"
+    },
+    "hqblock_hqblock_city_light_panel_warm_up_off": {
+      "textures": "textures/blocks/hqblock/city_light_panel_warm_up_off"
+    },
+    "hqblock_hqblock_city_light_panel_blue_off": {
+      "textures": "textures/blocks/hqblock/city_light_panel_blue_off"
+    },
+    "hqblock_hqblock_city_light_panel_blue_down_off": {
+      "textures": "textures/blocks/hqblock/city_light_panel_blue_down_off"
+    },
+    "hqblock_hqblock_city_light_panel_blue_up_off": {
+      "textures": "textures/blocks/hqblock/city_light_panel_blue_up_off"
+    },
+    "hqblock_hqblock_city_exit_sign_off": {
+      "textures": "textures/blocks/hqblock/city_exit_sign_off"
+    },
+    "hqblock_hqblock_city_exit_sign_front_off": {
+      "textures": "textures/blocks/hqblock/city_exit_sign_front_off"
+    },
+    "hqblock_hqblock_deco_crystal_amethyst_off": {
+      "textures": "textures/blocks/hqblock/deco_crystal_amethyst_off"
+    },
+    "hqblock_hqblock_deco_crystal_aqua_off": {
+      "textures": "textures/blocks/hqblock/deco_crystal_aqua_off"
+    },
+    "hqblock_hqblock_deco_crystal_rose_off": {
+      "textures": "textures/blocks/hqblock/deco_crystal_rose_off"
+    },
+    "hqblock_hqblock_deco_crystal_citrine_off": {
+      "textures": "textures/blocks/hqblock/deco_crystal_citrine_off"
+    },
+    "hqblock_hqblock_deco_rune_stone_blue_front_off": {
+      "textures": "textures/blocks/hqblock/deco_rune_stone_blue_front_off"
+    },
+    "hqblock_hqblock_deco_rune_stone_blue_off": {
+      "textures": "textures/blocks/hqblock/deco_rune_stone_blue_off"
+    },
+    "hqblock_hqblock_deco_rune_stone_green_front_off": {
+      "textures": "textures/blocks/hqblock/deco_rune_stone_green_front_off"
+    },
+    "hqblock_hqblock_deco_rune_stone_green_off": {
+      "textures": "textures/blocks/hqblock/deco_rune_stone_green_off"
+    },
+    "hqblock_hqblock_deco_rune_stone_purple_front_off": {
+      "textures": "textures/blocks/hqblock/deco_rune_stone_purple_front_off"
+    },
+    "hqblock_hqblock_deco_rune_stone_purple_off": {
+      "textures": "textures/blocks/hqblock/deco_rune_stone_purple_off"
+    },
+    "hqblock_hqblock_deco_starry_night_off": {
+      "textures": "textures/blocks/hqblock/deco_starry_night_off"
+    },
+    "hqblock_hqblock_deco_starry_nebula_off": {
+      "textures": "textures/blocks/hqblock/deco_starry_nebula_off"
+    },
+    "hqblock_hqblock_nat_magic_circle_azure_off": {
+      "textures": "textures/blocks/hqblock/nat_magic_circle_azure_off"
+    },
+    "hqblock_hqblock_nat_magic_circle_azure_top_off": {
+      "textures": "textures/blocks/hqblock/nat_magic_circle_azure_top_off"
+    },
+    "hqblock_hqblock_nat_magic_circle_azure_bottom_off": {
+      "textures": "textures/blocks/hqblock/nat_magic_circle_azure_bottom_off"
+    },
+    "hqblock_hqblock_nat_magic_circle_violet_off": {
+      "textures": "textures/blocks/hqblock/nat_magic_circle_violet_off"
+    },
+    "hqblock_hqblock_nat_magic_circle_violet_top_off": {
+      "textures": "textures/blocks/hqblock/nat_magic_circle_violet_top_off"
+    },
+    "hqblock_hqblock_nat_magic_circle_violet_bottom_off": {
+      "textures": "textures/blocks/hqblock/nat_magic_circle_violet_bottom_off"
+    },
+    "hqblock_hqblock_nat_mushroom_cap_glow_off": {
+      "textures": "textures/blocks/hqblock/nat_mushroom_cap_glow_off"
+    },
+    "hqblock_hqblock_nat_mushroom_cap_glow_top_off": {
+      "textures": "textures/blocks/hqblock/nat_mushroom_cap_glow_top_off"
+    },
+    "hqblock_hqblock_nat_mushroom_cap_glow_bottom_off": {
+      "textures": "textures/blocks/hqblock/nat_mushroom_cap_glow_bottom_off"
+    },
+    "hqblock_hqblock_nat_fairy_leaves_off": {
+      "textures": "textures/blocks/hqblock/nat_fairy_leaves_off"
+    },
+    "hqblock_hqblock_sf_glow_line_cyan_off": {
+      "textures": "textures/blocks/hqblock/sf_glow_line_cyan_off"
+    },
+    "hqblock_hqblock_sf_glow_line_cyan_up_off": {
+      "textures": "textures/blocks/hqblock/sf_glow_line_cyan_up_off"
+    },
+    "hqblock_hqblock_sf_glow_line_orange_off": {
+      "textures": "textures/blocks/hqblock/sf_glow_line_orange_off"
+    },
+    "hqblock_hqblock_sf_glow_line_orange_up_off": {
+      "textures": "textures/blocks/hqblock/sf_glow_line_orange_up_off"
+    },
+    "hqblock_hqblock_sf_holo_glass_off": {
+      "textures": "textures/blocks/hqblock/sf_holo_glass_off"
+    },
+    "hqblock_hqblock_sf_server_rack_off": {
+      "textures": "textures/blocks/hqblock/sf_server_rack_off"
+    },
+    "hqblock_hqblock_sf_server_rack_front_off": {
+      "textures": "textures/blocks/hqblock/sf_server_rack_front_off"
+    },
+    "hqblock_hqblock_sf_server_rack_up_off": {
+      "textures": "textures/blocks/hqblock/sf_server_rack_up_off"
+    },
+    "hqblock_hqblock_wa_andon_off": {
+      "textures": "textures/blocks/hqblock/wa_andon_off"
+    },
+    "hqblock_hqblock_wa_andon_top_off": {
+      "textures": "textures/blocks/hqblock/wa_andon_top_off"
+    },
+    "hqblock_hqblock_wa_andon_bottom_off": {
+      "textures": "textures/blocks/hqblock/wa_andon_bottom_off"
+    },
+    "hqblock_hqblock_west_lantern_off": {
+      "textures": "textures/blocks/hqblock/west_lantern_off"
+    },
+    "hqblock_hqblock_west_lantern_top_off": {
+      "textures": "textures/blocks/hqblock/west_lantern_top_off"
+    },
+    "hqblock_hqblock_west_lantern_bottom_off": {
+      "textures": "textures/blocks/hqblock/west_lantern_bottom_off"
+    },
+    "hqblock_hqblock_west_fireplace_off": {
+      "textures": "textures/blocks/hqblock/west_fireplace_off"
+    },
+    "hqblock_hqblock_west_fireplace_front_off": {
+      "textures": "textures/blocks/hqblock/west_fireplace_front_off"
+    }
+  }
+}

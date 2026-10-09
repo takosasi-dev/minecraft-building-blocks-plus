@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "hqblock:cherry_log_slope_stonecutter"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "minecraft:cherry_log"
+      }
+    ],
+    "result": {
+      "item": "hqblock:cherry_log_slope",
+      "count": 2
+    },
+    "unlock": [
+      {
+        "item": "minecraft:cherry_log"
+      }
+    ]
+  }
+}

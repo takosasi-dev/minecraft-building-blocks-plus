@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "hqblock:coarse_dirt_panel_stonecutter"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "minecraft:coarse_dirt"
+      }
+    ],
+    "result": {
+      "item": "hqblock:coarse_dirt_panel",
+      "count": 8
+    },
+    "unlock": [
+      {
+        "item": "minecraft:coarse_dirt"
+      }
+    ]
+  }
+}

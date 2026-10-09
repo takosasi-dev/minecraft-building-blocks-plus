@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "hqblock:west_fireplace_round_stonecutter"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "hqblock:west_fireplace_full"
+      }
+    ],
+    "result": {
+      "item": "hqblock:west_fireplace_round",
+      "count": 2
+    },
+    "unlock": [
+      {
+        "item": "hqblock:west_fireplace_full"
+      }
+    ]
+  }
+}

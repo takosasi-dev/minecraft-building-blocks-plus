@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "hqblock:deco_rune_stone_purple_plate_stonecutter"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "hqblock:deco_rune_stone_purple_full"
+      }
+    ],
+    "result": {
+      "item": "hqblock:deco_rune_stone_purple_plate",
+      "count": 8
+    },
+    "unlock": [
+      {
+        "item": "hqblock:deco_rune_stone_purple_full"
+      }
+    ]
+  }
+}

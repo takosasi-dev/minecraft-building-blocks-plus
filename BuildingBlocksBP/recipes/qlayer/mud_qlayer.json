@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "hqblock:mud_qlayer_stonecutter"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "minecraft:mud"
+      }
+    ],
+    "result": {
+      "item": "hqblock:mud_qlayer",
+      "count": 4
+    },
+    "unlock": [
+      {
+        "item": "minecraft:mud"
+      }
+    ]
+  }
+}

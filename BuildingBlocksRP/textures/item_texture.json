@@ -1,0 +1,12 @@
+{
+  "resource_pack_name": "hqblock",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "hqblock_wrench": {
+      "textures": "textures/items/hqblock_wrench"
+    },
+    "hqblock_shape_changer": {
+      "textures": "textures/items/hqblock_shape_changer"
+    }
+  }
+}

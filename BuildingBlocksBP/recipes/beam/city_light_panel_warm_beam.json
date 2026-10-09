@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "hqblock:city_light_panel_warm_beam_stonecutter"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "hqblock:city_light_panel_warm_full"
+      }
+    ],
+    "result": {
+      "item": "hqblock:city_light_panel_warm_beam",
+      "count": 4
+    },
+    "unlock": [
+      {
+        "item": "hqblock:city_light_panel_warm_full"
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "hqblock:purple_concrete_panel_stonecutter"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "minecraft:purple_concrete"
+      }
+    ],
+    "result": {
+      "item": "hqblock:purple_concrete_panel",
+      "count": 8
+    },
+    "unlock": [
+      {
+        "item": "minecraft:purple_concrete"
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "hqblock:weathered_copper_qlayer_stonecutter"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "minecraft:weathered_copper"
+      }
+    ],
+    "result": {
+      "item": "hqblock:weathered_copper_qlayer",
+      "count": 4
+    },
+    "unlock": [
+      {
+        "item": "minecraft:weathered_copper"
+      }
+    ]
+  }
+}

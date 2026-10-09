@@ -1,0 +1,15 @@
+# --- Python ---
+__pycache__/
+*.pyc
+
+# --- ビルド成果物(python tools/build_mcaddon.py で作る) ---
+dist/
+*.mcaddon
+*.mcpack
+*.zip
+
+# --- OS/エディタ ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

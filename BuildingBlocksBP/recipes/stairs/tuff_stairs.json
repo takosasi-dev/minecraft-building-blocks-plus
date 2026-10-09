@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "hqblock:tuff_stairs_stonecutter"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "minecraft:tuff"
+      }
+    ],
+    "result": {
+      "item": "hqblock:tuff_stairs",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "minecraft:tuff"
+      }
+    ]
+  }
+}

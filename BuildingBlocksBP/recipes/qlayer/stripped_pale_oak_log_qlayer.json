@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "hqblock:stripped_pale_oak_log_qlayer_stonecutter"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "minecraft:stripped_pale_oak_log"
+      }
+    ],
+    "result": {
+      "item": "hqblock:stripped_pale_oak_log_qlayer",
+      "count": 4
+    },
+    "unlock": [
+      {
+        "item": "minecraft:stripped_pale_oak_log"
+      }
+    ]
+  }
+}

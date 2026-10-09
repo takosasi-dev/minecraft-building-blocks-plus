@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "hqblock:end_stone_bricks_arch_big_top_out_stonecutter"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "minecraft:end_bricks"
+      }
+    ],
+    "result": {
+      "item": "hqblock:end_stone_bricks_arch_big_top_out",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "minecraft:end_bricks"
+      }
+    ]
+  }
+}

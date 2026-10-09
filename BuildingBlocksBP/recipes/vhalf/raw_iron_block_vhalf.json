@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "hqblock:raw_iron_block_vhalf_stonecutter"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "minecraft:raw_iron_block"
+      }
+    ],
+    "result": {
+      "item": "hqblock:raw_iron_block_vhalf",
+      "count": 2
+    },
+    "unlock": [
+      {
+        "item": "minecraft:raw_iron_block"
+      }
+    ]
+  }
+}

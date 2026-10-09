@@ -1,0 +1,2 @@
+// 生成物（tools/generate.py の SHAPES）。形状チェンジャーはこの順に形を巡る
+export const SHAPES = ["full", "vhalf", "qlayer", "qcorner", "post", "dcorner", "slab", "stairs", "panel", "plate", "pillar", "beam", "eighth", "slope", "round", "round_big", "arch", "arch_big_low", "arch_big_top_out", "arch_big_top_in", "slope2_low", "slope2_high", "pyramid", "slope_in", "slope_out", "stairs_in", "stairs_out", "vhalf_l", "panel_l", "rail", "capital", "column_base", "frame", "trapdoor", "slidedoor"];

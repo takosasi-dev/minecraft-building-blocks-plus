@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "hqblock:red_nether_bricks_dcorner_stonecutter"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "minecraft:red_nether_brick"
+      }
+    ],
+    "result": {
+      "item": "hqblock:red_nether_bricks_dcorner",
+      "count": 4
+    },
+    "unlock": [
+      {
+        "item": "minecraft:red_nether_brick"
+      }
+    ]
+  }
+}

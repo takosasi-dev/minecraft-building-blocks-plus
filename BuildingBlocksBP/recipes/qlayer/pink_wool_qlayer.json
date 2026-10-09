@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "hqblock:pink_wool_qlayer_stonecutter"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "minecraft:pink_wool"
+      }
+    ],
+    "result": {
+      "item": "hqblock:pink_wool_qlayer",
+      "count": 4
+    },
+    "unlock": [
+      {
+        "item": "minecraft:pink_wool"
+      }
+    ]
+  }
+}

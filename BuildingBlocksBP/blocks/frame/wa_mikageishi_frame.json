@@ -1,0 +1,420 @@
+{
+  "format_version": "1.26.20",
+  "minecraft:block": {
+    "description": {
+      "identifier": "hqblock:wa_mikageishi_frame",
+      "menu_category": {
+        "category": "construction",
+        "group": "hqblock:itemGroup.name.wa"
+      },
+      "traits": {
+        "minecraft:placement_direction": {
+          "enabled_states": [
+            "minecraft:cardinal_direction"
+          ]
+        }
+      }
+    },
+    "components": {
+      "minecraft:display_name": "tile.hqblock:wa_mikageishi_frame.name",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "hqblock_hqblock_wa_mikageishi",
+          "render_method": "opaque"
+        }
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 1.5
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 6
+      },
+      "minecraft:light_dampening": 0,
+      "minecraft:geometry": "geometry.hqblock.frame",
+      "minecraft:collision_box": [
+        {
+          "origin": [
+            -8,
+            0,
+            -2
+          ],
+          "size": [
+            16,
+            2,
+            4
+          ]
+        },
+        {
+          "origin": [
+            -8,
+            14,
+            -2
+          ],
+          "size": [
+            16,
+            2,
+            4
+          ]
+        },
+        {
+          "origin": [
+            -8,
+            2,
+            -2
+          ],
+          "size": [
+            2,
+            12,
+            4
+          ]
+        },
+        {
+          "origin": [
+            6,
+            2,
+            -2
+          ],
+          "size": [
+            2,
+            12,
+            4
+          ]
+        }
+      ],
+      "minecraft:selection_box": {
+        "origin": [
+          -8,
+          0,
+          -2
+        ],
+        "size": [
+          16,
+          16,
+          4
+        ]
+      },
+      "minecraft:transformation": {
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "minecraft:liquid_detection": {
+        "detection_rules": [
+          {
+            "liquid_type": "water",
+            "can_contain_liquid": true,
+            "on_liquid_touches": "blocking",
+            "use_liquid_clipping": true
+          }
+        ]
+      },
+      "minecraft:tags": [
+        "minecraft:is_pickaxe_item_destructible"
+      ]
+    },
+    "permutations": [
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'north'",
+        "components": {
+          "minecraft:geometry": "geometry.hqblock.frame",
+          "minecraft:collision_box": [
+            {
+              "origin": [
+                -8,
+                0,
+                -2
+              ],
+              "size": [
+                16,
+                2,
+                4
+              ]
+            },
+            {
+              "origin": [
+                -8,
+                14,
+                -2
+              ],
+              "size": [
+                16,
+                2,
+                4
+              ]
+            },
+            {
+              "origin": [
+                -8,
+                2,
+                -2
+              ],
+              "size": [
+                2,
+                12,
+                4
+              ]
+            },
+            {
+              "origin": [
+                6,
+                2,
+                -2
+              ],
+              "size": [
+                2,
+                12,
+                4
+              ]
+            }
+          ],
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              0,
+              -2
+            ],
+            "size": [
+              16,
+              16,
+              4
+            ]
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'west'",
+        "components": {
+          "minecraft:geometry": "geometry.hqblock.frame",
+          "minecraft:collision_box": [
+            {
+              "origin": [
+                -8,
+                0,
+                -2
+              ],
+              "size": [
+                16,
+                2,
+                4
+              ]
+            },
+            {
+              "origin": [
+                -8,
+                14,
+                -2
+              ],
+              "size": [
+                16,
+                2,
+                4
+              ]
+            },
+            {
+              "origin": [
+                -8,
+                2,
+                -2
+              ],
+              "size": [
+                2,
+                12,
+                4
+              ]
+            },
+            {
+              "origin": [
+                6,
+                2,
+                -2
+              ],
+              "size": [
+                2,
+                12,
+                4
+              ]
+            }
+          ],
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              0,
+              -2
+            ],
+            "size": [
+              16,
+              16,
+              4
+            ]
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              90,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'south'",
+        "components": {
+          "minecraft:geometry": "geometry.hqblock.frame",
+          "minecraft:collision_box": [
+            {
+              "origin": [
+                -8,
+                0,
+                -2
+              ],
+              "size": [
+                16,
+                2,
+                4
+              ]
+            },
+            {
+              "origin": [
+                -8,
+                14,
+                -2
+              ],
+              "size": [
+                16,
+                2,
+                4
+              ]
+            },
+            {
+              "origin": [
+                -8,
+                2,
+                -2
+              ],
+              "size": [
+                2,
+                12,
+                4
+              ]
+            },
+            {
+              "origin": [
+                6,
+                2,
+                -2
+              ],
+              "size": [
+                2,
+                12,
+                4
+              ]
+            }
+          ],
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              0,
+              -2
+            ],
+            "size": [
+              16,
+              16,
+              4
+            ]
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              180,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'east'",
+        "components": {
+          "minecraft:geometry": "geometry.hqblock.frame",
+          "minecraft:collision_box": [
+            {
+              "origin": [
+                -8,
+                0,
+                -2
+              ],
+              "size": [
+                16,
+                2,
+                4
+              ]
+            },
+            {
+              "origin": [
+                -8,
+                14,
+                -2
+              ],
+              "size": [
+                16,
+                2,
+                4
+              ]
+            },
+            {
+              "origin": [
+                -8,
+                2,
+                -2
+              ],
+              "size": [
+                2,
+                12,
+                4
+              ]
+            },
+            {
+              "origin": [
+                6,
+                2,
+                -2
+              ],
+              "size": [
+                2,
+                12,
+                4
+              ]
+            }
+          ],
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              0,
+              -2
+            ],
+            "size": [
+              16,
+              16,
+              4
+            ]
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              -90,
+              0
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

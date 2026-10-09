@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "hqblock:china_liuli_green_rail_stonecutter"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "hqblock:china_liuli_green_full"
+      }
+    ],
+    "result": {
+      "item": "hqblock:china_liuli_green_rail",
+      "count": 4
+    },
+    "unlock": [
+      {
+        "item": "hqblock:china_liuli_green_full"
+      }
+    ]
+  }
+}

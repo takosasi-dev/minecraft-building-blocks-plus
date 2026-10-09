@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "hqblock:lime_wool_panel_stonecutter"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "minecraft:lime_wool"
+      }
+    ],
+    "result": {
+      "item": "hqblock:lime_wool_panel",
+      "count": 8
+    },
+    "unlock": [
+      {
+        "item": "minecraft:lime_wool"
+      }
+    ]
+  }
+}

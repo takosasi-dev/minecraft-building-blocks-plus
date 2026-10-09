@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "hqblock:smooth_red_sandstone_panel_l_stonecutter"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "minecraft:smooth_red_sandstone"
+      }
+    ],
+    "result": {
+      "item": "hqblock:smooth_red_sandstone_panel_l",
+      "count": 4
+    },
+    "unlock": [
+      {
+        "item": "minecraft:smooth_red_sandstone"
+      }
+    ]
+  }
+}

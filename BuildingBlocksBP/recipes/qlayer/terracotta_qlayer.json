@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "hqblock:terracotta_qlayer_stonecutter"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "minecraft:hardened_clay"
+      }
+    ],
+    "result": {
+      "item": "hqblock:terracotta_qlayer",
+      "count": 4
+    },
+    "unlock": [
+      {
+        "item": "minecraft:hardened_clay"
+      }
+    ]
+  }
+}
