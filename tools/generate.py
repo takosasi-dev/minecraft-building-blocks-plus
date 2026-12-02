@@ -5,8 +5,9 @@ materials.json × SHAPES から BP/RP の生成物を一括出力する。
     python tools/generate.py
 
 生成物（毎回まるごと作り直す。手で編集しないこと）:
-  BP: blocks/ recipes/ items/ item_catalog/ scripts/shapes.js manifest.json
-  RP: models/blocks/ blocks.json textures/terrain_texture.json textures/item_texture.json texts/ manifest.json
+  BP: blocks/ recipes/ items/ item_catalog/ scripts/shapes.js manifest.json pack_icon.png
+  RP: models/blocks/ blocks.json textures/terrain_texture.json textures/item_texture.json texts/ manifest.json pack_icon.png
+手書きでない元の絵は tools/art/pack_icon.png（Blender で描いた立体の絵。BP・RP の pack_icon.png に写す）。
 手書きなのは BP/scripts/ の main.js・rotate.js・reshape.js だけ。
 """
 
@@ -22,7 +23,7 @@ BP = os.path.join(ROOT, "BuildingBlocksBP")
 RP = os.path.join(ROOT, "BuildingBlocksRP")
 NS = "hqblock"
 FMT = "1.26.20"
-VERSION = [1, 5, 0]
+VERSION = [1, 5, 1]
 MIN_ENGINE = [1, 26, 20]
 UUID = {
     "bp": "679e142a-8da8-4fcd-98be-dcf899779e1b",
@@ -619,6 +620,8 @@ def main():
     assert STRUCT_IDS | STRUCT_SKIP <= all_ids, f"STRUCT_IDS / STRUCT_SKIP に無い素材: {(STRUCT_IDS | STRUCT_SKIP) - all_ids}"
     extra_tex = off_textures(mats)
     manifests()
+    for pack in (BP, RP):
+        shutil.copyfile(os.path.join(ROOT, "tools", "art", "pack_icon.png"), os.path.join(pack, "pack_icon.png"))
     w, sc = wrench(), shape_changer()
     write(os.path.join(RP, "textures", "item_texture.json"), {
         "resource_pack_name": NS, "texture_name": "atlas.items",
